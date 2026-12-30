@@ -95,7 +95,7 @@
 <h2>Caveat</h2>
 <ul>
   <li><strong>This is an emulator comparison, not Kindle hardware.</strong> There are no E-Ink delays, different CPU/storage and no real memory pressure here. A 100 ms difference on this Mac is not 100 ms on a Paperwhite.</li>
-  <li><strong>The main campaign is one pass</strong> on AC power. Restart is the median of three processes; library render, open and close book are warm medians of ten samples in one process; heap is one forced-GC checkpoint per stack. Unchanged stacks moved, so small differences should not be ranked.</li>
+  <li><strong>These are medians from one run.</strong> Small differences, especially in close-book time, are within run-to-run variation and should not be treated as a ranking.</li>
   <li><strong>Close book is not like-for-like:</strong> it returns to Home on SimpleUI, ZenOS and CyberUI and on stacks containing one of those shells, but to the library on Stock and the remaining stacks. The column is also noisy, so the SimpleUI close time is not a like-for-like win.</li>
   <li><strong>SimpleUI + VOS and SimpleUI + VOS + Bookshelf</strong> each failed one of ten attempts to open a folder on the real library in this run. SimpleUI and VOS alone do not fail; the reported rows use the nine passing samples.</li>
   <li><strong>VOS</strong> runs with the library in list mode, so its cover-grid code is not exercised. m1n1mal + pagecount is my own unpublished plugin pair, included only as a reference point; page counting and reader corner lines are not timed.</li>
