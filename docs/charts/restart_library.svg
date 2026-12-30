@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="870" height="528" viewBox="0 0 870 528" font-family="Helvetica, Arial, sans-serif" font-size="13">
+<rect width="870" height="528" fill="#ffffff"/>
+<text x="12.0" y="26.0" text-anchor="start" fill="#1f2328" font-size="16" font-weight="bold">Restart and open the library</text>
+<text x="12.0" y="47.0" text-anchor="start" fill="#57606a">Median of 3 fresh starts: start KOReader, then go to the library.</text>
+<rect x="12" y="62" width="14" height="14" rx="3" fill="#2a78d6" stroke="#d0d7de"/>
+<text x="31.0" y="74.0" text-anchor="start" fill="#57606a" font-size="12">≤ −33%</text>
+<rect x="87.8" y="62" width="14" height="14" rx="3" fill="#8fb8ea" stroke="#d0d7de"/>
+<text x="106.8" y="74.0" text-anchor="start" fill="#57606a" font-size="12">−32…−20%</text>
+<rect x="177.2" y="62" width="14" height="14" rx="3" fill="#d4e4f7" stroke="#d0d7de"/>
+<text x="196.2" y="74.0" text-anchor="start" fill="#57606a" font-size="12">−19…−15%</text>
+<rect x="266.6" y="62" width="14" height="14" rx="3" fill="#dcd9d2" stroke="#d0d7de"/>
+<text x="285.6" y="74.0" text-anchor="start" fill="#57606a" font-size="12">under ±15%: same</text>
+<rect x="410.40000000000003" y="62" width="14" height="14" rx="3" fill="#f6d2d1" stroke="#d0d7de"/>
+<text x="429.4" y="74.0" text-anchor="start" fill="#57606a" font-size="12">+15…+24%</text>
+<rect x="499.80000000000007" y="62" width="14" height="14" rx="3" fill="#ee9a99" stroke="#d0d7de"/>
+<text x="518.8" y="74.0" text-anchor="start" fill="#57606a" font-size="12">+25…+49%</text>
+<rect x="589.2" y="62" width="14" height="14" rx="3" fill="#e34948" stroke="#d0d7de"/>
+<text x="608.2" y="74.0" text-anchor="start" fill="#57606a" font-size="12">≥ +50%</text>
+<text x="202.0" y="116.0" text-anchor="end" fill="#1f2328">CyberUI</text>
+<rect x="210" y="104" width="229.5" height="18" rx="2" fill="#d4e4f7"/>
+<text x="202.0" y="142.0" text-anchor="end" fill="#1f2328">m1n1mal + pagecount (mine)</text>
+<rect x="210" y="130" width="252.9" height="18" rx="2" fill="#dcd9d2"/>
+<text x="202.0" y="168.0" text-anchor="end" fill="#1f2328" font-weight="bold">Stock</text>
+<rect x="210" y="156" width="269.4" height="18" rx="2" fill="#6e7781"/>
+<text x="202.0" y="194.0" text-anchor="end" fill="#1f2328">Bookshelf</text>
+<rect x="210" y="182" width="277.9" height="18" rx="2" fill="#dcd9d2"/>
+<text x="202.0" y="220.0" text-anchor="end" fill="#1f2328">Project:Title</text>
+<rect x="210" y="208" width="287.1" height="18" rx="2" fill="#dcd9d2"/>
+<text x="202.0" y="246.0" text-anchor="end" fill="#1f2328">VOS</text>
+<rect x="210" y="234" width="295.7" height="18" rx="2" fill="#dcd9d2"/>
+<text x="202.0" y="272.0" text-anchor="end" fill="#1f2328">VOS + Bookshelf</text>
+<rect x="210" y="260" width="325.3" height="18" rx="2" fill="#f6d2d1"/>
+<text x="202.0" y="298.0" text-anchor="end" fill="#1f2328">ZenOS</text>
+<rect x="210" y="286" width="339.3" height="18" rx="2" fill="#ee9a99"/>
+<text x="202.0" y="324.0" text-anchor="end" fill="#1f2328">Project:Title + VOS</text>
+<rect x="210" y="312" width="340.3" height="18" rx="2" fill="#ee9a99"/>
+<text x="202.0" y="350.0" text-anchor="end" fill="#1f2328">ZenOS + Bookshelf</text>
+<rect x="210" y="338" width="347.8" height="18" rx="2" fill="#ee9a99"/>
+<text x="202.0" y="376.0" text-anchor="end" fill="#1f2328">SimpleUI + VOS + Bookshelf</text>
+<rect x="210" y="364" width="425.8" height="18" rx="2" fill="#e34948"/>
+<text x="202.0" y="402.0" text-anchor="end" fill="#1f2328">SimpleUI</text>
+<rect x="210" y="390" width="436.3" height="18" rx="2" fill="#e34948"/>
+<text x="202.0" y="428.0" text-anchor="end" fill="#1f2328">SimpleUI + Bookshelf</text>
+<rect x="210" y="416" width="447.5" height="18" rx="2" fill="#e34948"/>
+<text x="202.0" y="454.0" text-anchor="end" fill="#1f2328">SimpleUI + VOS</text>
+<rect x="210" y="442" width="460.8" height="18" rx="2" fill="#e34948"/>
+<line x1="479.4" y1="96" x2="479.4" y2="464" stroke="#1f2328" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="479.4" y="92.0" text-anchor="middle" fill="#57606a" font-size="11">Stock</text>
+<rect x="442.5" y="103" width="95.6" height="20" fill="#ffffff"/>
+<text x="445.5" y="116" fill="#1f2328"><tspan font-weight="bold">227 ms</tspan><tspan dx="6" fill="#57606a">−15%</tspan></text>
+<rect x="465.9" y="129" width="88.3" height="20" fill="#ffffff"/>
+<text x="468.9" y="142" fill="#1f2328"><tspan font-weight="bold">250 ms</tspan><tspan dx="6" fill="#57606a">−6%</tspan></text>
+<rect x="482.4" y="155" width="51.8" height="20" fill="#ffffff"/>
+<text x="485.4" y="168" fill="#1f2328"><tspan font-weight="bold">267 ms</tspan></text>
+<rect x="490.9" y="181" width="88.3" height="20" fill="#ffffff"/>
+<text x="493.9" y="194" fill="#1f2328"><tspan font-weight="bold">275 ms</tspan><tspan dx="6" fill="#57606a">+3%</tspan></text>
+<rect x="500.1" y="207" width="88.3" height="20" fill="#ffffff"/>
+<text x="503.1" y="220" fill="#1f2328"><tspan font-weight="bold">284 ms</tspan><tspan dx="6" fill="#57606a">+7%</tspan></text>
+<rect x="508.7" y="233" width="95.6" height="20" fill="#ffffff"/>
+<text x="511.7" y="246" fill="#1f2328"><tspan font-weight="bold">293 ms</tspan><tspan dx="6" fill="#57606a">+10%</tspan></text>
+<rect x="538.3" y="259" width="95.6" height="20" fill="#ffffff"/>
+<text x="541.3" y="272" fill="#1f2328"><tspan font-weight="bold">322 ms</tspan><tspan dx="6" fill="#57606a">+21%</tspan></text>
+<rect x="552.3" y="285" width="95.6" height="20" fill="#ffffff"/>
+<text x="555.3" y="298" fill="#1f2328"><tspan font-weight="bold">336 ms</tspan><tspan dx="6" fill="#57606a">+26%</tspan></text>
+<rect x="553.3" y="311" width="95.6" height="20" fill="#ffffff"/>
+<text x="556.3" y="324" fill="#1f2328"><tspan font-weight="bold">337 ms</tspan><tspan dx="6" fill="#57606a">+26%</tspan></text>
+<rect x="560.8" y="337" width="95.6" height="20" fill="#ffffff"/>
+<text x="563.8" y="350" fill="#1f2328"><tspan font-weight="bold">344 ms</tspan><tspan dx="6" fill="#57606a">+29%</tspan></text>
+<rect x="638.8" y="363" width="95.6" height="20" fill="#ffffff"/>
+<text x="641.8" y="376" fill="#1f2328"><tspan font-weight="bold">422 ms</tspan><tspan dx="6" fill="#57606a">+58%</tspan></text>
+<rect x="649.3" y="389" width="95.6" height="20" fill="#ffffff"/>
+<text x="652.3" y="402" fill="#1f2328"><tspan font-weight="bold">432 ms</tspan><tspan dx="6" fill="#57606a">+62%</tspan></text>
+<rect x="660.5" y="415" width="95.6" height="20" fill="#ffffff"/>
+<text x="663.5" y="428" fill="#1f2328"><tspan font-weight="bold">443 ms</tspan><tspan dx="6" fill="#57606a">+66%</tspan></text>
+<rect x="673.8" y="441" width="95.6" height="20" fill="#ffffff"/>
+<text x="676.8" y="454" fill="#1f2328"><tspan font-weight="bold">456 ms</tspan><tspan dx="6" fill="#57606a">+71%</tspan></text>
+<text x="12.0" y="486.0" text-anchor="start" fill="#57606a" font-size="12">Every stack ends on its library, so this is the fairest start-up comparison.</text>
+<text x="12.0" y="504.0" text-anchor="start" fill="#57606a" font-size="12">Gray: under 15% from Stock, treat as the same.</text>
+</svg>

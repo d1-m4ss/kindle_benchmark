@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="870" height="502" viewBox="0 0 870 502" font-family="Helvetica, Arial, sans-serif" font-size="13">
+<rect width="870" height="502" fill="#ffffff"/>
+<text x="12.0" y="26.0" text-anchor="start" fill="#1f2328" font-size="16" font-weight="bold">Library: first render of a page</text>
+<text x="12.0" y="47.0" text-anchor="start" fill="#57606a">Median of 10 tries in one session. Not like-for-like: each UI shows a different number of books per page.</text>
+<text x="202.0" y="90.0" text-anchor="end" fill="#1f2328">m1n1mal + pagecount (mine)</text>
+<rect x="210" y="78" width="105.0" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="116.0" text-anchor="end" fill="#1f2328">CyberUI</text>
+<rect x="210" y="104" width="107.0" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="142.0" text-anchor="end" fill="#1f2328">ZenOS + Bookshelf</text>
+<rect x="210" y="130" width="107.3" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="168.0" text-anchor="end" fill="#1f2328">ZenOS</text>
+<rect x="210" y="156" width="127.1" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="194.0" text-anchor="end" fill="#1f2328">Bookshelf</text>
+<rect x="210" y="182" width="178.5" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="220.0" text-anchor="end" fill="#1f2328" font-weight="bold">Stock</text>
+<rect x="210" y="208" width="189.7" height="18" rx="2" fill="#6e7781"/>
+<text x="202.0" y="246.0" text-anchor="end" fill="#1f2328">Project:Title</text>
+<rect x="210" y="234" width="210.2" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="272.0" text-anchor="end" fill="#1f2328">VOS</text>
+<rect x="210" y="260" width="267.4" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="298.0" text-anchor="end" fill="#1f2328">VOS + Bookshelf</text>
+<rect x="210" y="286" width="316.2" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="324.0" text-anchor="end" fill="#1f2328">Project:Title + VOS</text>
+<rect x="210" y="312" width="317.6" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="350.0" text-anchor="end" fill="#1f2328">SimpleUI + VOS</text>
+<rect x="210" y="338" width="357.2" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="376.0" text-anchor="end" fill="#1f2328">SimpleUI + VOS + Bookshelf</text>
+<rect x="210" y="364" width="369.0" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="402.0" text-anchor="end" fill="#1f2328">SimpleUI + Bookshelf</text>
+<rect x="210" y="390" width="455.5" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="428.0" text-anchor="end" fill="#1f2328">SimpleUI</text>
+<rect x="210" y="416" width="460.8" height="18" rx="2" fill="#a39d92"/>
+<line x1="399.7" y1="70" x2="399.7" y2="438" stroke="#1f2328" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="399.7" y="66.0" text-anchor="middle" fill="#57606a" font-size="11">Stock</text>
+<rect x="318.0" y="77" width="175.9" height="20" fill="#ffffff"/>
+<text x="321.0" y="90" fill="#1f2328"><tspan font-weight="bold">15.8 ms</tspan><tspan dx="6" fill="#57606a">· 6 books/page</tspan></text>
+<rect x="320.0" y="103" width="175.9" height="20" fill="#ffffff"/>
+<text x="323.0" y="116" fill="#1f2328"><tspan font-weight="bold">16.1 ms</tspan><tspan dx="6" fill="#57606a">· 8 books/page</tspan></text>
+<rect x="320.3" y="129" width="175.9" height="20" fill="#ffffff"/>
+<text x="323.3" y="142" fill="#1f2328"><tspan font-weight="bold">16.2 ms</tspan><tspan dx="6" fill="#57606a">· 5 books/page</tspan></text>
+<rect x="340.1" y="155" width="175.9" height="20" fill="#ffffff"/>
+<text x="343.1" y="168" fill="#1f2328"><tspan font-weight="bold">19.2 ms</tspan><tspan dx="6" fill="#57606a">· 5 books/page</tspan></text>
+<rect x="391.5" y="181" width="183.2" height="20" fill="#ffffff"/>
+<text x="394.5" y="194" fill="#1f2328"><tspan font-weight="bold">26.9 ms</tspan><tspan dx="6" fill="#57606a">· 10 books/page</tspan></text>
+<rect x="402.7" y="207" width="183.2" height="20" fill="#ffffff"/>
+<text x="405.7" y="220" fill="#1f2328"><tspan font-weight="bold">28.6 ms</tspan><tspan dx="6" fill="#57606a">· 10 books/page</tspan></text>
+<rect x="423.2" y="233" width="175.9" height="20" fill="#ffffff"/>
+<text x="426.2" y="246" fill="#1f2328"><tspan font-weight="bold">31.7 ms</tspan><tspan dx="6" fill="#57606a">· 7 books/page</tspan></text>
+<rect x="480.4" y="259" width="183.2" height="20" fill="#ffffff"/>
+<text x="483.4" y="272" fill="#1f2328"><tspan font-weight="bold">40.3 ms</tspan><tspan dx="6" fill="#57606a">· 10 books/page</tspan></text>
+<rect x="529.2" y="285" width="183.2" height="20" fill="#ffffff"/>
+<text x="532.2" y="298" fill="#1f2328"><tspan font-weight="bold">47.7 ms</tspan><tspan dx="6" fill="#57606a">· 10 books/page</tspan></text>
+<rect x="530.6" y="311" width="175.9" height="20" fill="#ffffff"/>
+<text x="533.6" y="324" fill="#1f2328"><tspan font-weight="bold">47.9 ms</tspan><tspan dx="6" fill="#57606a">· 7 books/page</tspan></text>
+<rect x="570.2" y="337" width="175.9" height="20" fill="#ffffff"/>
+<text x="573.2" y="350" fill="#1f2328"><tspan font-weight="bold">53.8 ms</tspan><tspan dx="6" fill="#57606a">· 9 books/page</tspan></text>
+<rect x="582.0" y="363" width="175.9" height="20" fill="#ffffff"/>
+<text x="585.0" y="376" fill="#1f2328"><tspan font-weight="bold">55.6 ms</tspan><tspan dx="6" fill="#57606a">· 9 books/page</tspan></text>
+<rect x="668.5" y="389" width="175.9" height="20" fill="#ffffff"/>
+<text x="671.5" y="402" fill="#1f2328"><tspan font-weight="bold">68.7 ms</tspan><tspan dx="6" fill="#57606a">· 9 books/page</tspan></text>
+<rect x="673.8" y="415" width="175.9" height="20" fill="#ffffff"/>
+<text x="676.8" y="428" fill="#1f2328"><tspan font-weight="bold">69.5 ms</tspan><tspan dx="6" fill="#57606a">· 9 books/page</tspan></text>
+<text x="12.0" y="460.0" text-anchor="start" fill="#57606a" font-size="12">Fewer books per page means less to draw, so the short bars are not simply faster code.</text>
+<text x="12.0" y="478.0" text-anchor="start" fill="#57606a" font-size="12">Many results cluster around 16 ms, about one emulator frame; differences there say little.</text>
+</svg>

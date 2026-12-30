@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="870" height="502" viewBox="0 0 870 502" font-family="Helvetica, Arial, sans-serif" font-size="13">
+<rect width="870" height="502" fill="#ffffff"/>
+<text x="12.0" y="26.0" text-anchor="start" fill="#1f2328" font-size="16" font-weight="bold">Library: turning back to a page already shown</text>
+<text x="12.0" y="47.0" text-anchor="start" fill="#57606a">Median of 30 page turns in one session. Books per page differ between UIs.</text>
+<text x="202.0" y="90.0" text-anchor="end" fill="#1f2328">m1n1mal + pagecount (mine)</text>
+<rect x="210" y="78" width="248.1" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="116.0" text-anchor="end" fill="#1f2328" font-weight="bold">Stock</text>
+<rect x="210" y="104" width="251.1" height="18" rx="2" fill="#6e7781"/>
+<text x="202.0" y="142.0" text-anchor="end" fill="#1f2328">ZenOS + Bookshelf</text>
+<rect x="210" y="130" width="253.0" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="168.0" text-anchor="end" fill="#1f2328">Bookshelf</text>
+<rect x="210" y="156" width="253.6" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="194.0" text-anchor="end" fill="#1f2328">ZenOS</text>
+<rect x="210" y="182" width="254.0" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="220.0" text-anchor="end" fill="#1f2328">VOS</text>
+<rect x="210" y="208" width="256.6" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="246.0" text-anchor="end" fill="#1f2328">VOS + Bookshelf</text>
+<rect x="210" y="234" width="257.6" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="272.0" text-anchor="end" fill="#1f2328">CyberUI</text>
+<rect x="210" y="260" width="259.2" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="298.0" text-anchor="end" fill="#1f2328">Project:Title + VOS</text>
+<rect x="210" y="286" width="307.2" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="324.0" text-anchor="end" fill="#1f2328">Project:Title</text>
+<rect x="210" y="312" width="337.4" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="350.0" text-anchor="end" fill="#1f2328">SimpleUI + VOS + Bookshelf</text>
+<rect x="210" y="338" width="403.2" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="376.0" text-anchor="end" fill="#1f2328">SimpleUI + VOS</text>
+<rect x="210" y="364" width="439.9" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="402.0" text-anchor="end" fill="#1f2328">SimpleUI</text>
+<rect x="210" y="390" width="460.2" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="428.0" text-anchor="end" fill="#1f2328">SimpleUI + Bookshelf</text>
+<rect x="210" y="416" width="460.8" height="18" rx="2" fill="#a39d92"/>
+<line x1="461.1" y1="70" x2="461.1" y2="438" stroke="#1f2328" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="461.1" y="66.0" text-anchor="middle" fill="#57606a" font-size="11">Stock</text>
+<rect x="461.1" y="77" width="175.9" height="20" fill="#ffffff"/>
+<text x="464.1" y="90" fill="#1f2328"><tspan font-weight="bold">15.4 ms</tspan><tspan dx="6" fill="#57606a">· 6 books/page</tspan></text>
+<rect x="464.1" y="103" width="183.2" height="20" fill="#ffffff"/>
+<text x="467.1" y="116" fill="#1f2328"><tspan font-weight="bold">15.6 ms</tspan><tspan dx="6" fill="#57606a">· 10 books/page</tspan></text>
+<rect x="466.0" y="129" width="175.9" height="20" fill="#ffffff"/>
+<text x="469.0" y="142" fill="#1f2328"><tspan font-weight="bold">15.7 ms</tspan><tspan dx="6" fill="#57606a">· 5 books/page</tspan></text>
+<rect x="466.6" y="155" width="183.2" height="20" fill="#ffffff"/>
+<text x="469.6" y="168" fill="#1f2328"><tspan font-weight="bold">15.8 ms</tspan><tspan dx="6" fill="#57606a">· 10 books/page</tspan></text>
+<rect x="467.0" y="181" width="175.9" height="20" fill="#ffffff"/>
+<text x="470.0" y="194" fill="#1f2328"><tspan font-weight="bold">15.8 ms</tspan><tspan dx="6" fill="#57606a">· 5 books/page</tspan></text>
+<rect x="469.6" y="207" width="183.2" height="20" fill="#ffffff"/>
+<text x="472.6" y="220" fill="#1f2328"><tspan font-weight="bold">15.9 ms</tspan><tspan dx="6" fill="#57606a">· 10 books/page</tspan></text>
+<rect x="470.6" y="233" width="183.2" height="20" fill="#ffffff"/>
+<text x="473.6" y="246" fill="#1f2328"><tspan font-weight="bold">16.0 ms</tspan><tspan dx="6" fill="#57606a">· 10 books/page</tspan></text>
+<rect x="472.2" y="259" width="175.9" height="20" fill="#ffffff"/>
+<text x="475.2" y="272" fill="#1f2328"><tspan font-weight="bold">16.1 ms</tspan><tspan dx="6" fill="#57606a">· 8 books/page</tspan></text>
+<rect x="520.2" y="285" width="175.9" height="20" fill="#ffffff"/>
+<text x="523.2" y="298" fill="#1f2328"><tspan font-weight="bold">19.1 ms</tspan><tspan dx="6" fill="#57606a">· 7 books/page</tspan></text>
+<rect x="550.4" y="311" width="175.9" height="20" fill="#ffffff"/>
+<text x="553.4" y="324" fill="#1f2328"><tspan font-weight="bold">21.0 ms</tspan><tspan dx="6" fill="#57606a">· 7 books/page</tspan></text>
+<rect x="616.2" y="337" width="175.9" height="20" fill="#ffffff"/>
+<text x="619.2" y="350" fill="#1f2328"><tspan font-weight="bold">25.1 ms</tspan><tspan dx="6" fill="#57606a">· 9 books/page</tspan></text>
+<rect x="652.9" y="363" width="175.9" height="20" fill="#ffffff"/>
+<text x="655.9" y="376" fill="#1f2328"><tspan font-weight="bold">27.3 ms</tspan><tspan dx="6" fill="#57606a">· 9 books/page</tspan></text>
+<rect x="673.2" y="389" width="175.9" height="20" fill="#ffffff"/>
+<text x="676.2" y="402" fill="#1f2328"><tspan font-weight="bold">28.6 ms</tspan><tspan dx="6" fill="#57606a">· 9 books/page</tspan></text>
+<rect x="673.8" y="415" width="175.9" height="20" fill="#ffffff"/>
+<text x="676.8" y="428" fill="#1f2328"><tspan font-weight="bold">28.6 ms</tspan><tspan dx="6" fill="#57606a">· 9 books/page</tspan></text>
+<text x="12.0" y="460.0" text-anchor="start" fill="#57606a" font-size="12">Turning to a new page (not shown) is 14–16 ms on every stack, so it does not separate them.</text>
+<text x="12.0" y="478.0" text-anchor="start" fill="#57606a" font-size="12">Many results cluster around 16 ms, about one emulator frame.</text>
+</svg>

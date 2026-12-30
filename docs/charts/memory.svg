@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="870" height="528" viewBox="0 0 870 528" font-family="Helvetica, Arial, sans-serif" font-size="13">
+<rect width="870" height="528" fill="#ffffff"/>
+<text x="12.0" y="26.0" text-anchor="start" fill="#1f2328" font-size="16" font-weight="bold">Memory after a stress sequence</text>
+<text x="12.0" y="47.0" text-anchor="start" fill="#57606a">Lua memory in use after garbage collection, one reading per stack.</text>
+<rect x="12" y="62" width="14" height="14" rx="3" fill="#2a78d6" stroke="#d0d7de"/>
+<text x="31.0" y="74.0" text-anchor="start" fill="#57606a" font-size="12">≤ −33%</text>
+<rect x="87.8" y="62" width="14" height="14" rx="3" fill="#8fb8ea" stroke="#d0d7de"/>
+<text x="106.8" y="74.0" text-anchor="start" fill="#57606a" font-size="12">−32…−20%</text>
+<rect x="177.2" y="62" width="14" height="14" rx="3" fill="#d4e4f7" stroke="#d0d7de"/>
+<text x="196.2" y="74.0" text-anchor="start" fill="#57606a" font-size="12">−19…−15%</text>
+<rect x="266.6" y="62" width="14" height="14" rx="3" fill="#dcd9d2" stroke="#d0d7de"/>
+<text x="285.6" y="74.0" text-anchor="start" fill="#57606a" font-size="12">under ±15%: same</text>
+<rect x="410.40000000000003" y="62" width="14" height="14" rx="3" fill="#f6d2d1" stroke="#d0d7de"/>
+<text x="429.4" y="74.0" text-anchor="start" fill="#57606a" font-size="12">+15…+24%</text>
+<rect x="499.80000000000007" y="62" width="14" height="14" rx="3" fill="#ee9a99" stroke="#d0d7de"/>
+<text x="518.8" y="74.0" text-anchor="start" fill="#57606a" font-size="12">+25…+49%</text>
+<rect x="589.2" y="62" width="14" height="14" rx="3" fill="#e34948" stroke="#d0d7de"/>
+<text x="608.2" y="74.0" text-anchor="start" fill="#57606a" font-size="12">≥ +50%</text>
+<text x="202.0" y="116.0" text-anchor="end" fill="#1f2328">Project:Title</text>
+<rect x="210" y="104" width="216.3" height="18" rx="2" fill="#dcd9d2"/>
+<text x="202.0" y="142.0" text-anchor="end" fill="#1f2328" font-weight="bold">Stock</text>
+<rect x="210" y="130" width="217.4" height="18" rx="2" fill="#6e7781"/>
+<text x="202.0" y="168.0" text-anchor="end" fill="#1f2328">Project:Title + VOS</text>
+<rect x="210" y="156" width="224.8" height="18" rx="2" fill="#dcd9d2"/>
+<text x="202.0" y="194.0" text-anchor="end" fill="#1f2328">VOS</text>
+<rect x="210" y="182" width="227.8" height="18" rx="2" fill="#dcd9d2"/>
+<text x="202.0" y="220.0" text-anchor="end" fill="#1f2328">CyberUI</text>
+<rect x="210" y="208" width="232.9" height="18" rx="2" fill="#dcd9d2"/>
+<text x="202.0" y="246.0" text-anchor="end" fill="#1f2328">m1n1mal + pagecount (mine)</text>
+<rect x="210" y="234" width="272.7" height="18" rx="2" fill="#ee9a99"/>
+<text x="202.0" y="272.0" text-anchor="end" fill="#1f2328">SimpleUI</text>
+<rect x="210" y="260" width="279.2" height="18" rx="2" fill="#ee9a99"/>
+<text x="202.0" y="298.0" text-anchor="end" fill="#1f2328">SimpleUI + VOS</text>
+<rect x="210" y="286" width="308.0" height="18" rx="2" fill="#ee9a99"/>
+<text x="202.0" y="324.0" text-anchor="end" fill="#1f2328">ZenOS</text>
+<rect x="210" y="312" width="323.7" height="18" rx="2" fill="#ee9a99"/>
+<text x="202.0" y="350.0" text-anchor="end" fill="#1f2328">Bookshelf</text>
+<rect x="210" y="338" width="334.3" height="18" rx="2" fill="#e34948"/>
+<text x="202.0" y="376.0" text-anchor="end" fill="#1f2328">VOS + Bookshelf</text>
+<rect x="210" y="364" width="345.7" height="18" rx="2" fill="#e34948"/>
+<text x="202.0" y="402.0" text-anchor="end" fill="#1f2328">SimpleUI + Bookshelf</text>
+<rect x="210" y="390" width="401.9" height="18" rx="2" fill="#e34948"/>
+<text x="202.0" y="428.0" text-anchor="end" fill="#1f2328">SimpleUI + VOS + Bookshelf</text>
+<rect x="210" y="416" width="414.0" height="18" rx="2" fill="#e34948"/>
+<text x="202.0" y="454.0" text-anchor="end" fill="#1f2328">ZenOS + Bookshelf</text>
+<rect x="210" y="442" width="460.8" height="18" rx="2" fill="#e34948"/>
+<line x1="427.4" y1="96" x2="427.4" y2="464" stroke="#1f2328" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="427.4" y="92.0" text-anchor="middle" fill="#57606a" font-size="11">Stock</text>
+<rect x="429.3" y="103" width="102.9" height="20" fill="#ffffff"/>
+<text x="432.3" y="116" fill="#1f2328"><tspan font-weight="bold">13.9 MiB</tspan><tspan dx="6" fill="#57606a">−1%</tspan></text>
+<rect x="430.4" y="129" width="66.4" height="20" fill="#ffffff"/>
+<text x="433.4" y="142" fill="#1f2328"><tspan font-weight="bold">14.0 MiB</tspan></text>
+<rect x="437.8" y="155" width="102.9" height="20" fill="#ffffff"/>
+<text x="440.8" y="168" fill="#1f2328"><tspan font-weight="bold">14.5 MiB</tspan><tspan dx="6" fill="#57606a">+3%</tspan></text>
+<rect x="440.8" y="181" width="102.9" height="20" fill="#ffffff"/>
+<text x="443.8" y="194" fill="#1f2328"><tspan font-weight="bold">14.7 MiB</tspan><tspan dx="6" fill="#57606a">+5%</tspan></text>
+<rect x="445.9" y="207" width="102.9" height="20" fill="#ffffff"/>
+<text x="448.9" y="220" fill="#1f2328"><tspan font-weight="bold">15.0 MiB</tspan><tspan dx="6" fill="#57606a">+7%</tspan></text>
+<rect x="485.7" y="233" width="110.2" height="20" fill="#ffffff"/>
+<text x="488.7" y="246" fill="#1f2328"><tspan font-weight="bold">17.6 MiB</tspan><tspan dx="6" fill="#57606a">+25%</tspan></text>
+<rect x="492.2" y="259" width="110.2" height="20" fill="#ffffff"/>
+<text x="495.2" y="272" fill="#1f2328"><tspan font-weight="bold">18.0 MiB</tspan><tspan dx="6" fill="#57606a">+28%</tspan></text>
+<rect x="521.0" y="285" width="110.2" height="20" fill="#ffffff"/>
+<text x="524.0" y="298" fill="#1f2328"><tspan font-weight="bold">19.8 MiB</tspan><tspan dx="6" fill="#57606a">+42%</tspan></text>
+<rect x="536.7" y="311" width="110.2" height="20" fill="#ffffff"/>
+<text x="539.7" y="324" fill="#1f2328"><tspan font-weight="bold">20.8 MiB</tspan><tspan dx="6" fill="#57606a">+49%</tspan></text>
+<rect x="547.3" y="337" width="110.2" height="20" fill="#ffffff"/>
+<text x="550.3" y="350" fill="#1f2328"><tspan font-weight="bold">21.5 MiB</tspan><tspan dx="6" fill="#57606a">+54%</tspan></text>
+<rect x="558.7" y="363" width="110.2" height="20" fill="#ffffff"/>
+<text x="561.7" y="376" fill="#1f2328"><tspan font-weight="bold">22.3 MiB</tspan><tspan dx="6" fill="#57606a">+59%</tspan></text>
+<rect x="614.9" y="389" width="110.2" height="20" fill="#ffffff"/>
+<text x="617.9" y="402" fill="#1f2328"><tspan font-weight="bold">25.9 MiB</tspan><tspan dx="6" fill="#57606a">+85%</tspan></text>
+<rect x="627.0" y="415" width="110.2" height="20" fill="#ffffff"/>
+<text x="630.0" y="428" fill="#1f2328"><tspan font-weight="bold">26.7 MiB</tspan><tspan dx="6" fill="#57606a">+90%</tspan></text>
+<rect x="673.8" y="441" width="117.5" height="20" fill="#ffffff"/>
+<text x="676.8" y="454" fill="#1f2328"><tspan font-weight="bold">29.7 MiB</tspan><tspan dx="6" fill="#57606a">+112%</tspan></text>
+<text x="12.0" y="486.0" text-anchor="start" fill="#57606a" font-size="12">The stress sequence browses the library and opens books; on every Bookshelf stack it also opens</text>
+<text x="12.0" y="504.0" text-anchor="start" fill="#57606a" font-size="12">the shelf. Unchanged stacks moved up to 10 points against Stock between runs.</text>
+</svg>

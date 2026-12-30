@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="870" height="528" viewBox="0 0 870 528" font-family="Helvetica, Arial, sans-serif" font-size="13">
+<rect width="870" height="528" fill="#ffffff"/>
+<text x="12.0" y="26.0" text-anchor="start" fill="#1f2328" font-size="16" font-weight="bold">Restart to the first screen</text>
+<text x="12.0" y="47.0" text-anchor="start" fill="#57606a">Median of 3 fresh starts. Not like-for-like: stacks start on different screens.</text>
+<rect x="12" y="62" width="14" height="14" rx="3" fill="#bf8700"/>
+<text x="31.0" y="74.0" text-anchor="start" fill="#57606a" font-size="12">first screen is the plugin&#x27;s Home</text>
+<rect x="250" y="62" width="14" height="14" rx="3" fill="#a39d92"/>
+<text x="269.0" y="74.0" text-anchor="start" fill="#57606a" font-size="12">first screen is a library</text>
+<text x="202.0" y="116.0" text-anchor="end" fill="#1f2328">CyberUI</text>
+<rect x="210" y="104" width="288.0" height="18" rx="2" fill="#bf8700"/>
+<text x="202.0" y="142.0" text-anchor="end" fill="#1f2328" font-weight="bold">Stock</text>
+<rect x="210" y="130" width="336.9" height="18" rx="2" fill="#6e7781"/>
+<text x="202.0" y="168.0" text-anchor="end" fill="#1f2328">m1n1mal + pagecount (mine)</text>
+<rect x="210" y="156" width="349.0" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="194.0" text-anchor="end" fill="#1f2328">Bookshelf</text>
+<rect x="210" y="182" width="350.8" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="220.0" text-anchor="end" fill="#1f2328">Project:Title</text>
+<rect x="210" y="208" width="356.7" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="246.0" text-anchor="end" fill="#1f2328">VOS</text>
+<rect x="210" y="234" width="363.8" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="272.0" text-anchor="end" fill="#1f2328">VOS + Bookshelf</text>
+<rect x="210" y="260" width="376.1" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="298.0" text-anchor="end" fill="#1f2328">Project:Title + VOS</text>
+<rect x="210" y="286" width="387.2" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="324.0" text-anchor="end" fill="#1f2328">SimpleUI</text>
+<rect x="210" y="312" width="410.5" height="18" rx="2" fill="#bf8700"/>
+<text x="202.0" y="350.0" text-anchor="end" fill="#1f2328">ZenOS</text>
+<rect x="210" y="338" width="417.7" height="18" rx="2" fill="#bf8700"/>
+<text x="202.0" y="376.0" text-anchor="end" fill="#1f2328">SimpleUI + Bookshelf</text>
+<rect x="210" y="364" width="425.2" height="18" rx="2" fill="#bf8700"/>
+<text x="202.0" y="402.0" text-anchor="end" fill="#1f2328">SimpleUI + VOS + Bookshelf</text>
+<rect x="210" y="390" width="429.4" height="18" rx="2" fill="#bf8700"/>
+<text x="202.0" y="428.0" text-anchor="end" fill="#1f2328">ZenOS + Bookshelf</text>
+<rect x="210" y="416" width="430.1" height="18" rx="2" fill="#bf8700"/>
+<text x="202.0" y="454.0" text-anchor="end" fill="#1f2328">SimpleUI + VOS</text>
+<rect x="210" y="442" width="460.8" height="18" rx="2" fill="#bf8700"/>
+<line x1="546.9" y1="96" x2="546.9" y2="464" stroke="#1f2328" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="546.9" y="92.0" text-anchor="middle" fill="#57606a" font-size="11">Stock</text>
+<rect x="501.0" y="103" width="139.4" height="20" fill="#ffffff"/>
+<text x="504.0" y="116" fill="#1f2328"><tspan font-weight="bold">173 ms</tspan><tspan dx="6" fill="#57606a">→ its Home</tspan></text>
+<rect x="549.9" y="129" width="132.1" height="20" fill="#ffffff"/>
+<text x="552.9" y="142" fill="#1f2328"><tspan font-weight="bold">202 ms</tspan><tspan dx="6" fill="#57606a">→ library</tspan></text>
+<rect x="562.0" y="155" width="161.3" height="20" fill="#ffffff"/>
+<text x="565.0" y="168" fill="#1f2328"><tspan font-weight="bold">209 ms</tspan><tspan dx="6" fill="#57606a">→ its library</tspan></text>
+<rect x="563.8" y="181" width="132.1" height="20" fill="#ffffff"/>
+<text x="566.8" y="194" fill="#1f2328"><tspan font-weight="bold">210 ms</tspan><tspan dx="6" fill="#57606a">→ library</tspan></text>
+<rect x="569.7" y="207" width="132.1" height="20" fill="#ffffff"/>
+<text x="572.7" y="220" fill="#1f2328"><tspan font-weight="bold">214 ms</tspan><tspan dx="6" fill="#57606a">→ library</tspan></text>
+<rect x="576.8" y="233" width="132.1" height="20" fill="#ffffff"/>
+<text x="579.8" y="246" fill="#1f2328"><tspan font-weight="bold">218 ms</tspan><tspan dx="6" fill="#57606a">→ library</tspan></text>
+<rect x="589.1" y="259" width="132.1" height="20" fill="#ffffff"/>
+<text x="592.1" y="272" fill="#1f2328"><tspan font-weight="bold">226 ms</tspan><tspan dx="6" fill="#57606a">→ library</tspan></text>
+<rect x="600.2" y="285" width="132.1" height="20" fill="#ffffff"/>
+<text x="603.2" y="298" fill="#1f2328"><tspan font-weight="bold">232 ms</tspan><tspan dx="6" fill="#57606a">→ library</tspan></text>
+<rect x="623.5" y="311" width="139.4" height="20" fill="#ffffff"/>
+<text x="626.5" y="324" fill="#1f2328"><tspan font-weight="bold">246 ms</tspan><tspan dx="6" fill="#57606a">→ its Home</tspan></text>
+<rect x="630.7" y="337" width="139.4" height="20" fill="#ffffff"/>
+<text x="633.7" y="350" fill="#1f2328"><tspan font-weight="bold">251 ms</tspan><tspan dx="6" fill="#57606a">→ its Home</tspan></text>
+<rect x="638.2" y="363" width="139.4" height="20" fill="#ffffff"/>
+<text x="641.2" y="376" fill="#1f2328"><tspan font-weight="bold">255 ms</tspan><tspan dx="6" fill="#57606a">→ its Home</tspan></text>
+<rect x="642.4" y="389" width="139.4" height="20" fill="#ffffff"/>
+<text x="645.4" y="402" fill="#1f2328"><tspan font-weight="bold">258 ms</tspan><tspan dx="6" fill="#57606a">→ its Home</tspan></text>
+<rect x="643.1" y="415" width="139.4" height="20" fill="#ffffff"/>
+<text x="646.1" y="428" fill="#1f2328"><tspan font-weight="bold">258 ms</tspan><tspan dx="6" fill="#57606a">→ its Home</tspan></text>
+<rect x="673.8" y="441" width="139.4" height="20" fill="#ffffff"/>
+<text x="676.8" y="454" fill="#1f2328"><tspan font-weight="bold">276 ms</tspan><tspan dx="6" fill="#57606a">→ its Home</tspan></text>
+<text x="12.0" y="486.0" text-anchor="start" fill="#57606a" font-size="12">Compare bars of the same colour only. The next chart (restart and open the library) ends on the</text>
+<text x="12.0" y="504.0" text-anchor="start" fill="#57606a" font-size="12">same screen for every stack.</text>
+</svg>

@@ -21,7 +21,7 @@ Dirty-region output records refresh calls, full/partial refresh counts, cumulati
 Bookshelf is a separate widget, not a replacement for KOReader's file browser. The
 `library_*` scenarios (first render, next page, sort, folder navigation) therefore
 measure the stock browser with Bookshelf loaded and idle; the screens for `A_stock` and
-`B_bookshelf` are identical. The scorecard keeps the Bookshelf row for startup and heap,
+`B_bookshelf` are identical. The overview chart keeps the Bookshelf row for startup and heap,
 marked ‡: its library and book cells go through the stock browser (or the other plugin in
 a combined stack), not Bookshelf's own UI, so they are not evidence that Bookshelf makes
 the library faster. Those raw rows still exist locally, but they say nothing about using

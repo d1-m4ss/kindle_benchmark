@@ -42,7 +42,7 @@ The table uses the current `versions.lock.json` for the latest run; earlier roun
 
 ### Baseline change
 
-For `2026-12-30-*` SimpleUI 3.2.0 → 3.2.1, Bookshelf 7.0.0 → 7.0.2, Bookends 6.0.1 → 6.1.0 and CyberUI 1.6.1 → 1.6.2; the others had no newer stable release. The harness and runner are unchanged from 2026-12-27. A second Bookshelf-at-defaults control was added because the first moved from December; both showed the same direction.
+For `2026-12-30-*` SimpleUI 3.2.0 → 3.2.1, Bookshelf 7.0.0 → 7.0.2, Bookends 6.0.1 → 6.1.0 and CyberUI 1.6.1 → 1.6.2; the others had no newer stable release. The harness and runner are unchanged from 2026-12-27. A second Bookshelf-at-defaults control was added because the first differed from 2026-12-27; both showed the same direction.
 
 For `2026-12-27-*` SimpleUI 3.1.1 → 3.2.0, ZenOS v4.3.2 → v4.4.2, Bookshelf v6.6.1 → v7.0.0, Bookends v5.31.0 → v6.0.1, VOS v1.4.1 → v1.4.2 and CyberUI v1.5.0 → v1.6.1; the others had no newer stable release. The harness follows SimpleUI 3.2, which keeps its Home open under the library, so these campaigns are not comparable with earlier ones except against their own Stock.
 

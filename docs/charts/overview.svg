@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="776" height="762" viewBox="0 0 776 762" font-family="Helvetica, Arial, sans-serif" font-size="13">
+<rect width="776" height="762" fill="#ffffff"/>
+<text x="12.0" y="26.0" text-anchor="start" fill="#1f2328" font-size="16" font-weight="bold">KOReader UI plugins against Stock: the overall picture</text>
+<text x="12.0" y="47.0" text-anchor="start" fill="#57606a">Real library of 2,692 EPUBs, emulator. Each cell: result and difference from Stock. Lower is better.</text>
+<text x="335.0" y="68.0" text-anchor="middle" fill="#1f2328" font-weight="bold">Restart</text>
+<text x="335.0" y="84.0" text-anchor="middle" fill="#57606a">+ open library</text>
+<text x="505.0" y="68.0" text-anchor="middle" fill="#1f2328" font-weight="bold">Open</text>
+<text x="505.0" y="84.0" text-anchor="middle" fill="#57606a">a book</text>
+<text x="675.0" y="68.0" text-anchor="middle" fill="#1f2328" font-weight="bold">Memory</text>
+<text x="675.0" y="84.0" text-anchor="middle" fill="#57606a">after stress</text>
+<text x="240.0" y="117.0" text-anchor="end" fill="#1f2328" font-weight="bold">Stock</text>
+<rect x="251" y="93" width="168" height="38" rx="3" fill="#6e7781"/>
+<text x="335.0" y="109.0" text-anchor="middle" fill="#ffffff" font-weight="bold">267 ms</text>
+<text x="335.0" y="124.0" text-anchor="middle" fill="#ffffff" font-size="11">Stock</text>
+<rect x="421" y="93" width="168" height="38" rx="3" fill="#6e7781"/>
+<text x="505.0" y="109.0" text-anchor="middle" fill="#ffffff" font-weight="bold">98 ms</text>
+<text x="505.0" y="124.0" text-anchor="middle" fill="#ffffff" font-size="11">Stock</text>
+<rect x="591" y="93" width="168" height="38" rx="3" fill="#6e7781"/>
+<text x="675.0" y="109.0" text-anchor="middle" fill="#ffffff" font-weight="bold">14.0 MiB</text>
+<text x="675.0" y="124.0" text-anchor="middle" fill="#ffffff" font-size="11">Stock</text>
+<text x="240.0" y="157.0" text-anchor="end" fill="#1f2328">CyberUI</text>
+<rect x="251" y="133" width="168" height="38" rx="3" fill="#d4e4f7"/>
+<text x="335.0" y="149.0" text-anchor="middle" fill="#1f2328" font-weight="bold">227 ms</text>
+<text x="335.0" y="164.0" text-anchor="middle" fill="#1f2328" font-size="11">−15%</text>
+<rect x="421" y="133" width="168" height="38" rx="3" fill="#dcd9d2"/>
+<text x="505.0" y="149.0" text-anchor="middle" fill="#1f2328" font-weight="bold">111 ms</text>
+<text x="505.0" y="164.0" text-anchor="middle" fill="#1f2328" font-size="11">+13%</text>
+<rect x="591" y="133" width="168" height="38" rx="3" fill="#dcd9d2"/>
+<text x="675.0" y="149.0" text-anchor="middle" fill="#1f2328" font-weight="bold">15.0 MiB</text>
+<text x="675.0" y="164.0" text-anchor="middle" fill="#1f2328" font-size="11">+7%</text>
+<text x="240.0" y="197.0" text-anchor="end" fill="#1f2328">m1n1mal + pagecount (mine)</text>
+<rect x="251" y="173" width="168" height="38" rx="3" fill="#dcd9d2"/>
+<text x="335.0" y="189.0" text-anchor="middle" fill="#1f2328" font-weight="bold">250 ms</text>
+<text x="335.0" y="204.0" text-anchor="middle" fill="#1f2328" font-size="11">−6%</text>
+<rect x="421" y="173" width="168" height="38" rx="3" fill="#dcd9d2"/>
+<text x="505.0" y="189.0" text-anchor="middle" fill="#1f2328" font-weight="bold">92 ms</text>
+<text x="505.0" y="204.0" text-anchor="middle" fill="#1f2328" font-size="11">−6%</text>
+<rect x="591" y="173" width="168" height="38" rx="3" fill="#ee9a99"/>
+<text x="675.0" y="189.0" text-anchor="middle" fill="#1f2328" font-weight="bold">17.6 MiB</text>
+<text x="675.0" y="204.0" text-anchor="middle" fill="#1f2328" font-size="11">+25%</text>
+<text x="240.0" y="237.0" text-anchor="end" fill="#1f2328">Bookshelf ‡</text>
+<rect x="251" y="213" width="168" height="38" rx="3" fill="#dcd9d2"/>
+<text x="335.0" y="229.0" text-anchor="middle" fill="#1f2328" font-weight="bold">275 ms</text>
+<text x="335.0" y="244.0" text-anchor="middle" fill="#1f2328" font-size="11">+3%</text>
+<rect x="421" y="213" width="168" height="38" rx="3" fill="#dcd9d2"/>
+<text x="505.0" y="229.0" text-anchor="middle" fill="#1f2328" font-weight="bold">107 ms</text>
+<text x="505.0" y="244.0" text-anchor="middle" fill="#1f2328" font-size="11">+9%</text>
+<rect x="591" y="213" width="168" height="38" rx="3" fill="#e34948"/>
+<text x="675.0" y="229.0" text-anchor="middle" fill="#ffffff" font-weight="bold">21.5 MiB</text>
+<text x="675.0" y="244.0" text-anchor="middle" fill="#ffffff" font-size="11">+54%</text>
+<text x="240.0" y="277.0" text-anchor="end" fill="#1f2328">Project:Title</text>
+<rect x="251" y="253" width="168" height="38" rx="3" fill="#dcd9d2"/>
+<text x="335.0" y="269.0" text-anchor="middle" fill="#1f2328" font-weight="bold">284 ms</text>
+<text x="335.0" y="284.0" text-anchor="middle" fill="#1f2328" font-size="11">+7%</text>
+<rect x="421" y="253" width="168" height="38" rx="3" fill="#dcd9d2"/>
+<text x="505.0" y="269.0" text-anchor="middle" fill="#1f2328" font-weight="bold">96 ms</text>
+<text x="505.0" y="284.0" text-anchor="middle" fill="#1f2328" font-size="11">−2%</text>
+<rect x="591" y="253" width="168" height="38" rx="3" fill="#dcd9d2"/>
+<text x="675.0" y="269.0" text-anchor="middle" fill="#1f2328" font-weight="bold">13.9 MiB</text>
+<text x="675.0" y="284.0" text-anchor="middle" fill="#1f2328" font-size="11">−1%</text>
+<text x="240.0" y="317.0" text-anchor="end" fill="#1f2328">VOS</text>
+<rect x="251" y="293" width="168" height="38" rx="3" fill="#dcd9d2"/>
+<text x="335.0" y="309.0" text-anchor="middle" fill="#1f2328" font-weight="bold">293 ms</text>
+<text x="335.0" y="324.0" text-anchor="middle" fill="#1f2328" font-size="11">+10%</text>
+<rect x="421" y="293" width="168" height="38" rx="3" fill="#dcd9d2"/>
+<text x="505.0" y="309.0" text-anchor="middle" fill="#1f2328" font-weight="bold">101 ms</text>
+<text x="505.0" y="324.0" text-anchor="middle" fill="#1f2328" font-size="11">+3%</text>
+<rect x="591" y="293" width="168" height="38" rx="3" fill="#dcd9d2"/>
+<text x="675.0" y="309.0" text-anchor="middle" fill="#1f2328" font-weight="bold">14.7 MiB</text>
+<text x="675.0" y="324.0" text-anchor="middle" fill="#1f2328" font-size="11">+5%</text>
+<text x="240.0" y="357.0" text-anchor="end" fill="#1f2328">VOS + Bookshelf ‡</text>
+<rect x="251" y="333" width="168" height="38" rx="3" fill="#f6d2d1"/>
+<text x="335.0" y="349.0" text-anchor="middle" fill="#1f2328" font-weight="bold">322 ms</text>
+<text x="335.0" y="364.0" text-anchor="middle" fill="#1f2328" font-size="11">+21%</text>
+<rect x="421" y="333" width="168" height="38" rx="3" fill="#f6d2d1"/>
+<text x="505.0" y="349.0" text-anchor="middle" fill="#1f2328" font-weight="bold">113 ms</text>
+<text x="505.0" y="364.0" text-anchor="middle" fill="#1f2328" font-size="11">+15%</text>
+<rect x="591" y="333" width="168" height="38" rx="3" fill="#e34948"/>
+<text x="675.0" y="349.0" text-anchor="middle" fill="#ffffff" font-weight="bold">22.3 MiB</text>
+<text x="675.0" y="364.0" text-anchor="middle" fill="#ffffff" font-size="11">+59%</text>
+<text x="240.0" y="397.0" text-anchor="end" fill="#1f2328">ZenOS</text>
+<rect x="251" y="373" width="168" height="38" rx="3" fill="#ee9a99"/>
+<text x="335.0" y="389.0" text-anchor="middle" fill="#1f2328" font-weight="bold">336 ms</text>
+<text x="335.0" y="404.0" text-anchor="middle" fill="#1f2328" font-size="11">+26%</text>
+<rect x="421" y="373" width="168" height="38" rx="3" fill="#dcd9d2"/>
+<text x="505.0" y="389.0" text-anchor="middle" fill="#1f2328" font-weight="bold">103 ms</text>
+<text x="505.0" y="404.0" text-anchor="middle" fill="#1f2328" font-size="11">+5%</text>
+<rect x="591" y="373" width="168" height="38" rx="3" fill="#ee9a99"/>
+<text x="675.0" y="389.0" text-anchor="middle" fill="#1f2328" font-weight="bold">20.8 MiB</text>
+<text x="675.0" y="404.0" text-anchor="middle" fill="#1f2328" font-size="11">+49%</text>
+<text x="240.0" y="437.0" text-anchor="end" fill="#1f2328">Project:Title + VOS</text>
+<rect x="251" y="413" width="168" height="38" rx="3" fill="#ee9a99"/>
+<text x="335.0" y="429.0" text-anchor="middle" fill="#1f2328" font-weight="bold">337 ms</text>
+<text x="335.0" y="444.0" text-anchor="middle" fill="#1f2328" font-size="11">+26%</text>
+<rect x="421" y="413" width="168" height="38" rx="3" fill="#dcd9d2"/>
+<text x="505.0" y="429.0" text-anchor="middle" fill="#1f2328" font-weight="bold">107 ms</text>
+<text x="505.0" y="444.0" text-anchor="middle" fill="#1f2328" font-size="11">+9%</text>
+<rect x="591" y="413" width="168" height="38" rx="3" fill="#dcd9d2"/>
+<text x="675.0" y="429.0" text-anchor="middle" fill="#1f2328" font-weight="bold">14.5 MiB</text>
+<text x="675.0" y="444.0" text-anchor="middle" fill="#1f2328" font-size="11">+3%</text>
+<text x="240.0" y="477.0" text-anchor="end" fill="#1f2328">ZenOS + Bookshelf ‡</text>
+<rect x="251" y="453" width="168" height="38" rx="3" fill="#ee9a99"/>
+<text x="335.0" y="469.0" text-anchor="middle" fill="#1f2328" font-weight="bold">344 ms</text>
+<text x="335.0" y="484.0" text-anchor="middle" fill="#1f2328" font-size="11">+29%</text>
+<rect x="421" y="453" width="168" height="38" rx="3" fill="#f6d2d1"/>
+<text x="505.0" y="469.0" text-anchor="middle" fill="#1f2328" font-weight="bold">117 ms</text>
+<text x="505.0" y="484.0" text-anchor="middle" fill="#1f2328" font-size="11">+19%</text>
+<rect x="591" y="453" width="168" height="38" rx="3" fill="#e34948"/>
+<text x="675.0" y="469.0" text-anchor="middle" fill="#ffffff" font-weight="bold">29.7 MiB</text>
+<text x="675.0" y="484.0" text-anchor="middle" fill="#ffffff" font-size="11">+112%</text>
+<text x="240.0" y="517.0" text-anchor="end" fill="#1f2328">SimpleUI + VOS + Bookshelf ‡</text>
+<rect x="251" y="493" width="168" height="38" rx="3" fill="#e34948"/>
+<text x="335.0" y="509.0" text-anchor="middle" fill="#ffffff" font-weight="bold">422 ms</text>
+<text x="335.0" y="524.0" text-anchor="middle" fill="#ffffff" font-size="11">+58%</text>
+<rect x="421" y="493" width="168" height="38" rx="3" fill="#ee9a99"/>
+<text x="505.0" y="509.0" text-anchor="middle" fill="#1f2328" font-weight="bold">123 ms</text>
+<text x="505.0" y="524.0" text-anchor="middle" fill="#1f2328" font-size="11">+25%</text>
+<rect x="591" y="493" width="168" height="38" rx="3" fill="#e34948"/>
+<text x="675.0" y="509.0" text-anchor="middle" fill="#ffffff" font-weight="bold">26.7 MiB</text>
+<text x="675.0" y="524.0" text-anchor="middle" fill="#ffffff" font-size="11">+90%</text>
+<text x="240.0" y="557.0" text-anchor="end" fill="#1f2328">SimpleUI</text>
+<rect x="251" y="533" width="168" height="38" rx="3" fill="#e34948"/>
+<text x="335.0" y="549.0" text-anchor="middle" fill="#ffffff" font-weight="bold">432 ms</text>
+<text x="335.0" y="564.0" text-anchor="middle" fill="#ffffff" font-size="11">+62%</text>
+<rect x="421" y="533" width="168" height="38" rx="3" fill="#dcd9d2"/>
+<text x="505.0" y="549.0" text-anchor="middle" fill="#1f2328" font-weight="bold">102 ms</text>
+<text x="505.0" y="564.0" text-anchor="middle" fill="#1f2328" font-size="11">+4%</text>
+<rect x="591" y="533" width="168" height="38" rx="3" fill="#ee9a99"/>
+<text x="675.0" y="549.0" text-anchor="middle" fill="#1f2328" font-weight="bold">18.0 MiB</text>
+<text x="675.0" y="564.0" text-anchor="middle" fill="#1f2328" font-size="11">+28%</text>
+<text x="240.0" y="597.0" text-anchor="end" fill="#1f2328">SimpleUI + Bookshelf ‡</text>
+<rect x="251" y="573" width="168" height="38" rx="3" fill="#e34948"/>
+<text x="335.0" y="589.0" text-anchor="middle" fill="#ffffff" font-weight="bold">443 ms</text>
+<text x="335.0" y="604.0" text-anchor="middle" fill="#ffffff" font-size="11">+66%</text>
+<rect x="421" y="573" width="168" height="38" rx="3" fill="#dcd9d2"/>
+<text x="505.0" y="589.0" text-anchor="middle" fill="#1f2328" font-weight="bold">108 ms</text>
+<text x="505.0" y="604.0" text-anchor="middle" fill="#1f2328" font-size="11">+10%</text>
+<rect x="591" y="573" width="168" height="38" rx="3" fill="#e34948"/>
+<text x="675.0" y="589.0" text-anchor="middle" fill="#ffffff" font-weight="bold">25.9 MiB</text>
+<text x="675.0" y="604.0" text-anchor="middle" fill="#ffffff" font-size="11">+85%</text>
+<text x="240.0" y="637.0" text-anchor="end" fill="#1f2328">SimpleUI + VOS</text>
+<rect x="251" y="613" width="168" height="38" rx="3" fill="#e34948"/>
+<text x="335.0" y="629.0" text-anchor="middle" fill="#ffffff" font-weight="bold">456 ms</text>
+<text x="335.0" y="644.0" text-anchor="middle" fill="#ffffff" font-size="11">+71%</text>
+<rect x="421" y="613" width="168" height="38" rx="3" fill="#f6d2d1"/>
+<text x="505.0" y="629.0" text-anchor="middle" fill="#1f2328" font-weight="bold">113 ms</text>
+<text x="505.0" y="644.0" text-anchor="middle" fill="#1f2328" font-size="11">+15%</text>
+<rect x="591" y="613" width="168" height="38" rx="3" fill="#ee9a99"/>
+<text x="675.0" y="629.0" text-anchor="middle" fill="#1f2328" font-weight="bold">19.8 MiB</text>
+<text x="675.0" y="644.0" text-anchor="middle" fill="#1f2328" font-size="11">+42%</text>
+<rect x="12" y="670" width="14" height="14" rx="3" fill="#2a78d6" stroke="#d0d7de"/>
+<text x="31.0" y="682.0" text-anchor="start" fill="#57606a" font-size="12">≤ −33%</text>
+<rect x="87.8" y="670" width="14" height="14" rx="3" fill="#8fb8ea" stroke="#d0d7de"/>
+<text x="106.8" y="682.0" text-anchor="start" fill="#57606a" font-size="12">−32…−20%</text>
+<rect x="177.2" y="670" width="14" height="14" rx="3" fill="#d4e4f7" stroke="#d0d7de"/>
+<text x="196.2" y="682.0" text-anchor="start" fill="#57606a" font-size="12">−19…−15%</text>
+<rect x="266.6" y="670" width="14" height="14" rx="3" fill="#dcd9d2" stroke="#d0d7de"/>
+<text x="285.6" y="682.0" text-anchor="start" fill="#57606a" font-size="12">under ±15%: same</text>
+<rect x="410.40000000000003" y="670" width="14" height="14" rx="3" fill="#f6d2d1" stroke="#d0d7de"/>
+<text x="429.4" y="682.0" text-anchor="start" fill="#57606a" font-size="12">+15…+24%</text>
+<rect x="499.80000000000007" y="670" width="14" height="14" rx="3" fill="#ee9a99" stroke="#d0d7de"/>
+<text x="518.8" y="682.0" text-anchor="start" fill="#57606a" font-size="12">+25…+49%</text>
+<rect x="589.2" y="670" width="14" height="14" rx="3" fill="#e34948" stroke="#d0d7de"/>
+<text x="608.2" y="682.0" text-anchor="start" fill="#57606a" font-size="12">≥ +50%</text>
+<text x="12.0" y="706.0" text-anchor="start" fill="#57606a" font-size="12">Stock = KOReader without UI plugins. Blue: faster or lighter than Stock; red: slower or heavier; gray: under 15%, treat as the same.</text>
+<text x="12.0" y="724.0" text-anchor="start" fill="#57606a" font-size="12">‡ With Bookshelf installed: the shelf is a separate screen with its own chart. Memory on these stacks includes opening the shelf.</text>
+<text x="12.0" y="742.0" text-anchor="start" fill="#57606a" font-size="12">Restart + open library ends on each stack&#x27;s library, which shows 5–10 books per page. Other tests have their own charts below.</text>
+</svg>

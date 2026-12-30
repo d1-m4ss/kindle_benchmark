@@ -8,28 +8,29 @@ This repository measures the performance and retained runtime cost of KOReader U
 
 All 14 stacks were re-measured on one harness with the latest stable releases: SimpleUI 3.2.1, ZenOS v4.4.2, Bookshelf v7.0.2, Bookends v6.1.0, VOS v1.4.2, Project:Title 2026.07-v3.8.3 and CyberUI v1.6.2. KOReader v2026.07.2, 2,692-book real library, headless SDL emulator on an Apple Silicon macOS host. ZenOS v4.5 was still a prerelease and is not pinned.
 
-![Every stack against Stock](docs/charts/scorecard.svg)
+![Every stack against Stock: the overall picture](docs/charts/overview.svg)
 
-Single-plugin stacks against Stock in the same run; the chart covers all 14 stacks including combinations.
+- **Closest to Stock:** Project:Title, within 11% of Stock on every headline timing and 13.9 MiB heap against Stock's 14.0. Bookshelf alone is +3% on restart + library but holds 7.5 MiB more heap.
+- **Fastest start:** CyberUI, −15% to the library (−7% in the 2026-12-27 run, where Stock was 15 ms faster). **Slowest:** the SimpleUI stacks, +58% to +71% to the library; ZenOS, Project:Title + VOS and ZenOS + Bookshelf follow at +26% to +29%.
+- **Heaviest:** the Bookshelf stacks (21.5–29.7 MiB) and ZenOS (20.8 MiB).
+- **Since 2026-12-27:** Bookshelf 7.0.2 at its own defaults was slower as a start page and heavier after stress in both control runs (391–397 ms to the first screen and 24.0–24.5 MiB, against 364 ms and 22.4 MiB before); the cause was not isolated. With Bookends 6.1.0 the median page turn is 10.3–11.0 ms against 3.9–4.3 ms on Stock in four controls (7–8 of 10 turns take 10 ms or more, against 1–2 of 10), and heap is 8.2–9.9 MiB higher. SimpleUI 3.2.1 and CyberUI 1.6.2 stayed within run-to-run movement.
+- **Caveats:** emulator only. The main campaign is one pass; unchanged stacks moved up to 13 percentage points against Stock on open book, 10 on heap and 25 on close book between runs, so differences under 15% are treated as noise. SimpleUI + VOS and SimpleUI + VOS + Bookshelf failed one of ten folder-enter iterations in CoverBrowser (`listmenu.lua:324`); that test is not in the charts.
 
-| Stack | Restart → library | Heap after stress | Close book § | Verdict |
-|---|---:|---:|---:|---|
-| Stock | 267 ms | 14.0 MiB | 28.5 ms | baseline |
-| Project:Title | 284 ms (+7%) | 13.9 MiB | 27.6 ms | light, close to Stock |
-| Bookshelf ‡ | 275 ms (+3%) | 21.5 MiB | 31.9 ms | close on time; +7.5 MiB heap |
-| VOS | 293 ms (+10%) | 14.7 MiB | 45.1 ms | light memory, slower close |
-| ZenOS | 336 ms (+26%) | 20.8 MiB | 26.4 ms | start and heap cost; closes to Home |
-| SimpleUI | 432 ms (+62%) | 18.0 MiB | 20.1 ms | slowest start; closes to Home |
-| CyberUI † | 227 ms (−15%) | 15.0 MiB | 12.9 ms | fastest start; closes to Home; parked-book caveat |
-| m1n1mal + pagecount | 250 ms (−6%) | 17.6 MiB | 26.0 ms | my local, unpublished reference plugin |
+### Per test
 
-‡ Bookshelf installed: its library and book rows go through Stock's browser; its shelf has separate scenarios. † CyberUI keeps the book open under its home and closes it later. § `close_book` returns to Home on SimpleUI, ZenOS and CyberUI and on stacks containing one of those shells; it returns to the library on Stock and the remaining stacks. Close-book times are therefore not like-for-like.
+The headline tests are coloured against Stock (gray: under 15%, treated as the same); restart + library ends on each stack's own library, and memory on Bookshelf stacks includes opening the shelf. Restart to the first screen, library render, library paging and close book use neutral colours, because the stacks do different work there (the first screen, books per page, the screen a closed book returns to).
 
-- **Start and memory:** Project:Title stays within 11% of Stock on every headline timing and holds 13.9 MiB. CyberUI is fastest to start; SimpleUI is slowest but holds 18.0 MiB. Bookshelf stacks are the heaviest because the stress sequence also opens the shelf.
-- **What changed since 2026-12-27:** Bookshelf 7.0.2 at its defaults was slower as a start page and heavier after stress in both control runs (391–397 ms to first screen and 24.0–24.5 MiB, against 364 ms and 22.4 MiB before). Bookends 6.1.0 adds about 6–7 ms per page turn and 8–10 MiB heap in four controls. SimpleUI 3.2.1 and CyberUI 1.6.2 were within run-to-run movement.
-- **Caveats:** emulator only. The known folder-enter failure in CoverBrowser remains for SimpleUI + VOS and SimpleUI + VOS + Bookshelf (`listmenu.lua:324`). The main campaign is one pass on AC power; small differences are noise. Full caveats, controls and numbers are in the report.
+![Restart to the first screen](docs/charts/restart_first_screen.svg)
+![Restart and open the library](docs/charts/restart_library.svg)
+![Open a book](docs/charts/open_book.svg)
+![Memory after stress](docs/charts/memory.svg)
+![Library first render](docs/charts/library_render.svg)
+![Library cached paging](docs/charts/library_paging.svg)
+![Close a book](docs/charts/close_book.svg)
+![Bookshelf's own shelf](docs/charts/bookshelf_shelf.svg)
+![Bookends control](docs/charts/bookends.svg)
 
-Full report: [2026-12-30](docs/reports/2026-12-30.md) · [Reddit post](docs/reddit/2026-12-30.html) · [PNG scorecard](docs/charts/scorecard-reddit.png) · [Phase 1](results/runs/2026-12-30-latest/phase1/REPORT.md) · [Phase 2](results/runs/2026-12-30-latest/phase2/REPORT.md) · [Previous rounds](docs/CAMPAIGNS.md)
+Full report: [2026-12-30](docs/reports/2026-12-30.md) · [Phase 1](results/runs/2026-12-30-latest/phase1/REPORT.md) · [Phase 2](results/runs/2026-12-30-latest/phase2/REPORT.md) · [Previous rounds](docs/CAMPAIGNS.md)
 
 ## Documentation
 
@@ -45,4 +46,4 @@ Full report: [2026-12-30](docs/reports/2026-12-30.md) · [Reddit post](docs/redd
 
 ## License
 
-Copyright (C) 2026 Dmytro Stadnik. The original code in this repository is licensed under the GNU Affero General Public License, version 3 or later ([AGPL-3.0-or-later](LICENSE)). KOReader and third-party plugins retain their own licences and copyrights.
+Copyright (C) 2026 d1-m4ss. The original code in this repository is licensed under the GNU Affero General Public License, version 3 or later ([AGPL-3.0-or-later](LICENSE)). KOReader and third-party plugins retain their own licences and copyrights.

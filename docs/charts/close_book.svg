@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="870" height="546" viewBox="0 0 870 546" font-family="Helvetica, Arial, sans-serif" font-size="13">
+<rect width="870" height="546" fill="#ffffff"/>
+<text x="12.0" y="26.0" text-anchor="start" fill="#1f2328" font-size="16" font-weight="bold">Close a book</text>
+<text x="12.0" y="47.0" text-anchor="start" fill="#57606a">Median of 10 tries in one session. Not like-for-like: stacks end on different screens.</text>
+<rect x="12" y="62" width="14" height="14" rx="3" fill="#bf8700"/>
+<text x="31.0" y="74.0" text-anchor="start" fill="#57606a" font-size="12">ends on the plugin&#x27;s Home</text>
+<rect x="210" y="62" width="14" height="14" rx="3" fill="#a39d92"/>
+<text x="229.0" y="74.0" text-anchor="start" fill="#57606a" font-size="12">ends on the library</text>
+<text x="202.0" y="116.0" text-anchor="end" fill="#1f2328">CyberUI</text>
+<rect x="210" y="104" width="102.9" height="18" rx="2" fill="#bf8700"/>
+<text x="202.0" y="142.0" text-anchor="end" fill="#1f2328">SimpleUI + Bookshelf</text>
+<rect x="210" y="130" width="159.0" height="18" rx="2" fill="#bf8700"/>
+<text x="202.0" y="168.0" text-anchor="end" fill="#1f2328">SimpleUI</text>
+<rect x="210" y="156" width="160.1" height="18" rx="2" fill="#bf8700"/>
+<text x="202.0" y="194.0" text-anchor="end" fill="#1f2328">SimpleUI + VOS + Bookshelf</text>
+<rect x="210" y="182" width="173.0" height="18" rx="2" fill="#bf8700"/>
+<text x="202.0" y="220.0" text-anchor="end" fill="#1f2328">m1n1mal + pagecount (mine)</text>
+<rect x="210" y="208" width="207.2" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="246.0" text-anchor="end" fill="#1f2328">ZenOS</text>
+<rect x="210" y="234" width="210.1" height="18" rx="2" fill="#bf8700"/>
+<text x="202.0" y="272.0" text-anchor="end" fill="#1f2328">Project:Title</text>
+<rect x="210" y="260" width="219.6" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="298.0" text-anchor="end" fill="#1f2328" font-weight="bold">Stock</text>
+<rect x="210" y="286" width="227.0" height="18" rx="2" fill="#6e7781"/>
+<text x="202.0" y="324.0" text-anchor="end" fill="#1f2328">SimpleUI + VOS</text>
+<rect x="210" y="312" width="245.2" height="18" rx="2" fill="#bf8700"/>
+<text x="202.0" y="350.0" text-anchor="end" fill="#1f2328">Bookshelf</text>
+<rect x="210" y="338" width="253.8" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="376.0" text-anchor="end" fill="#1f2328">VOS</text>
+<rect x="210" y="364" width="358.5" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="402.0" text-anchor="end" fill="#1f2328">VOS + Bookshelf</text>
+<rect x="210" y="390" width="369.9" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="428.0" text-anchor="end" fill="#1f2328">Project:Title + VOS</text>
+<rect x="210" y="416" width="425.6" height="18" rx="2" fill="#a39d92"/>
+<text x="202.0" y="454.0" text-anchor="end" fill="#1f2328">ZenOS + Bookshelf</text>
+<rect x="210" y="442" width="460.8" height="18" rx="2" fill="#bf8700"/>
+<line x1="437.0" y1="96" x2="437.0" y2="464" stroke="#1f2328" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="437.0" y="92.0" text-anchor="middle" fill="#57606a" font-size="11">Stock</text>
+<rect x="315.9" y="103" width="321.9" height="20" fill="#ffffff"/>
+<text x="318.9" y="116" fill="#1f2328"><tspan font-weight="bold">12.9 ms</tspan><tspan dx="6" fill="#57606a">→ Home, book stays open underneath</tspan></text>
+<rect x="372.0" y="129" width="117.5" height="20" fill="#ffffff"/>
+<text x="375.0" y="142" fill="#1f2328"><tspan font-weight="bold">20.0 ms</tspan><tspan dx="6" fill="#57606a">→ Home</tspan></text>
+<rect x="373.1" y="155" width="117.5" height="20" fill="#ffffff"/>
+<text x="376.1" y="168" fill="#1f2328"><tspan font-weight="bold">20.1 ms</tspan><tspan dx="6" fill="#57606a">→ Home</tspan></text>
+<rect x="386.0" y="181" width="117.5" height="20" fill="#ffffff"/>
+<text x="389.0" y="194" fill="#1f2328"><tspan font-weight="bold">21.7 ms</tspan><tspan dx="6" fill="#57606a">→ Home</tspan></text>
+<rect x="420.2" y="207" width="139.4" height="20" fill="#ffffff"/>
+<text x="423.2" y="220" fill="#1f2328"><tspan font-weight="bold">26.0 ms</tspan><tspan dx="6" fill="#57606a">→ library</tspan></text>
+<rect x="423.1" y="233" width="117.5" height="20" fill="#ffffff"/>
+<text x="426.1" y="246" fill="#1f2328"><tspan font-weight="bold">26.4 ms</tspan><tspan dx="6" fill="#57606a">→ Home</tspan></text>
+<rect x="432.6" y="259" width="139.4" height="20" fill="#ffffff"/>
+<text x="435.6" y="272" fill="#1f2328"><tspan font-weight="bold">27.6 ms</tspan><tspan dx="6" fill="#57606a">→ library</tspan></text>
+<rect x="440.0" y="285" width="139.4" height="20" fill="#ffffff"/>
+<text x="443.0" y="298" fill="#1f2328"><tspan font-weight="bold">28.5 ms</tspan><tspan dx="6" fill="#57606a">→ library</tspan></text>
+<rect x="458.2" y="311" width="117.5" height="20" fill="#ffffff"/>
+<text x="461.2" y="324" fill="#1f2328"><tspan font-weight="bold">30.8 ms</tspan><tspan dx="6" fill="#57606a">→ Home</tspan></text>
+<rect x="466.8" y="337" width="139.4" height="20" fill="#ffffff"/>
+<text x="469.8" y="350" fill="#1f2328"><tspan font-weight="bold">31.9 ms</tspan><tspan dx="6" fill="#57606a">→ library</tspan></text>
+<rect x="571.5" y="363" width="139.4" height="20" fill="#ffffff"/>
+<text x="574.5" y="376" fill="#1f2328"><tspan font-weight="bold">45.1 ms</tspan><tspan dx="6" fill="#57606a">→ library</tspan></text>
+<rect x="582.9" y="389" width="139.4" height="20" fill="#ffffff"/>
+<text x="585.9" y="402" fill="#1f2328"><tspan font-weight="bold">46.5 ms</tspan><tspan dx="6" fill="#57606a">→ library</tspan></text>
+<rect x="638.6" y="415" width="139.4" height="20" fill="#ffffff"/>
+<text x="641.6" y="428" fill="#1f2328"><tspan font-weight="bold">53.5 ms</tspan><tspan dx="6" fill="#57606a">→ library</tspan></text>
+<rect x="673.8" y="441" width="117.5" height="20" fill="#ffffff"/>
+<text x="676.8" y="454" fill="#1f2328"><tspan font-weight="bold">57.9 ms</tspan><tspan dx="6" fill="#57606a">→ Home</tspan></text>
+<text x="12.0" y="486.0" text-anchor="start" fill="#57606a" font-size="12">Compare bars of the same colour only. This test is also noisy: unchanged stacks moved up to 25</text>
+<text x="12.0" y="504.0" text-anchor="start" fill="#57606a" font-size="12">points against Stock between runs. CyberUI closes the book later, outside the timed window (its default).</text>
+<text x="12.0" y="522.0" text-anchor="start" fill="#57606a" font-size="12">On the SimpleUI and ZenOS stacks the paint of their Home at the end was not confirmed; those bars may be short.</text>
+</svg>
