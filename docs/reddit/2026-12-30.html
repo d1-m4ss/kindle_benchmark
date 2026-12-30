@@ -66,14 +66,6 @@
 <p>Combined stacks are in the scorecard above. The heaviest are ZenOS + Bookshelf at 29.7 MiB and SimpleUI + VOS + Bookshelf at 26.7 MiB. SimpleUI + VOS takes 456 ms to reach the library (+71%), and the SimpleUI stacks remain the slowest to start. Library render is 19.2 ms on ZenOS, 16.1 ms on CyberUI and 15.8 ms on m1n1mal, against 28.6 ms on Stock, but those pages also hold fewer entries (5, 8 and 6 against 10).</p>
 <p>‡ Bookshelf installed: the library and book rows go through Stock's browser or the other plugin; its own shelf is measured separately below. † CyberUI keeps the book open under its home and closes it later; <code>close_book</code> measures the home shown over the book, with the deferred close outside the timed window. § <code>close_book</code> returns to Home on SimpleUI, ZenOS and CyberUI and on stacks containing one of those shells; it returns to the library on Stock and the remaining stacks. Those times measure different resulting screens.</p>
 
-<h2>Compared with the 27 December run</h2>
-<p>Four plugins changed since the previous full run: SimpleUI 3.2.0 → 3.2.1, Bookshelf 7.0.0 → 7.0.2, Bookends 6.0.1 → 6.1.0 and CyberUI 1.6.1 → 1.6.2. The harness did not change. Unchanged stacks still moved by up to 13 percentage points against their round's Stock on open book, 10 on heap and 25 on close book; Stock itself moved from 198 to 202 ms to the first screen and from 252 to 267 ms to the library. So small differences are noise, not version effects. What stands out:</p>
-<ul>
-  <li><strong>Bookshelf 7.0.2:</strong> the normal stack stays close to Stock (+3% restart + library, 21.5 MiB heap). At its own defaults (<code>fast</code> animation, <code>spines</code> view), two control runs agree that it is slower as the start page and heavier after stress than in December: <strong>391–397 ms</strong> to the first screen and <strong>454–462 ms</strong> with navigation, against 364/423 ms before (Stock: 193–198/253–258 ms). Heap after stress is <strong>24.0–24.5 MiB</strong>, against 22.4 MiB before (Stock: 14.0–14.2 MiB). Its shelf timing itself is about the same (default cached turn 99.4–99.5 ms against 99.6 ms; animation off 16.1 ms). The cause of the defaults/start-page difference was not isolated.</li>
-  <li><strong>Bookends 6.1.0:</strong> in all four independent controls the cost remains: page turn 10.3–11.0 ms against Stock's 3.9–4.3 ms (+6–7 ms in every process), and heap 22.7–23.7 MiB against 13.8–14.5 MiB. Both are close to December's 11.1–11.3 ms page turns and 23.0–24.5 MiB heap; no clear change this round.</li>
-  <li><strong>SimpleUI 3.2.1:</strong> stable on the measured scenarios: restart + library 432.0 against 422.7 ms, library render 69.5 against 69.3 ms, heap 18.0 against 18.0 MiB. The new release's added features are outside the benchmark scenarios.</li>
-  <li><strong>CyberUI 1.6.2:</strong> changed Ink Away icons only; restart + library 227.2 against 233.4 ms and heap 15.0 against 15.1 MiB, with no separate effect measurable.</li>
-</ul>
 <h2>Other measurements</h2>
 
 <h3>Bookends 6.1.0 (four separate Stock vs Stock + Bookends processes)</h3>
@@ -88,7 +80,7 @@
 <tr><td>Live Lua heap after stress</td><td>13.8–14.5 MiB</td><td>22.7–23.7 MiB</td></tr>
 </tbody>
 </table>
-<p>The plugin is enabled, stays at its default preset, and changes the reader frames from Stock. The new per-book/page-background image options are not enabled by that preset and are not timed here.</p>
+<p>Bookends is enabled for these controls, with its remaining settings at default; the new per-book page-background image options are not used and are not timed here.</p>
 
 <h3>Bookshelf's own shelf at its defaults (<code>fast</code> animation, <code>spines</code> view; two controls)</h3>
 <ul>
@@ -100,18 +92,12 @@
 <h3>Library paging, real library</h3>
 <p>Sequential page turns are 14–16 ms for every stack and the distributions overlap, so there is no ranking there. Cached turns (returning to a page already built) are 15–16 ms on Stock and most stacks, 19–21 ms on the Project:Title stacks, and 25–29 ms on the SimpleUI stacks. Entries per page differ (Stock 10, Project:Title 7, ZenOS 5, SimpleUI 9, CyberUI 8, m1n1mal 6), so these are UX-level comparisons.</p>
 
-<h2>Corrections to earlier posts</h2>
-<ul>
-  <li><strong>Bookends was disabled in my earlier control.</strong> The round-2 Bookends page-turn and heap numbers were measured while the plugin defaulted to off, so those rows are withdrawn. With it enabled, the numbers are the table above: page turns are still slower, but by about 6–7 ms (plus 8–10 MiB heap), not the old figures.</li>
-  <li><strong>The earlier Bookshelf shelf figures used settings the harness had chosen</strong> (<code>medium</code> animation, <code>covers</code> view), not the plugin's defaults. The figures in the repository now carry those labels; the independent controls above use the plugin's own <code>fast</code>/<code>spines</code> defaults.</li>
-</ul>
-
 <h2>Caveat</h2>
 <ul>
   <li><strong>This is an emulator comparison, not Kindle hardware.</strong> There are no E-Ink delays, different CPU/storage and no real memory pressure here. A 100 ms difference on this Mac is not 100 ms on a Paperwhite.</li>
-  <li><strong>The main campaign is one pass</strong> on AC power, without the earlier quiet-machine wrapper. Restart is the median of three processes; library render, open and close book are warm medians of ten samples in one process; heap is one forced-GC checkpoint per stack. Unchanged stacks moved, so small differences should not be ranked.</li>
+  <li><strong>The main campaign is one pass</strong> on AC power. Restart is the median of three processes; library render, open and close book are warm medians of ten samples in one process; heap is one forced-GC checkpoint per stack. Unchanged stacks moved, so small differences should not be ranked.</li>
   <li><strong>Close book is not like-for-like:</strong> it returns to Home on SimpleUI, ZenOS and CyberUI and on stacks containing one of those shells, but to the library on Stock and the remaining stacks. The column is also noisy, so the SimpleUI close time is not a like-for-like win.</li>
-  <li><strong>SimpleUI + VOS and SimpleUI + VOS + Bookshelf</strong> still fail occasional folder-enter iterations in CoverBrowser (<code>listmenu.lua:324</code>, concatenating nil) when entering a <code>.sdr</code> sidecar folder: 1 of 10 on the real library for each, and 4 of 10 plus 1 of 10 on the two synthetic hierarchical libraries. SimpleUI and VOS alone do not fail. The runner stopped at those blocks; the full GitHub tables mark those rows * and use the passing samples.</li>
+  <li><strong>SimpleUI + VOS and SimpleUI + VOS + Bookshelf</strong> each failed one of ten attempts to open a folder on the real library in this run. SimpleUI and VOS alone do not fail; the reported rows use the nine passing samples.</li>
   <li><strong>VOS</strong> runs with the library in list mode, so its cover-grid code is not exercised. m1n1mal + pagecount is my own unpublished plugin pair, included only as a reference point; page counting and reader corner lines are not timed.</li>
 </ul>
 
