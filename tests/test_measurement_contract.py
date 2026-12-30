@@ -18,14 +18,6 @@ class MeasurementContract(unittest.TestCase):
                              + b'IHDR' + struct.pack('>II', 1236, 1648))
             self.assertFalse(runner.verify_png_file(path)[0])
 
-    def test_rebuild_settings_are_written_to_actual_store(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            job = runner.Job('contract', 'opt', 'opt', 'M_leanui', ('leanui',),
-                             tmp, str(Path(tmp) / 'home'), 'warm', 'paging',
-                             'flat', 500, 0, 30, False)
-            runner.setup_isolated_home(job)
-            self.assertTrue((Path(job.ko_home) / 'settings/leanui_settings.lua').is_file())
-
     def test_contract_rejects_unverified_measurements(self):
         validate = getattr(runner, 'measurement_errors', None)
         self.assertTrue(callable(validate), 'measurement validator missing')

@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2940" height="520" viewBox="0 0 2940 520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="1470.0" y="28" text-anchor="middle" font-family="sans-serif" font-size="18">Warm library navigation</text>
+<text x="18" y="212.5" transform="rotate(-90 18 212.5)" text-anchor="middle" font-family="sans-serif" font-size="12">Median latency (ms)</text>
+<line x1="70" y1="55" x2="70" y2="370" stroke="black"/>
+<line x1="70" y1="370" x2="2920" y2="370" stroke="black"/>
+<rect x="80.18" y="304.71" width="47.50" height="65.29" fill="#3978b5"/>
+<text x="103.93" y="300.71" text-anchor="middle" font-family="sans-serif" font-size="9">17.28</text>
+<text x="103.93" y="382" transform="rotate(55 103.93 382)" text-anchor="start" font-family="sans-serif" font-size="9">R0_stock library_cached_paging</text>
+<rect x="148.04" y="245.89" width="47.50" height="124.11" fill="#3978b5"/>
+<text x="171.79" y="241.89" text-anchor="middle" font-family="sans-serif" font-size="9">32.86</text>
+<text x="171.79" y="382" transform="rotate(55 171.79 382)" text-anchor="start" font-family="sans-serif" font-size="9">R0_stock library_first_render</text>
+<rect x="215.89" y="297.04" width="47.50" height="72.96" fill="#3978b5"/>
+<text x="239.64" y="293.04" text-anchor="middle" font-family="sans-serif" font-size="9">19.31</text>
+<text x="239.64" y="382" transform="rotate(55 239.64 382)" text-anchor="start" font-family="sans-serif" font-size="9">R0_stock library_sequential_paging</text>
+<rect x="283.75" y="261.36" width="47.50" height="108.64" fill="#3978b5"/>
+<text x="307.50" y="257.36" text-anchor="middle" font-family="sans-serif" font-size="9">28.76</text>
+<text x="307.50" y="382" transform="rotate(55 307.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">R10_simpleui_vos_bookshelf library_cached_paging</text>
+<rect x="351.61" y="120.33" width="47.50" height="249.67" fill="#3978b5"/>
+<text x="375.36" y="116.33" text-anchor="middle" font-family="sans-serif" font-size="9">66.10</text>
+<text x="375.36" y="382" transform="rotate(55 375.36 382)" text-anchor="start" font-family="sans-serif" font-size="9">R10_simpleui_vos_bookshelf library_first_render</text>
+<rect x="419.46" y="309.88" width="47.50" height="60.12" fill="#3978b5"/>
+<text x="443.21" y="305.88" text-anchor="middle" font-family="sans-serif" font-size="9">15.91</text>
+<text x="443.21" y="382" transform="rotate(55 443.21 382)" text-anchor="start" font-family="sans-serif" font-size="9">R10_simpleui_vos_bookshelf library_sequential_paging</text>
+<rect x="487.32" y="286.95" width="47.50" height="83.05" fill="#3978b5"/>
+<text x="511.07" y="282.95" text-anchor="middle" font-family="sans-serif" font-size="9">21.99</text>
+<text x="511.07" y="382" transform="rotate(55 511.07 382)" text-anchor="start" font-family="sans-serif" font-size="9">R11_project_title_vos library_cached_paging</text>
+<rect x="555.18" y="147.83" width="47.50" height="222.17" fill="#3978b5"/>
+<text x="578.93" y="143.83" text-anchor="middle" font-family="sans-serif" font-size="9">58.82</text>
+<text x="578.93" y="382" transform="rotate(55 578.93 382)" text-anchor="start" font-family="sans-serif" font-size="9">R11_project_title_vos library_first_render</text>
+<rect x="623.04" y="301.77" width="47.50" height="68.23" fill="#3978b5"/>
+<text x="646.79" y="297.77" text-anchor="middle" font-family="sans-serif" font-size="9">18.06</text>
+<text x="646.79" y="382" transform="rotate(55 646.79 382)" text-anchor="start" font-family="sans-serif" font-size="9">R11_project_title_vos library_sequential_paging</text>
+<rect x="690.89" y="309.19" width="47.50" height="60.81" fill="#3978b5"/>
+<text x="714.64" y="305.19" text-anchor="middle" font-family="sans-serif" font-size="9">16.10</text>
+<text x="714.64" y="382" transform="rotate(55 714.64 382)" text-anchor="start" font-family="sans-serif" font-size="9">R13_m1n1mal library_cached_paging</text>
+<rect x="758.75" y="309.23" width="47.50" height="60.77" fill="#3978b5"/>
+<text x="782.50" y="305.23" text-anchor="middle" font-family="sans-serif" font-size="9">16.09</text>
+<text x="782.50" y="382" transform="rotate(55 782.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">R13_m1n1mal library_first_render</text>
+<rect x="826.61" y="309.25" width="47.50" height="60.75" fill="#3978b5"/>
+<text x="850.36" y="305.25" text-anchor="middle" font-family="sans-serif" font-size="9">16.08</text>
+<text x="850.36" y="382" transform="rotate(55 850.36 382)" text-anchor="start" font-family="sans-serif" font-size="9">R13_m1n1mal library_sequential_paging</text>
+<rect x="894.46" y="309.20" width="47.50" height="60.80" fill="#3978b5"/>
+<text x="918.21" y="305.20" text-anchor="middle" font-family="sans-serif" font-size="9">16.10</text>
+<text x="918.21" y="382" transform="rotate(55 918.21 382)" text-anchor="start" font-family="sans-serif" font-size="9">R14_cyberui library_cached_paging</text>
+<rect x="962.32" y="309.24" width="47.50" height="60.76" fill="#3978b5"/>
+<text x="986.07" y="305.24" text-anchor="middle" font-family="sans-serif" font-size="9">16.09</text>
+<text x="986.07" y="382" transform="rotate(55 986.07 382)" text-anchor="start" font-family="sans-serif" font-size="9">R14_cyberui library_first_render</text>
+<rect x="1030.18" y="309.21" width="47.50" height="60.79" fill="#3978b5"/>
+<text x="1053.93" y="305.21" text-anchor="middle" font-family="sans-serif" font-size="9">16.09</text>
+<text x="1053.93" y="382" transform="rotate(55 1053.93 382)" text-anchor="start" font-family="sans-serif" font-size="9">R14_cyberui library_sequential_paging</text>
+<rect x="1098.04" y="304.68" width="47.50" height="65.32" fill="#3978b5"/>
+<text x="1121.79" y="300.68" text-anchor="middle" font-family="sans-serif" font-size="9">17.29</text>
+<text x="1121.79" y="382" transform="rotate(55 1121.79 382)" text-anchor="start" font-family="sans-serif" font-size="9">R1_bookshelf library_cached_paging</text>
+<rect x="1165.89" y="256.66" width="47.50" height="113.34" fill="#3978b5"/>
+<text x="1189.64" y="252.66" text-anchor="middle" font-family="sans-serif" font-size="9">30.00</text>
+<text x="1189.64" y="382" transform="rotate(55 1189.64 382)" text-anchor="start" font-family="sans-serif" font-size="9">R1_bookshelf library_first_render</text>
+<rect x="1233.75" y="299.83" width="47.50" height="70.17" fill="#3978b5"/>
+<text x="1257.50" y="295.83" text-anchor="middle" font-family="sans-serif" font-size="9">18.58</text>
+<text x="1257.50" y="382" transform="rotate(55 1257.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">R1_bookshelf library_sequential_paging</text>
+<rect x="1301.61" y="261.40" width="47.50" height="108.60" fill="#3978b5"/>
+<text x="1325.36" y="257.40" text-anchor="middle" font-family="sans-serif" font-size="9">28.75</text>
+<text x="1325.36" y="382" transform="rotate(55 1325.36 382)" text-anchor="start" font-family="sans-serif" font-size="9">R2_simpleui library_cached_paging</text>
+<rect x="1369.46" y="63.75" width="47.50" height="306.25" fill="#3978b5"/>
+<text x="1393.21" y="59.75" text-anchor="middle" font-family="sans-serif" font-size="9">81.07</text>
+<text x="1393.21" y="382" transform="rotate(55 1393.21 382)" text-anchor="start" font-family="sans-serif" font-size="9">R2_simpleui library_first_render</text>
+<rect x="1437.32" y="309.28" width="47.50" height="60.72" fill="#3978b5"/>
+<text x="1461.07" y="305.28" text-anchor="middle" font-family="sans-serif" font-size="9">16.08</text>
+<text x="1461.07" y="382" transform="rotate(55 1461.07 382)" text-anchor="start" font-family="sans-serif" font-size="9">R2_simpleui library_sequential_paging</text>
+<rect x="1505.18" y="310.98" width="47.50" height="59.02" fill="#3978b5"/>
+<text x="1528.93" y="306.98" text-anchor="middle" font-family="sans-serif" font-size="9">15.62</text>
+<text x="1528.93" y="382" transform="rotate(55 1528.93 382)" text-anchor="start" font-family="sans-serif" font-size="9">R3_zenos library_cached_paging</text>
+<rect x="1573.04" y="300.46" width="47.50" height="69.54" fill="#3978b5"/>
+<text x="1596.79" y="296.46" text-anchor="middle" font-family="sans-serif" font-size="9">18.41</text>
+<text x="1596.79" y="382" transform="rotate(55 1596.79 382)" text-anchor="start" font-family="sans-serif" font-size="9">R3_zenos library_first_render</text>
+<rect x="1640.89" y="309.42" width="47.50" height="60.58" fill="#3978b5"/>
+<text x="1664.64" y="305.42" text-anchor="middle" font-family="sans-serif" font-size="9">16.04</text>
+<text x="1664.64" y="382" transform="rotate(55 1664.64 382)" text-anchor="start" font-family="sans-serif" font-size="9">R3_zenos library_sequential_paging</text>
+<rect x="1708.75" y="281.46" width="47.50" height="88.54" fill="#3978b5"/>
+<text x="1732.50" y="277.46" text-anchor="middle" font-family="sans-serif" font-size="9">23.44</text>
+<text x="1732.50" y="382" transform="rotate(55 1732.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">R4_project_title library_cached_paging</text>
+<rect x="1776.61" y="242.66" width="47.50" height="127.34" fill="#3978b5"/>
+<text x="1800.36" y="238.66" text-anchor="middle" font-family="sans-serif" font-size="9">33.71</text>
+<text x="1800.36" y="382" transform="rotate(55 1800.36 382)" text-anchor="start" font-family="sans-serif" font-size="9">R4_project_title library_first_render</text>
+<rect x="1844.46" y="303.76" width="47.50" height="66.24" fill="#3978b5"/>
+<text x="1868.21" y="299.76" text-anchor="middle" font-family="sans-serif" font-size="9">17.54</text>
+<text x="1868.21" y="382" transform="rotate(55 1868.21 382)" text-anchor="start" font-family="sans-serif" font-size="9">R4_project_title library_sequential_paging</text>
+<rect x="1912.32" y="305.11" width="47.50" height="64.89" fill="#3978b5"/>
+<text x="1936.07" y="301.11" text-anchor="middle" font-family="sans-serif" font-size="9">17.18</text>
+<text x="1936.07" y="382" transform="rotate(55 1936.07 382)" text-anchor="start" font-family="sans-serif" font-size="9">R5_vos library_cached_paging</text>
+<rect x="1980.18" y="198.79" width="47.50" height="171.21" fill="#3978b5"/>
+<text x="2003.93" y="194.79" text-anchor="middle" font-family="sans-serif" font-size="9">45.32</text>
+<text x="2003.93" y="382" transform="rotate(55 2003.93 382)" text-anchor="start" font-family="sans-serif" font-size="9">R5_vos library_first_render</text>
+<rect x="2048.04" y="297.41" width="47.50" height="72.59" fill="#3978b5"/>
+<text x="2071.79" y="293.41" text-anchor="middle" font-family="sans-serif" font-size="9">19.22</text>
+<text x="2071.79" y="382" transform="rotate(55 2071.79 382)" text-anchor="start" font-family="sans-serif" font-size="9">R5_vos library_sequential_paging</text>
+<rect x="2115.89" y="266.00" width="47.50" height="104.00" fill="#3978b5"/>
+<text x="2139.64" y="262.00" text-anchor="middle" font-family="sans-serif" font-size="9">27.53</text>
+<text x="2139.64" y="382" transform="rotate(55 2139.64 382)" text-anchor="start" font-family="sans-serif" font-size="9">R6_simpleui_bookshelf library_cached_paging</text>
+<rect x="2183.75" y="55.00" width="47.50" height="315.00" fill="#3978b5"/>
+<text x="2207.50" y="51.00" text-anchor="middle" font-family="sans-serif" font-size="9">83.39</text>
+<text x="2207.50" y="382" transform="rotate(55 2207.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">R6_simpleui_bookshelf library_first_render</text>
+<rect x="2251.61" y="309.76" width="47.50" height="60.24" fill="#3978b5"/>
+<text x="2275.36" y="305.76" text-anchor="middle" font-family="sans-serif" font-size="9">15.95</text>
+<text x="2275.36" y="382" transform="rotate(55 2275.36 382)" text-anchor="start" font-family="sans-serif" font-size="9">R6_simpleui_bookshelf library_sequential_paging</text>
+<rect x="2319.46" y="310.40" width="47.50" height="59.60" fill="#3978b5"/>
+<text x="2343.21" y="306.40" text-anchor="middle" font-family="sans-serif" font-size="9">15.78</text>
+<text x="2343.21" y="382" transform="rotate(55 2343.21 382)" text-anchor="start" font-family="sans-serif" font-size="9">R7_zenos_bookshelf library_cached_paging</text>
+<rect x="2387.32" y="277.66" width="47.50" height="92.34" fill="#3978b5"/>
+<text x="2411.07" y="273.66" text-anchor="middle" font-family="sans-serif" font-size="9">24.45</text>
+<text x="2411.07" y="382" transform="rotate(55 2411.07 382)" text-anchor="start" font-family="sans-serif" font-size="9">R7_zenos_bookshelf library_first_render</text>
+<rect x="2455.18" y="309.54" width="47.50" height="60.46" fill="#3978b5"/>
+<text x="2478.93" y="305.54" text-anchor="middle" font-family="sans-serif" font-size="9">16.01</text>
+<text x="2478.93" y="382" transform="rotate(55 2478.93 382)" text-anchor="start" font-family="sans-serif" font-size="9">R7_zenos_bookshelf library_sequential_paging</text>
+<rect x="2523.04" y="304.35" width="47.50" height="65.65" fill="#3978b5"/>
+<text x="2546.79" y="300.35" text-anchor="middle" font-family="sans-serif" font-size="9">17.38</text>
+<text x="2546.79" y="382" transform="rotate(55 2546.79 382)" text-anchor="start" font-family="sans-serif" font-size="9">R8_vos_bookshelf library_cached_paging</text>
+<rect x="2590.89" y="183.49" width="47.50" height="186.51" fill="#3978b5"/>
+<text x="2614.64" y="179.49" text-anchor="middle" font-family="sans-serif" font-size="9">49.37</text>
+<text x="2614.64" y="382" transform="rotate(55 2614.64 382)" text-anchor="start" font-family="sans-serif" font-size="9">R8_vos_bookshelf library_first_render</text>
+<rect x="2658.75" y="303.96" width="47.50" height="66.04" fill="#3978b5"/>
+<text x="2682.50" y="299.96" text-anchor="middle" font-family="sans-serif" font-size="9">17.48</text>
+<text x="2682.50" y="382" transform="rotate(55 2682.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">R8_vos_bookshelf library_sequential_paging</text>
+<rect x="2726.61" y="266.39" width="47.50" height="103.61" fill="#3978b5"/>
+<text x="2750.36" y="262.39" text-anchor="middle" font-family="sans-serif" font-size="9">27.43</text>
+<text x="2750.36" y="382" transform="rotate(55 2750.36 382)" text-anchor="start" font-family="sans-serif" font-size="9">R9_simpleui_vos library_cached_paging</text>
+<rect x="2794.46" y="120.34" width="47.50" height="249.66" fill="#3978b5"/>
+<text x="2818.21" y="116.34" text-anchor="middle" font-family="sans-serif" font-size="9">66.09</text>
+<text x="2818.21" y="382" transform="rotate(55 2818.21 382)" text-anchor="start" font-family="sans-serif" font-size="9">R9_simpleui_vos library_first_render</text>
+<rect x="2862.32" y="309.19" width="47.50" height="60.81" fill="#3978b5"/>
+<text x="2886.07" y="305.19" text-anchor="middle" font-family="sans-serif" font-size="9">16.10</text>
+<text x="2886.07" y="382" transform="rotate(55 2886.07 382)" text-anchor="start" font-family="sans-serif" font-size="9">R9_simpleui_vos library_sequential_paging</text>
+</svg>

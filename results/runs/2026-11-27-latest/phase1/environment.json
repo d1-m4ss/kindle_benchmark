@@ -1,0 +1,22 @@
+{
+  "benchmark_harness_sha256": "1e46ffde04baea41301c070bd7a3f964cbfa52368a2475578e294d1ec5353d86",
+  "campaign": "2026-11-27-latest",
+  "created_or_verified_utc": "2026-11-27T13:10:13.895265+00:00",
+  "emulate_reader_flash_ms": null,
+  "host": {
+    "machine": "arm64",
+    "python": "3.14.10",
+    "release": "27.2.0",
+    "system": "Darwin"
+  },
+  "phase": "phase1",
+  "runner_sha256": "a33cf31e0b2d6ff111fce97215607daa1b06f76df96a728383b41ecea20dc2e1",
+  "sdl_video_driver": "dummy",
+  "target": {
+    "dpi": 300,
+    "grayscale": true,
+    "height": 1648,
+    "width": 1236
+  },
+  "versions_lock_sha256": "968e960ad97765727b269df551a38c8fd06bcf9cb9c033effba3627227e6be82"
+}

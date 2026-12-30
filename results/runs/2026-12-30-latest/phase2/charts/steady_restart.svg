@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="520" viewBox="0 0 980 520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="490.0" y="28" text-anchor="middle" font-family="sans-serif" font-size="18">Steady-state restart to usable library</text>
+<text x="18" y="212.5" transform="rotate(-90 18 212.5)" text-anchor="middle" font-family="sans-serif" font-size="12">Median latency (ms)</text>
+<line x1="70" y1="55" x2="70" y2="370" stroke="black"/>
+<line x1="70" y1="370" x2="960" y2="370" stroke="black"/>
+<rect x="79.54" y="185.80" width="44.50" height="184.20" fill="#3978b5"/>
+<text x="101.79" y="181.80" text-anchor="middle" font-family="sans-serif" font-size="9">266.80</text>
+<text x="101.79" y="382" transform="rotate(55 101.79 382)" text-anchor="start" font-family="sans-serif" font-size="9">R0_stock process:spawn_to_library_ready_ms</text>
+<rect x="143.11" y="78.95" width="44.50" height="291.05" fill="#3978b5"/>
+<text x="165.36" y="74.95" text-anchor="middle" font-family="sans-serif" font-size="9">421.57</text>
+<text x="165.36" y="382" transform="rotate(55 165.36 382)" text-anchor="start" font-family="sans-serif" font-size="9">R10_simpleui_vos_bookshelf process:spawn_to_library_ready_ms</text>
+<rect x="206.68" y="137.34" width="44.50" height="232.66" fill="#3978b5"/>
+<text x="228.93" y="133.34" text-anchor="middle" font-family="sans-serif" font-size="9">336.98</text>
+<text x="228.93" y="382" transform="rotate(55 228.93 382)" text-anchor="start" font-family="sans-serif" font-size="9">R11_project_title_vos process:spawn_to_library_ready_ms</text>
+<rect x="270.25" y="197.14" width="44.50" height="172.86" fill="#3978b5"/>
+<text x="292.50" y="193.14" text-anchor="middle" font-family="sans-serif" font-size="9">250.37</text>
+<text x="292.50" y="382" transform="rotate(55 292.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">R13_m1n1mal process:spawn_to_library_ready_ms</text>
+<rect x="333.82" y="213.13" width="44.50" height="156.87" fill="#3978b5"/>
+<text x="356.07" y="209.13" text-anchor="middle" font-family="sans-serif" font-size="9">227.22</text>
+<text x="356.07" y="382" transform="rotate(55 356.07 382)" text-anchor="start" font-family="sans-serif" font-size="9">R14_cyberui process:spawn_to_library_ready_ms</text>
+<rect x="397.39" y="180.04" width="44.50" height="189.96" fill="#3978b5"/>
+<text x="419.64" y="176.04" text-anchor="middle" font-family="sans-serif" font-size="9">275.15</text>
+<text x="419.64" y="382" transform="rotate(55 419.64 382)" text-anchor="start" font-family="sans-serif" font-size="9">R1_bookshelf process:spawn_to_library_ready_ms</text>
+<rect x="460.96" y="71.73" width="44.50" height="298.27" fill="#3978b5"/>
+<text x="483.21" y="67.73" text-anchor="middle" font-family="sans-serif" font-size="9">432.02</text>
+<text x="483.21" y="382" transform="rotate(55 483.21 382)" text-anchor="start" font-family="sans-serif" font-size="9">R2_simpleui process:spawn_to_library_ready_ms</text>
+<rect x="524.54" y="138.04" width="44.50" height="231.96" fill="#3978b5"/>
+<text x="546.79" y="134.04" text-anchor="middle" font-family="sans-serif" font-size="9">335.97</text>
+<text x="546.79" y="382" transform="rotate(55 546.79 382)" text-anchor="start" font-family="sans-serif" font-size="9">R3_zenos process:spawn_to_library_ready_ms</text>
+<rect x="588.11" y="173.73" width="44.50" height="196.27" fill="#3978b5"/>
+<text x="610.36" y="169.73" text-anchor="middle" font-family="sans-serif" font-size="9">284.28</text>
+<text x="610.36" y="382" transform="rotate(55 610.36 382)" text-anchor="start" font-family="sans-serif" font-size="9">R4_project_title process:spawn_to_library_ready_ms</text>
+<rect x="651.68" y="167.86" width="44.50" height="202.14" fill="#3978b5"/>
+<text x="673.93" y="163.86" text-anchor="middle" font-family="sans-serif" font-size="9">292.79</text>
+<text x="673.93" y="382" transform="rotate(55 673.93 382)" text-anchor="start" font-family="sans-serif" font-size="9">R5_vos process:spawn_to_library_ready_ms</text>
+<rect x="715.25" y="64.07" width="44.50" height="305.93" fill="#3978b5"/>
+<text x="737.50" y="60.07" text-anchor="middle" font-family="sans-serif" font-size="9">443.11</text>
+<text x="737.50" y="382" transform="rotate(55 737.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">R6_simpleui_bookshelf process:spawn_to_library_ready_ms</text>
+<rect x="778.82" y="132.25" width="44.50" height="237.75" fill="#3978b5"/>
+<text x="801.07" y="128.25" text-anchor="middle" font-family="sans-serif" font-size="9">344.36</text>
+<text x="801.07" y="382" transform="rotate(55 801.07 382)" text-anchor="start" font-family="sans-serif" font-size="9">R7_zenos_bookshelf process:spawn_to_library_ready_ms</text>
+<rect x="842.39" y="147.59" width="44.50" height="222.41" fill="#3978b5"/>
+<text x="864.64" y="143.59" text-anchor="middle" font-family="sans-serif" font-size="9">322.14</text>
+<text x="864.64" y="382" transform="rotate(55 864.64 382)" text-anchor="start" font-family="sans-serif" font-size="9">R8_vos_bookshelf process:spawn_to_library_ready_ms</text>
+<rect x="905.96" y="55.00" width="44.50" height="315.00" fill="#3978b5"/>
+<text x="928.21" y="51.00" text-anchor="middle" font-family="sans-serif" font-size="9">456.25</text>
+<text x="928.21" y="382" transform="rotate(55 928.21 382)" text-anchor="start" font-family="sans-serif" font-size="9">R9_simpleui_vos process:spawn_to_library_ready_ms</text>
+</svg>

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KOReader UI plugins benchmark, round 3: latest releases, real 2,692-book library</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; background: #f6f8fa; color: #1f2328; font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  main { max-width: 920px; margin: 0 auto; padding: 28px 22px 48px; background: #fff; }
+  h1 { font-size: 28px; line-height: 1.2; margin-top: 0; }
+  h2 { font-size: 22px; margin: 32px 0 10px; }
+  h3 { font-size: 18px; margin: 22px 0 8px; }
+  p, li { overflow-wrap: anywhere; }
+  table { width: 100%; border-collapse: collapse; margin: 14px 0 18px; font-size: 15px; }
+  th, td { border: 1px solid #d0d7de; padding: 7px 9px; text-align: left; vertical-align: top; }
+  th { background: #f0f3f6; }
+  td.num, th.num { text-align: right; white-space: nowrap; }
+  code { font: 0.9em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: #f6f8fa; padding: 1px 4px; border-radius: 4px; }
+  a { color: #0969da; }
+  hr { border: 0; border-top: 1px solid #d0d7de; margin: 28px 0; }
+  figure { margin: 18px 0 22px; }
+  figure img { display: block; width: 100%; height: auto; border: 1px solid #d0d7de; border-radius: 6px; }
+  figcaption { margin-top: 8px; color: #57606a; font-size: 14px; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #0d1117; color: #e6edf3; }
+    main { background: #161b22; }
+    th, td { border-color: #30363d; }
+    th { background: #21262d; }
+    code { background: #21262d; }
+    a { color: #58a6ff; }
+    hr { border-color: #30363d; }
+    figure img { border-color: #30363d; }
+    figcaption { color: #8b949e; }
+  }
+</style>
+</head>
+<body>
+<main>
+<article>
+<h1>KOReader UI plugins benchmark, round 3: latest releases, real 2,692-book library</h1>
+
+<p><em>Follow-up to <a href="https://www.reddit.com/r/koreader/comments/1xh62xm/koreader_ui_plugins_benchmark_round_2_latest/">round 2</a>.</em> Emulator on an Apple Silicon macOS host (Kindle PW5-like: 1236 × 1648, 300 DPI), KOReader v2026.07.2, real library of 2,692 EPUBs, tested 2026-12-30. All plugins on their latest stable tags: SimpleUI 3.2.1, ZenOS v4.4.2, Bookshelf v7.0.2, Bookends v6.1.0, VOS v1.4.2, Project:Title 2026.07-v3.8.3 and CyberUI v1.6.2. ZenOS 4.5 is still a prerelease, so it is not used.</p>
+
+<figure>
+  <img src="../charts/scorecard-reddit.png" alt="Scorecard: all 14 KOReader plugin stacks and Stock on the real 2,692-book library. Lower is better; § marks stacks whose Close book returns to Home rather than the library.">
+  <figcaption>All 14 stacks against Stock on the real 2,692-book library (lower is better). <code>§</code> marks stacks whose <code>Close book</code> returns to Home rather than the library.</figcaption>
+</figure>
+
+<h2>Bottom line (real library, 2,692 EPUBs; lower is better)</h2>
+<table>
+<thead>
+<tr><th>Stack</th><th class="num">Restart → library</th><th class="num">Live Lua heap after stress</th><th class="num">Close book §</th><th>Verdict</th></tr>
+</thead>
+<tbody>
+<tr><td>Stock</td><td class="num">267 ms</td><td class="num">14.0 MiB</td><td class="num">28.5 ms</td><td>baseline</td></tr>
+<tr><td>Project:Title</td><td class="num">284 ms (+7%)</td><td class="num">13.9 MiB</td><td class="num">27.6 ms</td><td>light, close to Stock</td></tr>
+<tr><td>Bookshelf ‡</td><td class="num">275 ms (+3%)</td><td class="num">21.5 MiB</td><td class="num">31.9 ms</td><td>close to Stock on time; +7.5 MiB heap</td></tr>
+<tr><td>VOS</td><td class="num">293 ms (+10%)</td><td class="num">14.7 MiB</td><td class="num">45.1 ms</td><td>light memory, slower close</td></tr>
+<tr><td>ZenOS</td><td class="num">336 ms (+26%)</td><td class="num">20.8 MiB</td><td class="num">26.4 ms</td><td>start and heap cost; closes to Home</td></tr>
+<tr><td>SimpleUI</td><td class="num">432 ms (+62%)</td><td class="num">18.0 MiB</td><td class="num">20.1 ms</td><td>slowest start; closes to Home</td></tr>
+<tr><td>CyberUI †</td><td class="num">227 ms (−15%)</td><td class="num">15.0 MiB</td><td class="num">12.9 ms</td><td>fastest start; closes to Home; parked-book caveat</td></tr>
+<tr><td>m1n1mal + pagecount</td><td class="num">250 ms (−6%)</td><td class="num">17.6 MiB</td><td class="num">26.0 ms</td><td>my unpublished reference plugin; not a public ranking entry</td></tr>
+</tbody>
+</table>
+<p>Combined stacks are in the scorecard above. The heaviest are ZenOS + Bookshelf at 29.7 MiB and SimpleUI + VOS + Bookshelf at 26.7 MiB. SimpleUI + VOS takes 456 ms to reach the library (+71%), and the SimpleUI stacks remain the slowest to start. Library render is 19.2 ms on ZenOS, 16.1 ms on CyberUI and 15.8 ms on m1n1mal, against 28.6 ms on Stock, but those pages also hold fewer entries (5, 8 and 6 against 10).</p>
+<p>‡ Bookshelf installed: the library and book rows go through Stock's browser or the other plugin; its own shelf is measured separately below. † CyberUI keeps the book open under its home and closes it later; <code>close_book</code> measures the home shown over the book, with the deferred close outside the timed window. § <code>close_book</code> returns to Home on SimpleUI, ZenOS and CyberUI and on stacks containing one of those shells; it returns to the library on Stock and the remaining stacks. Those times measure different resulting screens.</p>
+
+<h2>Compared with the 27 December run</h2>
+<p>Four plugins changed since the previous full run: SimpleUI 3.2.0 → 3.2.1, Bookshelf 7.0.0 → 7.0.2, Bookends 6.0.1 → 6.1.0 and CyberUI 1.6.1 → 1.6.2. The harness did not change. Unchanged stacks still moved by up to 13 percentage points against their round's Stock on open book, 10 on heap and 25 on close book; Stock itself moved from 198 to 202 ms to the first screen and from 252 to 267 ms to the library. So small differences are noise, not version effects. What stands out:</p>
+<ul>
+  <li><strong>Bookshelf 7.0.2:</strong> the normal stack stays close to Stock (+3% restart + library, 21.5 MiB heap). At its own defaults (<code>fast</code> animation, <code>spines</code> view), two control runs agree that it is slower as the start page and heavier after stress than in December: <strong>391–397 ms</strong> to the first screen and <strong>454–462 ms</strong> with navigation, against 364/423 ms before (Stock: 193–198/253–258 ms). Heap after stress is <strong>24.0–24.5 MiB</strong>, against 22.4 MiB before (Stock: 14.0–14.2 MiB). Its shelf timing itself is about the same (default cached turn 99.4–99.5 ms against 99.6 ms; animation off 16.1 ms). The cause of the defaults/start-page difference was not isolated.</li>
+  <li><strong>Bookends 6.1.0:</strong> in all four independent controls the cost remains: page turn 10.3–11.0 ms against Stock's 3.9–4.3 ms (+6–7 ms in every process), and heap 22.7–23.7 MiB against 13.8–14.5 MiB. Both are close to December's 11.1–11.3 ms page turns and 23.0–24.5 MiB heap; no clear change this round.</li>
+  <li><strong>SimpleUI 3.2.1:</strong> stable on the measured scenarios: restart + library 432.0 against 422.7 ms, library render 69.5 against 69.3 ms, heap 18.0 against 18.0 MiB. The new release's added features are outside the benchmark scenarios.</li>
+  <li><strong>CyberUI 1.6.2:</strong> changed Ink Away icons only; restart + library 227.2 against 233.4 ms and heap 15.0 against 15.1 MiB, with no separate effect measurable.</li>
+</ul>
+<p>The biggest change since my last public post is still SimpleUI: its heap fell from 66.0 MiB to 18.0 MiB and close-book time from 232 ms to 20.1 ms (the memory fix landed earlier, in 3.1). Startup is still its weak spot.</p>
+
+<h2>Other measurements</h2>
+
+<h3>Bookends 6.1.0 (four separate Stock vs Stock + Bookends processes)</h3>
+<table>
+<thead>
+<tr><th>Measurement</th><th>Stock</th><th>With Bookends</th></tr>
+</thead>
+<tbody>
+<tr><td>Page turn in a book</td><td>3.9–4.3 ms</td><td>10.3–11.0 ms</td></tr>
+<tr><td>Open book (minimal)</td><td>97.3–101.3 ms</td><td>107.0–109.7 ms</td></tr>
+<tr><td>Close book</td><td>29.9–31.5 ms</td><td>34.3–37.8 ms</td></tr>
+<tr><td>Live Lua heap after stress</td><td>13.8–14.5 MiB</td><td>22.7–23.7 MiB</td></tr>
+</tbody>
+</table>
+<p>The plugin is enabled, stays at its default preset, and changes the reader frames from Stock. The new per-book/page-background image options are not enabled by that preset and are not timed here.</p>
+
+<h3>Bookshelf's own shelf at its defaults (<code>fast</code> animation, <code>spines</code> view; two controls)</h3>
+<ul>
+  <li>Opens in 33–38 ms, first render 34–52 ms, cached page turn 99.4–99.5 ms with animation and 16.1 ms with animation off, closes in 9.7–11.7 ms.</li>
+  <li>Live heap after stress is 24.0–24.5 MiB against Stock's 14.0–14.2 MiB. As the start page, restart to first screen is 391–397 ms and with navigation 454–462 ms, against Stock's 193–198/253–258 ms.</li>
+  <li>Sequential paging through the default <code>spines</code> view is not checked: pages hold a variable number of books and a next-page turn does not always advance. The full GitHub scorecard's shelf rows use harness-chosen <code>medium</code>/<code>covers</code> settings, different from the defaults above.</li>
+</ul>
+
+<h3>Library paging, real library</h3>
+<p>Sequential page turns are 14–16 ms for every stack and the distributions overlap, so there is no ranking there. Cached turns (returning to a page already built) are 15–16 ms on Stock and most stacks, 19–21 ms on the Project:Title stacks, and 25–29 ms on the SimpleUI stacks. Entries per page differ (Stock 10, Project:Title 7, ZenOS 5, SimpleUI 9, CyberUI 8, m1n1mal 6), so these are UX-level comparisons.</p>
+
+<h2>Corrections to earlier posts</h2>
+<ul>
+  <li><strong>Bookends was disabled in my earlier control.</strong> The round-2 Bookends page-turn and heap numbers were measured while the plugin defaulted to off, so those rows are withdrawn. With it enabled, the numbers are the table above: page turns are still slower, but by about 6–7 ms (plus 8–10 MiB heap), not the old figures.</li>
+  <li><strong>The earlier Bookshelf shelf figures used settings the harness had chosen</strong> (<code>medium</code> animation, <code>covers</code> view), not the plugin's defaults. Those figures are now labelled with the settings; the independent controls above use the plugin's own <code>fast</code>/<code>spines</code> defaults.</li>
+</ul>
+<p>Thanks to AndyHazz, whose earlier review improved how these results are reported, and to the plugin authors.</p>
+
+<h2>Caveat</h2>
+<ul>
+  <li><strong>This is an emulator comparison, not Kindle hardware.</strong> There are no E-Ink delays, different CPU/storage and no real memory pressure here. A 100 ms difference on this Mac is not 100 ms on a Paperwhite.</li>
+  <li><strong>The main campaign is one pass</strong> on AC power, without the earlier quiet-machine wrapper. Restart is the median of three processes; library render, open and close book are warm medians of ten samples in one process; heap is one forced-GC checkpoint per stack. Unchanged stacks moved, so small differences should not be ranked.</li>
+  <li><strong>Close book is not like-for-like:</strong> it returns to Home on SimpleUI, ZenOS and CyberUI and on stacks containing one of those shells, but to the library on Stock and the remaining stacks. The column is also noisy, so the SimpleUI close time is not a like-for-like win.</li>
+  <li><strong>SimpleUI + VOS and SimpleUI + VOS + Bookshelf</strong> still fail occasional folder-enter iterations in CoverBrowser (<code>listmenu.lua:324</code>, concatenating nil) when entering a <code>.sdr</code> sidecar folder: 1 of 10 on the real library for each, and 4 of 10 plus 1 of 10 on the two synthetic hierarchical libraries. SimpleUI and VOS alone do not fail. The runner stopped at those blocks; the full GitHub tables mark those rows * and use the passing samples.</li>
+  <li><strong>VOS</strong> runs with the library in list mode, so its cover-grid code is not exercised. m1n1mal + pagecount is my own unpublished plugin pair, included only as a reference point; page counting and reader corner lines are not timed.</li>
+</ul>
+
+<p>Full tables, charts, reports and reproduction steps: <a href="https://github.com/d1-m4ss/kindle_benchmark">https://github.com/d1-m4ss/kindle_benchmark</a></p>
+
+<hr>
+
+<p>For scale: the same full matrix takes about 20 minutes on a Mac emulator. On the real Paperwhite it is estimated at roughly 6–8.5 hours, plus charging and cooldown pauses. If I find that much time, there will be a real-device benchmark; this table is just context.</p>
+<table>
+<thead>
+<tr><th>Scenario (Stock, 250 books)</th><th class="num">Mac emulator</th><th class="num">Paperwhite</th><th class="num">Slower by</th></tr>
+</thead>
+<tbody>
+<tr><td>Library paging (sequential)</td><td class="num">17.6 ms</td><td class="num">172.7 ms</td><td class="num">10×</td></tr>
+<tr><td>Library paging (cached)</td><td class="num">19.5 ms</td><td class="num">264.3 ms</td><td class="num">14×</td></tr>
+<tr><td>Library first render</td><td class="num">26.8 ms</td><td class="num">373.3 ms</td><td class="num">14×</td></tr>
+<tr><td>Change sort mode</td><td class="num">32.5 ms</td><td class="num">620.9 ms</td><td class="num">19×</td></tr>
+<tr><td>Close book</td><td class="num">36.6 ms</td><td class="num">1012.0 ms</td><td class="num">28×</td></tr>
+<tr><td>Open book</td><td class="num">39.3 ms</td><td class="num">1512.8 ms</td><td class="num">39×</td></tr>
+</tbody>
+</table>
+
+</article>
+</main>
+</body>
+</html>

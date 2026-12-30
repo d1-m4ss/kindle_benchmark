@@ -82,6 +82,25 @@ local function emit_marker(name)
     io.stdout:flush()
 end
 
+-- Leave KOReader the way its own Exit does for plugins: each loaded plugin
+-- hears Exit before the process ends. A plugin may treat a start that never
+-- saw a clean exit (or its own settle timer) as a failed start: Bookshelf >= 6.6
+-- clears its start-up caches and, after two, switches its compiled code off.
+local function quit_cleanly(code)
+    local Event = require("ui/event")
+    -- (KOReader wraps plugin handlers in a callable sandbox table, so the event
+    -- goes through handleEvent, as KOReader's own broadcast does)
+    for name, instance in pairs(PluginLoader.loaded_plugins or {}) do
+        if name ~= "benchmark" and type(instance) == "table" and instance.onExit
+                and type(instance.handleEvent) == "function" then
+            local ok, err = pcall(instance.handleEvent, instance, Event:new("Exit"))
+            if ok then logger.info("Benchmark: Exit sent to", name)
+            else logger.warn("Benchmark: Exit for", name, "failed:", err) end
+        end
+    end
+    UIManager:quit(code)
+end
+
 function Benchmark:_scheduleRunner()
     local function step()
         local ok, err = coroutine.resume(self._runner)
@@ -89,7 +108,7 @@ function Benchmark:_scheduleRunner()
         if not ok then
             logger.err("Benchmark coroutine failed:", err)
             emit_marker("BENCHMARK_FAILED")
-            UIManager:quit(1)
+            quit_cleanly(1)
             return
         end
         if coroutine.status(self._runner) == "dead" then return end
@@ -266,6 +285,7 @@ function Benchmark:runHarness()
         refresh_count = 0,
         full_refreshes = 0,
         partial_refreshes = 0,
+        refresh_call_ms = 0,
         count = 0,
         rect_x = {},
         rect_y = {},
@@ -311,6 +331,7 @@ function Benchmark:runHarness()
         inst.refresh_count = 0
         inst.full_refreshes = 0
         inst.partial_refreshes = 0
+        inst.refresh_call_ms = 0
         inst.count = 0
     end
 
@@ -350,6 +371,30 @@ function Benchmark:runHarness()
         end
     end
 
+    -- time spent inside the screen's own refresh calls (on a real e-ink screen these
+    -- block while the driver takes the update), summed per action
+    -- (the Imp level: UIManager keeps its own references to the public refresh methods;
+    -- the base Imps call one another through self:, so only the outermost call is timed)
+    local refresh_depth = 0
+    for _, name in ipairs({ "refreshUIImp", "refreshPartialImp", "refreshFastImp", "refreshFullImp", "refreshFlashUIImp",
+                            "refreshFlashPartialImp", "refreshA2Imp" }) do
+        local native = rawget(Screen, name) or Screen[name]
+        if type(native) == "function" and not Screen["_bench_timed_" .. name] then
+            Screen["_bench_timed_" .. name] = true
+            local wrapped = Screen[name]
+            Screen[name] = function(screen, ...)
+                if not inst.active or refresh_depth > 0 then return wrapped(screen, ...) end
+                refresh_depth = 1
+                local t = time.monotonic()
+                local r = table.pack(pcall(wrapped, screen, ...))
+                refresh_depth = 0
+                inst.refresh_call_ms = inst.refresh_call_ms + precise_ms(time.monotonic() - t)
+                if not r[1] then error(r[2], 0) end
+                return table.unpack(r, 2, r.n)
+            end
+        end
+    end
+
     local action_cpu_ms
     local function invoke(action_fn)
         local cpu_start = os.clock()
@@ -365,10 +410,20 @@ function Benchmark:runHarness()
         return result
     end
 
+    -- A UI that keeps a closed book open under its home (CyberUI >= 1.5 parks the
+    -- reader and closes it after 30 s idle or when another book opens) has it
+    -- closed here, outside any measured window, as its own idle close would: the
+    -- next action then does the same work as on every other stack. The time of
+    -- that deferred close is recorded on its own.
+    local finish_parked
     local function prepare(reset_fn)
-        if not reset_fn then return { success = true } end
+        if not reset_fn then
+            if finish_parked then finish_parked() end
+            return { success = true }
+        end
         local result = invoke(reset_fn)
         self:_settleNaturally(1)
+        if finish_parked then finish_parked() end
         return result or { success = false, reason = "Reset returned no result" }
     end
 
@@ -386,11 +441,27 @@ function Benchmark:runHarness()
         return Adapters.visible_signature(target)
     end, time.monotonic)
 
+    results.parked_reader_close_ms = {}
+    finish_parked = function()
+        local a = adapter_hook.adapter
+        if not (a and a.finish_parked_reader) then return end
+        local t = time.monotonic()
+        if a:finish_parked_reader() then
+            local list = results.parked_reader_close_ms
+            list[#list + 1] = precise_ms(time.monotonic() - t)
+            self:_settleNaturally(1)
+        end
+    end
+
     local function measured(action_fn, instrumented)
         local before = memory_snapshot(false)
         reset_recording()
         inst.active = instrumented ~= false
         local t0 = time.monotonic()
+        -- A plugin that puts the library's pixels on screen itself (m1n1mal's
+        -- snapshot) is invisible to the paint observer; it names when it did.
+        local snap_module = package.loaded["ls_snapshot"]
+        local snap_shown_before = snap_module and snap_module.shown_count or 0
         paint_observer:begin()
         local result = invoke(action_fn)
         local elapsed = precise_ms(time.monotonic() - t0)
@@ -442,6 +513,14 @@ function Benchmark:runHarness()
             wall_time_ms = elapsed,
             action_cpu_ms = action_cpu_ms,
             first_content_paint_ms = first_paint and precise_ms(first_paint - t0) or nil,
+            library_visible_ms = (function()
+                local first = first_paint and precise_ms(first_paint - t0) or nil
+                local shown_at = snap_module and (snap_module.shown_count or 0) > snap_shown_before
+                    and snap_module.last_shown_at
+                local snap_ms = shown_at and precise_ms(shown_at - t0) or nil
+                if snap_ms and snap_ms >= 0 and (not first or snap_ms < first) then return snap_ms end
+                return first
+            end)(),
             settled_verified_ms = elapsed,
             paint_target_verified = first_paint ~= nil,
             first_content_paint_signature = paint_signature,
@@ -453,6 +532,7 @@ function Benchmark:runHarness()
             refresh_count = inst.refresh_count,
             full_refreshes = inst.full_refreshes,
             partial_refreshes = inst.partial_refreshes,
+            refresh_call_ms = inst.refresh_call_ms,
             cumulative_dirty_area_pixels = cumulative_area,
             spatial_union_dirty_area_pixels = union_area,
             unique_dirty_pct = unique_pct,
@@ -485,9 +565,9 @@ function Benchmark:runHarness()
     end
 
     local metric_keys = {
-        "action_cpu_ms", "first_content_paint_ms", "settled_verified_ms", "rss_peak_kib",
+        "action_cpu_ms", "first_content_paint_ms", "library_visible_ms", "settled_verified_ms", "rss_peak_kib",
         "wall_time_ms", "natural_lua_heap_kb", "lua_heap_delta_kb", "rss_kb",
-        "set_dirty_calls", "refresh_count", "full_refreshes", "partial_refreshes",
+        "set_dirty_calls", "refresh_count", "full_refreshes", "partial_refreshes", "refresh_call_ms",
         "unique_dirty_pct", "cumulative_dirty_screen_equivalents", "largest_single_dirty_pct",
         "visible_count_before", "visible_count_after", "total_pages",
     }
@@ -623,17 +703,36 @@ function Benchmark:runHarness()
         results.ui_ready_error = startup_ready.reason or "Startup UI semantic readiness failed"
     end
 
+    -- Seconds of real idle time before a book is opened (BENCHMARK_BOOK_IDLE_S):
+    -- a reader looks at the library before tapping a book, and plugins may use
+    -- that time. 0 (the default) keeps the back-to-back behaviour.
+    local book_idle_s = tonumber(os.getenv("BENCHMARK_BOOK_IDLE_S")) or 0
+    local function idle_wait()
+        if book_idle_s <= 0 then return end
+        local t_idle = time.monotonic()
+        while time.to_s(time.monotonic() - t_idle) < book_idle_s do coroutine.yield() end
+    end
+
     local function execute(name, action_fn, reset_fn, warmups_override, measures_override, instrumented)
         local warmups = warmups_override or warmup_count
         local measures = measures_override or measure_count
         if mode ~= "warm" then warmups, measures = 0, 1 end
-        for _ = 1, warmups do
+        -- Closing a book needs the library idle before it is opened; opening one,
+        -- after the library was rebuilt by the previous close.
+        local idle_first = name == "close_book"
+        local idle_after = name == "open_book" or name == "open_book_minimal"
+        local function prepare_idle()
+            if idle_first then idle_wait() end
             prepare(reset_fn)
+            if idle_after then idle_wait() end
+        end
+        for _ = 1, warmups do
+            prepare_idle()
             measured(action_fn, instrumented)
         end
         local iterations = {}
         for _ = 1, measures do
-            prepare(reset_fn)
+            prepare_idle()
             iterations[#iterations + 1] = measured(action_fn, instrumented)
         end
         results.scenarios[name] = aggregate(iterations)
@@ -853,10 +952,9 @@ function Benchmark:runHarness()
     do
         local fm = require("apps/filemanager/filemanager").instance
         local chooser = fm and fm.file_chooser
-        local leanui = PluginLoader:getPluginInstance("leanui")
-        results.effective_library_mode = PaintObserver.effectiveMode(chooser, leanui and leanui.config.library)
+        results.effective_library_mode = PaintObserver.effectiveMode(chooser)
         results.measurement_contract_version = 1
-        results.effective_config = leanui and leanui.config or { mode = results.effective_library_mode }
+        results.effective_config = { mode = results.effective_library_mode }
         results.effective_density = chooser and chooser.perpage
         results.effective_dpi = Screen:getDPI()
         local FC = require("ui/widget/filechooser")
@@ -970,6 +1068,7 @@ function Benchmark:runHarness()
                 execute("close_bookshelf", function() return adapter:close_bookshelf() end,
                     function() return adapter:open_bookshelf() end, 1, 1)
             end
+            finish_parked()
             results.memory_checkpoints.post_stress_idle = memory_snapshot(true)
             local paging_problems = require_real_paging_data(has_bookshelf)
             if #paging_problems > 0 then
@@ -1118,6 +1217,7 @@ function Benchmark:runHarness()
                 execute("close_bookshelf", function() return adapter:close_bookshelf() end,
                     function() return adapter:open_bookshelf() end, 1, 1)
             end
+            finish_parked()
             results.memory_checkpoints.post_stress_idle = memory_snapshot(true)
             local smoke_paging_problems = require_real_paging_data(has_bookshelf)
             if #smoke_paging_problems > 0 then
@@ -1268,6 +1368,9 @@ function Benchmark:runHarness()
                 execute("close_book", function() return adapter:close_book() end,
                     function()
                         select_next_book()
+                        if adapter.show_book_page then adapter:show_book_page() end
+                        -- a reader looks at the library before tapping a book
+                        idle_wait()
                         return adapter:open_book()
                     end, nil, book_ops)
             end
@@ -1370,6 +1473,7 @@ function Benchmark:runHarness()
                 adapter:goto_page(1)
                 execute("repeated_nav", rep_action, function() return adapter:goto_page(1) end, profile == "real" and 0 or 1, profile == "real" and 1 or 2)
             end
+            finish_parked()
             results.memory_checkpoints.post_stress_idle = memory_snapshot(true)
             results.run_status = "PASS"
         end
@@ -1431,7 +1535,7 @@ function Benchmark:runHarness()
     local file = io.open(output_file, "w")
     if file then file:write(json.encode(results)); file:close() end
     emit_marker("BENCHMARK_COMPLETE")
-    UIManager:nextTick(function() UIManager:quit(results.run_status == "PASS" and 0 or 1) end)
+    UIManager:nextTick(function() quit_cleanly(results.run_status == "PASS" and 0 or 1) end)
 end
 
 return Benchmark

@@ -19,60 +19,49 @@
     "note": "Submodule revision recorded by the pinned KOReader tag; fetched by kodev, not pinned separately."
   },
   "plugins": {
-    "leanui": {
-      "repo": "../../koreader_plugin/leanui-rebuild/leanui.koplugin",
-      "checkout_path": "plugins_source/leanui",
-      "plugin_dir": "leanui.koplugin",
-      "loaded_name": "leanui",
-      "tag": "rebuild-local-2026-10-27",
-      "commit": "5c5b2d5bcdfefccfc3a65d218c1cf913b2fec3d8",
-      "date": "2026-10-27T12:02:23+02:00",
-      "release_url": "local",
-      "tree_url": "local"
-    },
     "simpleui": {
       "repo": "https://github.com/doctorhetfield-cmd/simpleui.koplugin.git",
       "checkout_path": "plugins_source/simpleui",
       "plugin_dir": "simpleui.koplugin",
       "loaded_name": "simpleui",
-      "tag": "3.0.1",
-      "commit": "e5cd6dcb31fa759b9831223d4719f61126367cff",
-      "date": "2026-10-27T08:58:12Z",
-      "release_url": "https://github.com/doctorhetfield-cmd/simpleui.koplugin/releases/tag/3.0.1",
-      "tree_url": "https://github.com/doctorhetfield-cmd/simpleui.koplugin/tree/e5cd6dcb31fa759b9831223d4719f61126367cff"
+      "tag": "3.2.1",
+      "commit": "81d14e04634085dd14d1fb20b6ab8e4c9a903a26",
+      "date": "2026-12-27T12:02:29Z",
+      "release_url": "https://github.com/doctorhetfield-cmd/simpleui.koplugin/releases/tag/3.2.1",
+      "tree_url": "https://github.com/doctorhetfield-cmd/simpleui.koplugin/tree/81d14e04634085dd14d1fb20b6ab8e4c9a903a26"
     },
     "zenos": {
       "repo": "https://github.com/xZenLabs/zen-os.git",
       "checkout_path": "plugins_source/zenos",
       "plugin_dir": "zenos.koplugin",
       "loaded_name": "zenos",
-      "tag": "v4.2.0",
-      "commit": "a2d7230110eb1fa6f9e2e29944c49e5607a82bd6",
-      "date": "2026-10-15T12:53:41-04:00",
-      "release_url": "https://github.com/xZenLabs/zen-os/releases/tag/v4.2.0",
-      "tree_url": "https://github.com/xZenLabs/zen-os/tree/a2d7230110eb1fa6f9e2e29944c49e5607a82bd6"
+      "tag": "v4.4.2",
+      "commit": "d06a8a46a6e6916d97f67e8be62ca9106308a451",
+      "date": "2026-12-13T15:59:07-05:00",
+      "release_url": "https://github.com/xZenLabs/zen-os/releases/tag/v4.4.2",
+      "tree_url": "https://github.com/xZenLabs/zen-os/tree/d06a8a46a6e6916d97f67e8be62ca9106308a451"
     },
     "bookshelf": {
       "repo": "https://github.com/AndyHazz/bookshelf.koplugin.git",
       "checkout_path": "plugins_source/bookshelf",
       "plugin_dir": "bookshelf.koplugin",
       "loaded_name": "bookshelf",
-      "tag": "v6.0.3",
-      "commit": "c37580a1ca5040d2423e45b9bdd429776117f3c1",
-      "date": "2026-10-26T04:18:09Z",
-      "release_url": "https://github.com/AndyHazz/bookshelf.koplugin/releases/tag/v6.0.3",
-      "tree_url": "https://github.com/AndyHazz/bookshelf.koplugin/tree/c37580a1ca5040d2423e45b9bdd429776117f3c1"
+      "tag": "v7.0.2",
+      "commit": "069deca099a66d46a5cba98d13eb5f7b9556d973",
+      "date": "2026-12-26T12:55:52Z",
+      "release_url": "https://github.com/AndyHazz/bookshelf.koplugin/releases/tag/v7.0.2",
+      "tree_url": "https://github.com/AndyHazz/bookshelf.koplugin/tree/069deca099a66d46a5cba98d13eb5f7b9556d973"
     },
     "bookends": {
       "repo": "https://github.com/AndyHazz/bookends.koplugin.git",
       "checkout_path": "plugins_source/bookends",
       "plugin_dir": "bookends.koplugin",
       "loaded_name": "bookends",
-      "tag": "v5.31.0",
-      "commit": "8f6e1c6b5770864e0cfed6be93435b5d6427eba5",
-      "date": "2026-10-18T23:05:48+01:00",
-      "release_url": "https://github.com/AndyHazz/bookends.koplugin/releases/tag/v5.31.0",
-      "tree_url": "https://github.com/AndyHazz/bookends.koplugin/tree/8f6e1c6b5770864e0cfed6be93435b5d6427eba5"
+      "tag": "v6.1.0",
+      "commit": "c953d78f17e06fae8e4ebf7ead21f85ea0d2658f",
+      "date": "2026-12-29T22:41:52Z",
+      "release_url": "https://github.com/AndyHazz/bookends.koplugin/releases/tag/v6.1.0",
+      "tree_url": "https://github.com/AndyHazz/bookends.koplugin/tree/c953d78f17e06fae8e4ebf7ead21f85ea0d2658f"
     },
     "project_title": {
       "repo": "https://github.com/joshuacant/ProjectTitle.git",
@@ -90,11 +79,11 @@
       "checkout_path": "plugins_source/vos",
       "plugin_dir": "vos.koplugin",
       "loaded_name": "vos",
-      "tag": "v1.4.1",
-      "commit": "a5c91d882290af68b437c049bed10e03a3b03be4",
-      "date": "2026-10-26T14:03:31+08:00",
-      "release_url": "https://github.com/SeriousHornet/vos.koplugin/releases/tag/v1.4.1",
-      "tree_url": "https://github.com/SeriousHornet/vos.koplugin/tree/a5c91d882290af68b437c049bed10e03a3b03be4"
+      "tag": "v1.4.2",
+      "commit": "ebd93795f8d20cbb2211d22fb11feb685ee2b07e",
+      "date": "2026-12-21T08:47:21+08:00",
+      "release_url": "https://github.com/SeriousHornet/vos.koplugin/releases/tag/v1.4.2",
+      "tree_url": "https://github.com/SeriousHornet/vos.koplugin/tree/ebd93795f8d20cbb2211d22fb11feb685ee2b07e"
     },
     "m1n1mal": {
       "repo": "../../koreader_plugin/m1n1mal",
@@ -102,9 +91,9 @@
       "plugin_dir": "m1n1mal.koplugin",
       "plugin_subpath": "m1n1mal.koplugin",
       "loaded_name": "m1n1mal",
-      "tag": "local-2026-10-27",
-      "commit": "44ea3f53b2ae4903497735d067b74b78214b4b1b",
-      "date": "2026-10-27T18:12:40+02:00",
+      "tag": "local-2026-11-06",
+      "commit": "5e4f6338744a6880ee079599b573b34be513eed7",
+      "date": "2026-11-06T22:13:56+02:00",
       "release_url": "local",
       "tree_url": "local"
     },
@@ -114,9 +103,9 @@
       "plugin_dir": "pagecount.koplugin",
       "plugin_subpath": "pagecount.koplugin",
       "loaded_name": "pagecount",
-      "tag": "local-2026-10-27",
-      "commit": "44ea3f53b2ae4903497735d067b74b78214b4b1b",
-      "date": "2026-10-27T18:12:40+02:00",
+      "tag": "local-2026-11-06",
+      "commit": "5e4f6338744a6880ee079599b573b34be513eed7",
+      "date": "2026-11-06T22:13:56+02:00",
       "release_url": "local",
       "tree_url": "local"
     },
@@ -125,12 +114,11 @@
       "checkout_path": "plugins_source/cyberui",
       "plugin_dir": "cyberui.koplugin",
       "loaded_name": "cyberui",
-      "tag": "v1.0.0",
-      "commit": "b7e61e0fe34bc8a650b37da335a1a73a1b234ded",
-      "date": "2026-10-24T03:03:42+03:00",
-      "release_url": "https://github.com/EmirErtorer/CyberUI.koplugin/releases/tag/v1.0.0",
-      "tree_url": "https://github.com/EmirErtorer/CyberUI.koplugin/tree/b7e61e0fe34bc8a650b37da335a1a73a1b234ded",
-      "note": "Latest stable release; v1.0.5 is a pre-release."
+      "tag": "v1.6.2",
+      "commit": "6462afb38f9719f3208c51c52452e373b07531f0",
+      "date": "2026-12-30T03:21:24+03:00",
+      "release_url": "https://github.com/EmirErtorer/CyberUI.koplugin/releases/tag/v1.6.2",
+      "tree_url": "https://github.com/EmirErtorer/CyberUI.koplugin/tree/6462afb38f9719f3208c51c52452e373b07531f0"
     }
   }
 }

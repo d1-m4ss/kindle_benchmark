@@ -1,0 +1,277 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="6300" height="520" viewBox="0 0 6300 520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="3150.0" y="28" text-anchor="middle" font-family="sans-serif" font-size="18">Forced-GC live Lua heap</text>
+<text x="18" y="212.5" transform="rotate(-90 18 212.5)" text-anchor="middle" font-family="sans-serif" font-size="12">KiB</text>
+<line x1="70" y1="55" x2="70" y2="370" stroke="black"/>
+<line x1="70" y1="370" x2="6280" y2="370" stroke="black"/>
+<rect x="80.35" y="281.47" width="48.30" height="88.53" fill="#3978b5"/>
+<text x="104.50" y="277.47" text-anchor="middle" font-family="sans-serif" font-size="9">8542.65</text>
+<text x="104.50" y="382" transform="rotate(55 104.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">A_stock memory:post_library_render_idle</text>
+<rect x="149.35" y="283.18" width="48.30" height="86.82" fill="#3978b5"/>
+<text x="173.50" y="279.18" text-anchor="middle" font-family="sans-serif" font-size="9">8377.54</text>
+<text x="173.50" y="382" transform="rotate(55 173.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">A_stock memory:post_library_render_idle</text>
+<rect x="218.35" y="98.73" width="48.30" height="271.27" fill="#3978b5"/>
+<text x="242.50" y="94.73" text-anchor="middle" font-family="sans-serif" font-size="9">26176.89</text>
+<text x="242.50" y="382" transform="rotate(55 242.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">A_stock memory:post_library_render_idle</text>
+<rect x="287.35" y="88.89" width="48.30" height="281.11" fill="#3978b5"/>
+<text x="311.50" y="84.89" text-anchor="middle" font-family="sans-serif" font-size="9">27126.25</text>
+<text x="311.50" y="382" transform="rotate(55 311.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">A_stock memory:post_library_render_idle</text>
+<rect x="356.35" y="282.89" width="48.30" height="87.11" fill="#3978b5"/>
+<text x="380.50" y="278.89" text-anchor="middle" font-family="sans-serif" font-size="9">8405.67</text>
+<text x="380.50" y="382" transform="rotate(55 380.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">A_stock memory:post_library_render_idle</text>
+<rect x="425.35" y="282.88" width="48.30" height="87.12" fill="#3978b5"/>
+<text x="449.50" y="278.88" text-anchor="middle" font-family="sans-serif" font-size="9">8406.52</text>
+<text x="449.50" y="382" transform="rotate(55 449.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">A_stock memory:post_library_render_idle</text>
+<rect x="494.35" y="274.13" width="48.30" height="95.87" fill="#3978b5"/>
+<text x="518.50" y="270.13" text-anchor="middle" font-family="sans-serif" font-size="9">9250.90</text>
+<text x="518.50" y="382" transform="rotate(55 518.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">B_bookshelf memory:post_library_render_idle</text>
+<rect x="563.35" y="277.21" width="48.30" height="92.79" fill="#3978b5"/>
+<text x="587.50" y="273.21" text-anchor="middle" font-family="sans-serif" font-size="9">8954.37</text>
+<text x="587.50" y="382" transform="rotate(55 587.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">B_bookshelf memory:post_library_render_idle</text>
+<rect x="632.35" y="112.88" width="48.30" height="257.12" fill="#3978b5"/>
+<text x="656.50" y="108.88" text-anchor="middle" font-family="sans-serif" font-size="9">24811.12</text>
+<text x="656.50" y="382" transform="rotate(55 656.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">B_bookshelf memory:post_library_render_idle</text>
+<rect x="701.35" y="79.53" width="48.30" height="290.47" fill="#3978b5"/>
+<text x="725.50" y="75.53" text-anchor="middle" font-family="sans-serif" font-size="9">28028.87</text>
+<text x="725.50" y="382" transform="rotate(55 725.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">B_bookshelf memory:post_library_render_idle</text>
+<rect x="770.35" y="275.95" width="48.30" height="94.05" fill="#3978b5"/>
+<text x="794.50" y="271.95" text-anchor="middle" font-family="sans-serif" font-size="9">9075.11</text>
+<text x="794.50" y="382" transform="rotate(55 794.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">B_bookshelf memory:post_library_render_idle</text>
+<rect x="839.35" y="275.41" width="48.30" height="94.59" fill="#3978b5"/>
+<text x="863.50" y="271.41" text-anchor="middle" font-family="sans-serif" font-size="9">9128.04</text>
+<text x="863.50" y="382" transform="rotate(55 863.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">B_bookshelf memory:post_library_render_idle</text>
+<rect x="908.35" y="222.44" width="48.30" height="147.56" fill="#3978b5"/>
+<text x="932.50" y="218.44" text-anchor="middle" font-family="sans-serif" font-size="9">14238.52</text>
+<text x="932.50" y="382" transform="rotate(55 932.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">C_simpleui memory:post_library_render_idle</text>
+<rect x="977.35" y="225.98" width="48.30" height="144.02" fill="#3978b5"/>
+<text x="1001.50" y="221.98" text-anchor="middle" font-family="sans-serif" font-size="9">13897.52</text>
+<text x="1001.50" y="382" transform="rotate(55 1001.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">C_simpleui memory:post_library_render_idle</text>
+<rect x="1046.35" y="195.66" width="48.30" height="174.34" fill="#3978b5"/>
+<text x="1070.50" y="191.66" text-anchor="middle" font-family="sans-serif" font-size="9">16822.77</text>
+<text x="1070.50" y="382" transform="rotate(55 1070.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">C_simpleui memory:post_library_render_idle</text>
+<rect x="1115.35" y="216.33" width="48.30" height="153.67" fill="#3978b5"/>
+<text x="1139.50" y="212.33" text-anchor="middle" font-family="sans-serif" font-size="9">14828.39</text>
+<text x="1139.50" y="382" transform="rotate(55 1139.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">C_simpleui memory:post_library_render_idle</text>
+<rect x="1184.35" y="221.33" width="48.30" height="148.67" fill="#3978b5"/>
+<text x="1208.50" y="217.33" text-anchor="middle" font-family="sans-serif" font-size="9">14346.01</text>
+<text x="1208.50" y="382" transform="rotate(55 1208.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">C_simpleui memory:post_library_render_idle</text>
+<rect x="1253.35" y="223.16" width="48.30" height="146.84" fill="#3978b5"/>
+<text x="1277.50" y="219.16" text-anchor="middle" font-family="sans-serif" font-size="9">14169.32</text>
+<text x="1277.50" y="382" transform="rotate(55 1277.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">C_simpleui memory:post_library_render_idle</text>
+<rect x="1322.35" y="213.87" width="48.30" height="156.13" fill="#3978b5"/>
+<text x="1346.50" y="209.87" text-anchor="middle" font-family="sans-serif" font-size="9">15066.17</text>
+<text x="1346.50" y="382" transform="rotate(55 1346.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">D_zenos memory:post_library_render_idle</text>
+<rect x="1391.35" y="233.06" width="48.30" height="136.94" fill="#3978b5"/>
+<text x="1415.50" y="229.06" text-anchor="middle" font-family="sans-serif" font-size="9">13214.15</text>
+<text x="1415.50" y="382" transform="rotate(55 1415.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">D_zenos memory:post_library_render_idle</text>
+<rect x="1460.35" y="164.07" width="48.30" height="205.93" fill="#3978b5"/>
+<text x="1484.50" y="160.07" text-anchor="middle" font-family="sans-serif" font-size="9">19871.15</text>
+<text x="1484.50" y="382" transform="rotate(55 1484.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">D_zenos memory:post_library_render_idle</text>
+<rect x="1529.35" y="214.29" width="48.30" height="155.71" fill="#3978b5"/>
+<text x="1553.50" y="210.29" text-anchor="middle" font-family="sans-serif" font-size="9">15025.35</text>
+<text x="1553.50" y="382" transform="rotate(55 1553.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">D_zenos memory:post_library_render_idle</text>
+<rect x="1598.35" y="198.56" width="48.30" height="171.44" fill="#3978b5"/>
+<text x="1622.50" y="194.56" text-anchor="middle" font-family="sans-serif" font-size="9">16543.50</text>
+<text x="1622.50" y="382" transform="rotate(55 1622.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">D_zenos memory:post_library_render_idle</text>
+<rect x="1667.35" y="215.60" width="48.30" height="154.40" fill="#3978b5"/>
+<text x="1691.50" y="211.60" text-anchor="middle" font-family="sans-serif" font-size="9">14898.57</text>
+<text x="1691.50" y="382" transform="rotate(55 1691.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">D_zenos memory:post_library_render_idle</text>
+<rect x="1736.35" y="281.12" width="48.30" height="88.88" fill="#3978b5"/>
+<text x="1760.50" y="277.12" text-anchor="middle" font-family="sans-serif" font-size="9">8576.55</text>
+<text x="1760.50" y="382" transform="rotate(55 1760.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">E_project_title memory:post_library_render_idle</text>
+<rect x="1805.35" y="254.27" width="48.30" height="115.73" fill="#3978b5"/>
+<text x="1829.50" y="250.27" text-anchor="middle" font-family="sans-serif" font-size="9">11167.93</text>
+<text x="1829.50" y="382" transform="rotate(55 1829.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">E_project_title memory:post_library_render_idle</text>
+<rect x="1874.35" y="278.21" width="48.30" height="91.79" fill="#3978b5"/>
+<text x="1898.50" y="274.21" text-anchor="middle" font-family="sans-serif" font-size="9">8857.41</text>
+<text x="1898.50" y="382" transform="rotate(55 1898.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">E_project_title memory:post_library_render_idle</text>
+<rect x="1943.35" y="280.89" width="48.30" height="89.11" fill="#3978b5"/>
+<text x="1967.50" y="276.89" text-anchor="middle" font-family="sans-serif" font-size="9">8598.34</text>
+<text x="1967.50" y="382" transform="rotate(55 1967.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">E_project_title memory:post_library_render_idle</text>
+<rect x="2012.35" y="280.68" width="48.30" height="89.32" fill="#3978b5"/>
+<text x="2036.50" y="276.68" text-anchor="middle" font-family="sans-serif" font-size="9">8618.83</text>
+<text x="2036.50" y="382" transform="rotate(55 2036.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">E_project_title memory:post_library_render_idle</text>
+<rect x="2081.35" y="276.15" width="48.30" height="93.85" fill="#3978b5"/>
+<text x="2105.50" y="272.15" text-anchor="middle" font-family="sans-serif" font-size="9">9055.97</text>
+<text x="2105.50" y="382" transform="rotate(55 2105.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">F_vos memory:post_library_render_idle</text>
+<rect x="2150.35" y="174.71" width="48.30" height="195.29" fill="#3978b5"/>
+<text x="2174.50" y="170.71" text-anchor="middle" font-family="sans-serif" font-size="9">18844.57</text>
+<text x="2174.50" y="382" transform="rotate(55 2174.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">F_vos memory:post_library_render_idle</text>
+<rect x="2219.35" y="79.04" width="48.30" height="290.96" fill="#3978b5"/>
+<text x="2243.50" y="75.04" text-anchor="middle" font-family="sans-serif" font-size="9">28076.77</text>
+<text x="2243.50" y="382" transform="rotate(55 2243.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">F_vos memory:post_library_render_idle</text>
+<rect x="2288.35" y="275.79" width="48.30" height="94.21" fill="#3978b5"/>
+<text x="2312.50" y="271.79" text-anchor="middle" font-family="sans-serif" font-size="9">9090.75</text>
+<text x="2312.50" y="382" transform="rotate(55 2312.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">F_vos memory:post_library_render_idle</text>
+<rect x="2357.35" y="275.75" width="48.30" height="94.25" fill="#3978b5"/>
+<text x="2381.50" y="271.75" text-anchor="middle" font-family="sans-serif" font-size="9">9094.78</text>
+<text x="2381.50" y="382" transform="rotate(55 2381.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">F_vos memory:post_library_render_idle</text>
+<rect x="2426.35" y="220.55" width="48.30" height="149.45" fill="#3978b5"/>
+<text x="2450.50" y="216.55" text-anchor="middle" font-family="sans-serif" font-size="9">14421.19</text>
+<text x="2450.50" y="382" transform="rotate(55 2450.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">G_simpleui_bookshelf memory:post_library_render_idle</text>
+<rect x="2495.35" y="189.33" width="48.30" height="180.67" fill="#3978b5"/>
+<text x="2519.50" y="185.33" text-anchor="middle" font-family="sans-serif" font-size="9">17433.55</text>
+<text x="2519.50" y="382" transform="rotate(55 2519.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">G_simpleui_bookshelf memory:post_library_render_idle</text>
+<rect x="2564.35" y="209.21" width="48.30" height="160.79" fill="#3978b5"/>
+<text x="2588.50" y="205.21" text-anchor="middle" font-family="sans-serif" font-size="9">15515.99</text>
+<text x="2588.50" y="382" transform="rotate(55 2588.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">G_simpleui_bookshelf memory:post_library_render_idle</text>
+<rect x="2633.35" y="215.43" width="48.30" height="154.57" fill="#3978b5"/>
+<text x="2657.50" y="211.43" text-anchor="middle" font-family="sans-serif" font-size="9">14915.75</text>
+<text x="2657.50" y="382" transform="rotate(55 2657.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">G_simpleui_bookshelf memory:post_library_render_idle</text>
+<rect x="2702.35" y="217.10" width="48.30" height="152.90" fill="#3978b5"/>
+<text x="2726.50" y="213.10" text-anchor="middle" font-family="sans-serif" font-size="9">14754.00</text>
+<text x="2726.50" y="382" transform="rotate(55 2726.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">G_simpleui_bookshelf memory:post_library_render_idle</text>
+<rect x="2771.35" y="226.63" width="48.30" height="143.37" fill="#3978b5"/>
+<text x="2795.50" y="222.63" text-anchor="middle" font-family="sans-serif" font-size="9">13834.27</text>
+<text x="2795.50" y="382" transform="rotate(55 2795.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">H_zenos_bookshelf memory:post_library_render_idle</text>
+<rect x="2840.35" y="141.41" width="48.30" height="228.59" fill="#3978b5"/>
+<text x="2864.50" y="137.41" text-anchor="middle" font-family="sans-serif" font-size="9">22058.44</text>
+<text x="2864.50" y="382" transform="rotate(55 2864.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">H_zenos_bookshelf memory:post_library_render_idle</text>
+<rect x="2909.35" y="206.49" width="48.30" height="163.51" fill="#3978b5"/>
+<text x="2933.50" y="202.49" text-anchor="middle" font-family="sans-serif" font-size="9">15778.32</text>
+<text x="2933.50" y="382" transform="rotate(55 2933.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">H_zenos_bookshelf memory:post_library_render_idle</text>
+<rect x="2978.35" y="192.44" width="48.30" height="177.56" fill="#3978b5"/>
+<text x="3002.50" y="188.44" text-anchor="middle" font-family="sans-serif" font-size="9">17133.58</text>
+<text x="3002.50" y="382" transform="rotate(55 3002.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">H_zenos_bookshelf memory:post_library_render_idle</text>
+<rect x="3047.35" y="208.53" width="48.30" height="161.47" fill="#3978b5"/>
+<text x="3071.50" y="204.53" text-anchor="middle" font-family="sans-serif" font-size="9">15581.31</text>
+<text x="3071.50" y="382" transform="rotate(55 3071.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">H_zenos_bookshelf memory:post_library_render_idle</text>
+<rect x="3116.35" y="270.67" width="48.30" height="99.33" fill="#3978b5"/>
+<text x="3140.50" y="266.67" text-anchor="middle" font-family="sans-serif" font-size="9">9584.94</text>
+<text x="3140.50" y="382" transform="rotate(55 3140.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">I_vos_bookshelf memory:post_library_render_idle</text>
+<rect x="3185.35" y="168.67" width="48.30" height="201.33" fill="#3978b5"/>
+<text x="3209.50" y="164.67" text-anchor="middle" font-family="sans-serif" font-size="9">19427.88</text>
+<text x="3209.50" y="382" transform="rotate(55 3209.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">I_vos_bookshelf memory:post_library_render_idle</text>
+<rect x="3254.35" y="55.00" width="48.30" height="315.00" fill="#3978b5"/>
+<text x="3278.50" y="51.00" text-anchor="middle" font-family="sans-serif" font-size="9">30396.35</text>
+<text x="3278.50" y="382" transform="rotate(55 3278.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">I_vos_bookshelf memory:post_library_render_idle</text>
+<rect x="3323.35" y="268.84" width="48.30" height="101.16" fill="#3978b5"/>
+<text x="3347.50" y="264.84" text-anchor="middle" font-family="sans-serif" font-size="9">9762.00</text>
+<text x="3347.50" y="382" transform="rotate(55 3347.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">I_vos_bookshelf memory:post_library_render_idle</text>
+<rect x="3392.35" y="269.36" width="48.30" height="100.64" fill="#3978b5"/>
+<text x="3416.50" y="265.36" text-anchor="middle" font-family="sans-serif" font-size="9">9711.17</text>
+<text x="3416.50" y="382" transform="rotate(55 3416.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">I_vos_bookshelf memory:post_library_render_idle</text>
+<rect x="3461.35" y="221.92" width="48.30" height="148.08" fill="#3978b5"/>
+<text x="3485.50" y="217.92" text-anchor="middle" font-family="sans-serif" font-size="9">14289.53</text>
+<text x="3485.50" y="382" transform="rotate(55 3485.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">J_simpleui_vos memory:post_library_render_idle</text>
+<rect x="3530.35" y="119.84" width="48.30" height="250.16" fill="#3978b5"/>
+<text x="3554.50" y="115.84" text-anchor="middle" font-family="sans-serif" font-size="9">24139.75</text>
+<text x="3554.50" y="382" transform="rotate(55 3554.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">J_simpleui_vos memory:post_library_render_idle</text>
+<rect x="3599.35" y="215.82" width="48.30" height="154.18" fill="#3978b5"/>
+<text x="3623.50" y="211.82" text-anchor="middle" font-family="sans-serif" font-size="9">14878.23</text>
+<text x="3623.50" y="382" transform="rotate(55 3623.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">J_simpleui_vos memory:post_library_render_idle</text>
+<rect x="3668.35" y="217.97" width="48.30" height="152.03" fill="#3978b5"/>
+<text x="3692.50" y="213.97" text-anchor="middle" font-family="sans-serif" font-size="9">14669.87</text>
+<text x="3692.50" y="382" transform="rotate(55 3692.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">J_simpleui_vos memory:post_library_render_idle</text>
+<rect x="3737.35" y="219.75" width="48.30" height="150.25" fill="#3978b5"/>
+<text x="3761.50" y="215.75" text-anchor="middle" font-family="sans-serif" font-size="9">14498.24</text>
+<text x="3761.50" y="382" transform="rotate(55 3761.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">J_simpleui_vos memory:post_library_render_idle</text>
+<rect x="3806.35" y="216.05" width="48.30" height="153.95" fill="#3978b5"/>
+<text x="3830.50" y="212.05" text-anchor="middle" font-family="sans-serif" font-size="9">14855.96</text>
+<text x="3830.50" y="382" transform="rotate(55 3830.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">K_simpleui_vos_bookshelf memory:post_library_render_idle</text>
+<rect x="3875.35" y="114.06" width="48.30" height="255.94" fill="#3978b5"/>
+<text x="3899.50" y="110.06" text-anchor="middle" font-family="sans-serif" font-size="9">24697.37</text>
+<text x="3899.50" y="382" transform="rotate(55 3899.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">K_simpleui_vos_bookshelf memory:post_library_render_idle</text>
+<rect x="3944.35" y="209.25" width="48.30" height="160.75" fill="#3978b5"/>
+<text x="3968.50" y="205.25" text-anchor="middle" font-family="sans-serif" font-size="9">15512.02</text>
+<text x="3968.50" y="382" transform="rotate(55 3968.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">K_simpleui_vos_bookshelf memory:post_library_render_idle</text>
+<rect x="4013.35" y="211.68" width="48.30" height="158.32" fill="#3978b5"/>
+<text x="4037.50" y="207.68" text-anchor="middle" font-family="sans-serif" font-size="9">15277.25</text>
+<text x="4037.50" y="382" transform="rotate(55 4037.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">K_simpleui_vos_bookshelf memory:post_library_render_idle</text>
+<rect x="4082.35" y="212.52" width="48.30" height="157.48" fill="#3978b5"/>
+<text x="4106.50" y="208.52" text-anchor="middle" font-family="sans-serif" font-size="9">15195.97</text>
+<text x="4106.50" y="382" transform="rotate(55 4106.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">K_simpleui_vos_bookshelf memory:post_library_render_idle</text>
+<rect x="4151.35" y="273.53" width="48.30" height="96.47" fill="#3978b5"/>
+<text x="4175.50" y="269.53" text-anchor="middle" font-family="sans-serif" font-size="9">9308.81</text>
+<text x="4175.50" y="382" transform="rotate(55 4175.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">L_project_title_vos memory:post_library_render_idle</text>
+<rect x="4220.35" y="237.26" width="48.30" height="132.74" fill="#3978b5"/>
+<text x="4244.50" y="233.26" text-anchor="middle" font-family="sans-serif" font-size="9">12809.29</text>
+<text x="4244.50" y="382" transform="rotate(55 4244.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">L_project_title_vos memory:post_library_render_idle</text>
+<rect x="4289.35" y="265.84" width="48.30" height="104.16" fill="#3978b5"/>
+<text x="4313.50" y="261.84" text-anchor="middle" font-family="sans-serif" font-size="9">10050.97</text>
+<text x="4313.50" y="382" transform="rotate(55 4313.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">L_project_title_vos memory:post_library_render_idle</text>
+<rect x="4358.35" y="273.19" width="48.30" height="96.81" fill="#3978b5"/>
+<text x="4382.50" y="269.19" text-anchor="middle" font-family="sans-serif" font-size="9">9341.51</text>
+<text x="4382.50" y="382" transform="rotate(55 4382.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">L_project_title_vos memory:post_library_render_idle</text>
+<rect x="4427.35" y="272.36" width="48.30" height="97.64" fill="#3978b5"/>
+<text x="4451.50" y="268.36" text-anchor="middle" font-family="sans-serif" font-size="9">9422.23</text>
+<text x="4451.50" y="382" transform="rotate(55 4451.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">L_project_title_vos memory:post_library_render_idle</text>
+<rect x="4496.35" y="268.11" width="48.30" height="101.89" fill="#3978b5"/>
+<text x="4520.50" y="264.11" text-anchor="middle" font-family="sans-serif" font-size="9">9832.48</text>
+<text x="4520.50" y="382" transform="rotate(55 4520.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">N_m1n1mal memory:post_library_render_idle</text>
+<rect x="4565.35" y="268.30" width="48.30" height="101.70" fill="#3978b5"/>
+<text x="4589.50" y="264.30" text-anchor="middle" font-family="sans-serif" font-size="9">9814.02</text>
+<text x="4589.50" y="382" transform="rotate(55 4589.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">N_m1n1mal memory:post_library_render_idle</text>
+<rect x="4634.35" y="238.88" width="48.30" height="131.12" fill="#3978b5"/>
+<text x="4658.50" y="234.88" text-anchor="middle" font-family="sans-serif" font-size="9">12652.57</text>
+<text x="4658.50" y="382" transform="rotate(55 4658.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">N_m1n1mal memory:post_library_render_idle</text>
+<rect x="4703.35" y="266.58" width="48.30" height="103.42" fill="#3978b5"/>
+<text x="4727.50" y="262.58" text-anchor="middle" font-family="sans-serif" font-size="9">9979.26</text>
+<text x="4727.50" y="382" transform="rotate(55 4727.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">N_m1n1mal memory:post_library_render_idle</text>
+<rect x="4772.35" y="267.38" width="48.30" height="102.62" fill="#3978b5"/>
+<text x="4796.50" y="263.38" text-anchor="middle" font-family="sans-serif" font-size="9">9902.67</text>
+<text x="4796.50" y="382" transform="rotate(55 4796.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">N_m1n1mal memory:post_library_render_idle</text>
+<rect x="4841.35" y="267.58" width="48.30" height="102.42" fill="#3978b5"/>
+<text x="4865.50" y="263.58" text-anchor="middle" font-family="sans-serif" font-size="9">9882.82</text>
+<text x="4865.50" y="382" transform="rotate(55 4865.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">N_m1n1mal memory:post_library_render_idle</text>
+<rect x="4910.35" y="272.70" width="48.30" height="97.30" fill="#3978b5"/>
+<text x="4934.50" y="268.70" text-anchor="middle" font-family="sans-serif" font-size="9">9389.57</text>
+<text x="4934.50" y="382" transform="rotate(55 4934.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">O_cyberui memory:post_library_render_idle</text>
+<rect x="4979.35" y="268.74" width="48.30" height="101.26" fill="#3978b5"/>
+<text x="5003.50" y="264.74" text-anchor="middle" font-family="sans-serif" font-size="9">9770.99</text>
+<text x="5003.50" y="382" transform="rotate(55 5003.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">O_cyberui memory:post_library_render_idle</text>
+<rect x="5048.35" y="249.39" width="48.30" height="120.61" fill="#3978b5"/>
+<text x="5072.50" y="245.39" text-anchor="middle" font-family="sans-serif" font-size="9">11638.39</text>
+<text x="5072.50" y="382" transform="rotate(55 5072.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">O_cyberui memory:post_library_render_idle</text>
+<rect x="5117.35" y="270.61" width="48.30" height="99.39" fill="#3978b5"/>
+<text x="5141.50" y="266.61" text-anchor="middle" font-family="sans-serif" font-size="9">9590.61</text>
+<text x="5141.50" y="382" transform="rotate(55 5141.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">O_cyberui memory:post_library_render_idle</text>
+<rect x="5186.35" y="252.16" width="48.30" height="117.84" fill="#3978b5"/>
+<text x="5210.50" y="248.16" text-anchor="middle" font-family="sans-serif" font-size="9">11371.20</text>
+<text x="5210.50" y="382" transform="rotate(55 5210.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">O_cyberui memory:post_library_render_idle</text>
+<rect x="5255.35" y="271.79" width="48.30" height="98.21" fill="#3978b5"/>
+<text x="5279.50" y="267.79" text-anchor="middle" font-family="sans-serif" font-size="9">9476.64</text>
+<text x="5279.50" y="382" transform="rotate(55 5279.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">O_cyberui memory:post_library_render_idle</text>
+<rect x="5324.35" y="281.34" width="48.30" height="88.66" fill="#3978b5"/>
+<text x="5348.50" y="277.34" text-anchor="middle" font-family="sans-serif" font-size="9">8555.59</text>
+<text x="5348.50" y="382" transform="rotate(55 5348.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">A_stock memory:post_library_render_idle</text>
+<rect x="5393.35" y="273.92" width="48.30" height="96.08" fill="#3978b5"/>
+<text x="5417.50" y="269.92" text-anchor="middle" font-family="sans-serif" font-size="9">9271.24</text>
+<text x="5417.50" y="382" transform="rotate(55 5417.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">B_bookshelf memory:post_library_render_idle</text>
+<rect x="5462.35" y="222.20" width="48.30" height="147.80" fill="#3978b5"/>
+<text x="5486.50" y="218.20" text-anchor="middle" font-family="sans-serif" font-size="9">14262.64</text>
+<text x="5486.50" y="382" transform="rotate(55 5486.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">C_simpleui memory:post_library_render_idle</text>
+<rect x="5531.35" y="214.11" width="48.30" height="155.89" fill="#3978b5"/>
+<text x="5555.50" y="210.11" text-anchor="middle" font-family="sans-serif" font-size="9">15042.75</text>
+<text x="5555.50" y="382" transform="rotate(55 5555.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">D_zenos memory:post_library_render_idle</text>
+<rect x="5600.35" y="280.86" width="48.30" height="89.14" fill="#3978b5"/>
+<text x="5624.50" y="276.86" text-anchor="middle" font-family="sans-serif" font-size="9">8602.01</text>
+<text x="5624.50" y="382" transform="rotate(55 5624.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">E_project_title memory:post_library_render_idle</text>
+<rect x="5669.35" y="273.86" width="48.30" height="96.14" fill="#3978b5"/>
+<text x="5693.50" y="269.86" text-anchor="middle" font-family="sans-serif" font-size="9">9277.54</text>
+<text x="5693.50" y="382" transform="rotate(55 5693.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">F_vos memory:post_library_render_idle</text>
+<rect x="5738.35" y="215.51" width="48.30" height="154.49" fill="#3978b5"/>
+<text x="5762.50" y="211.51" text-anchor="middle" font-family="sans-serif" font-size="9">14907.46</text>
+<text x="5762.50" y="382" transform="rotate(55 5762.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">G_simpleui_bookshelf memory:post_library_render_idle</text>
+<rect x="5807.35" y="206.97" width="48.30" height="163.03" fill="#3978b5"/>
+<text x="5831.50" y="202.97" text-anchor="middle" font-family="sans-serif" font-size="9">15731.83</text>
+<text x="5831.50" y="382" transform="rotate(55 5831.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">H_zenos_bookshelf memory:post_library_render_idle</text>
+<rect x="5876.35" y="267.42" width="48.30" height="102.58" fill="#3978b5"/>
+<text x="5900.50" y="263.42" text-anchor="middle" font-family="sans-serif" font-size="9">9898.85</text>
+<text x="5900.50" y="382" transform="rotate(55 5900.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">I_vos_bookshelf memory:post_library_render_idle</text>
+<rect x="5945.35" y="213.12" width="48.30" height="156.88" fill="#3978b5"/>
+<text x="5969.50" y="209.12" text-anchor="middle" font-family="sans-serif" font-size="9">15138.20</text>
+<text x="5969.50" y="382" transform="rotate(55 5969.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">J_simpleui_vos memory:post_library_render_idle</text>
+<rect x="6014.35" y="206.31" width="48.30" height="163.69" fill="#3978b5"/>
+<text x="6038.50" y="202.31" text-anchor="middle" font-family="sans-serif" font-size="9">15795.13</text>
+<text x="6038.50" y="382" transform="rotate(55 6038.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">K_simpleui_vos_bookshelf memory:post_library_render_idle</text>
+<rect x="6083.35" y="273.05" width="48.30" height="96.95" fill="#3978b5"/>
+<text x="6107.50" y="269.05" text-anchor="middle" font-family="sans-serif" font-size="9">9355.69</text>
+<text x="6107.50" y="382" transform="rotate(55 6107.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">L_project_title_vos memory:post_library_render_idle</text>
+<rect x="6152.35" y="267.93" width="48.30" height="102.07" fill="#3978b5"/>
+<text x="6176.50" y="263.93" text-anchor="middle" font-family="sans-serif" font-size="9">9849.82</text>
+<text x="6176.50" y="382" transform="rotate(55 6176.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">N_m1n1mal memory:post_library_render_idle</text>
+<rect x="6221.35" y="271.95" width="48.30" height="98.05" fill="#3978b5"/>
+<text x="6245.50" y="267.95" text-anchor="middle" font-family="sans-serif" font-size="9">9461.94</text>
+<text x="6245.50" y="382" transform="rotate(55 6245.50 382)" text-anchor="start" font-family="sans-serif" font-size="9">O_cyberui memory:post_library_render_idle</text>
+</svg>

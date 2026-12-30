@@ -1,0 +1,9 @@
+{
+  "benchmark_harness_sha256": "1e46ffde04baea41301c070bd7a3f964cbfa52368a2475578e294d1ec5353d86",
+  "campaign": "2026-11-27-latest",
+  "created_utc": "2026-11-27T13:10:13.896078+00:00",
+  "emulate_reader_flash_ms": null,
+  "runner_sha256": "a33cf31e0b2d6ff111fce97215607daa1b06f76df96a728383b41ecea20dc2e1",
+  "sdl_video_driver": "dummy",
+  "versions_lock_sha256": "968e960ad97765727b269df551a38c8fd06bcf9cb9c033effba3627227e6be82"
+}

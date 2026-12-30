@@ -439,8 +439,14 @@ function StockAdapter:library_folder_enter()
 end
 
 function StockAdapter:library_folder_back()
-    self:ensure_filemanager()
-    local _, _, chooser = self:filemanager()
+    -- Going back is a tap on the file browser that is already open in the
+    -- folder; ensure_filemanager would rebuild it at the root first (a reinit
+    -- measured as part of the action).
+    local _, instance, chooser = self:filemanager()
+    if not (instance and chooser) then
+        self:ensure_filemanager()
+        _, _, chooser = self:filemanager()
+    end
     if not chooser then return self:fail("FileChooser is unavailable") end
     chooser:changeToPath(self.library_dir)
     return self:deferred(function()
@@ -477,6 +483,21 @@ function StockAdapter:change_sort_mode()
         return self:fail(string.format("change_sort_mode fail: saved=%s expected=%s before_sig=%s after_sig=%s",
             tostring(saved_mode), tostring(after_mode), tostring(before_sig), tostring(after_sig)))
     end)
+end
+
+-- A reader can only tap a book that is on the page in front of them: show the
+-- page of the sample book (and let it paint) before it is opened.
+function StockAdapter:show_book_page()
+    local _, _, chooser = self:filemanager()
+    if not (chooser and self.sample_book and type(chooser.item_table) == "table" and chooser.perpage) then return end
+    for i, item in ipairs(chooser.item_table) do
+        if item.path and realpath(item.path) == self.sample_book then
+            local page = math.ceil(i / chooser.perpage)
+            if chooser.page ~= page then chooser:onGotoPage(page) end
+            break
+        end
+    end
+    require("ui/uimanager"):forceRePaint()
 end
 
 function StockAdapter:open_book()
@@ -545,7 +566,7 @@ function StockAdapter:open_quick_settings()
         if container and is_shown(container) and top_widget() == container then
             return self:ok({ expected_refresh = true })
         end
-        return self:fail("Quick-settings menu is not the top visible widget")
+        return self:fail("Quick-settings menu is not the top visible widget: top=" .. widget_label(top_widget()))
     end)
 end
 
@@ -907,7 +928,17 @@ SimpleUIAdapter.__index = SimpleUIAdapter
 
 local function get_sui_home()
     local ok, engine = pcall(require, "engines/sui_screen_engine")
-    return ok and engine and engine.getInstance and engine.getInstance("hs") or nil
+    if not (ok and engine) then return nil end
+    -- SimpleUI 3.2 replaced getInstance with visible (open and not parked).
+    local get = engine.visible or engine.getInstance
+    return get and get("hs") or nil
+end
+
+-- SimpleUI 3.2 parks its Home under the library on a tab change and raises it
+-- again; closing Home first, as older versions need, would switch that off.
+local function sui_parks_home()
+    local ok, engine = pcall(require, "engines/sui_screen_engine")
+    return ok and engine and type(engine.park) == "function"
 end
 
 function SimpleUIAdapter:startup_ready()
@@ -974,7 +1005,7 @@ function SimpleUIAdapter:home_to_library()
         return self:fail("Already at SimpleUI library before home_to_library")
     end
     local ok_core, UI_core = pcall(require, "infra/sui_core")
-    if ok_core and UI_core and UI_core.getOpenScreen then
+    if not sui_parks_home() and ok_core and UI_core and UI_core.getOpenScreen then
         local _, hs_inst = UI_core.getOpenScreen()
         if hs_inst then
             -- This is an intentional tab transition.  Without the flag,
@@ -990,7 +1021,7 @@ function SimpleUIAdapter:home_to_library()
     Dispatcher:execute({ simpleui_go_library = true })
     return self:deferred(function()
         local _, instance_after, chooser = self:filemanager()
-        if instance_after and is_shown(instance_after) and chooser
+        if instance_after and is_shown(instance_after) and not get_sui_home() and chooser
                 and type(chooser.item_table) == "table" and #chooser.item_table > 0 then
             return self:ok({ active_widget = "simpleui_filemanager", visible_signature = visible_signature(chooser) })
         end
@@ -999,6 +1030,15 @@ function SimpleUIAdapter:home_to_library()
 end
 
 function SimpleUIAdapter:ensure_filemanager()
+    -- A KOReader notice on top ("Book info cache database updated") would take
+    -- the library action below; the base adapter closes such notices too.
+    for i = #(UIManager._window_stack or {}), 1, -1 do
+        local entry = UIManager._window_stack[i]
+        local w = entry and (entry.widget or entry)
+        if w and (w.name == "infomessage" or w.is_infomessage or w.timeout) then
+            pcall(function() UIManager:close(w) end)
+        end
+    end
     local ok_st, SUISettings = pcall(require, "infra/sui_store")
     if ok_st and SUISettings then
         SUISettings:set("simpleui_onboarding_done", true)
@@ -1029,7 +1069,7 @@ function SimpleUIAdapter:ensure_filemanager()
             and realpath(FM.instance.file_chooser.path) == root then
         return FM
     end
-    if hs_inst then
+    if hs_inst and not sui_parks_home() then
         UIManager:close(hs_inst)
     end
     Dispatcher:execute({ simpleui_go_library = true })
@@ -1203,12 +1243,6 @@ local ProjectTitleAdapter = setmetatable({}, { __index = StockAdapter })
 ProjectTitleAdapter.__index = ProjectTitleAdapter
 function ProjectTitleAdapter:start_to_home()
     return self:unsupported("Project: Title has no standalone Home Screen")
-end
-
-local LeanUIAdapter = setmetatable({}, { __index = StockAdapter })
-LeanUIAdapter.__index = LeanUIAdapter
-function LeanUIAdapter:start_to_home()
-    return self:unsupported("LeanUI has no standalone Home Screen")
 end
 
 
@@ -1566,16 +1600,30 @@ function CyberUIAdapter:close_book()
     if not ReaderUI.instance or not is_shown(ReaderUI.instance) then
         return self:fail("No active ReaderUI for close_book")
     end
+    local reader = ReaderUI.instance
     -- the Home event reaches CyberUI's handler first (its fast way home)
-    ReaderUI.instance:handleEvent(Event:new("Home"))
+    reader:handleEvent(Event:new("Home"))
     return self:deferred(function()
         local App = cyber_app()
-        if ReaderUI.instance == nil and App and App.isOpen() and top_widget() == cyber_host() then
-            return self:ok({ restored_widget = "cyberui", expected_refresh = true })
+        -- CyberUI >= 1.5 parks the reader by default (System > Speed): home is
+        -- raised over the live book, which is closed for real later (when another
+        -- book opens, or after 30 s idle on home). That is what the reader sees,
+        -- so it counts; the deferred close is recorded, not hidden.
+        local ok_park, Park = pcall(require, "cyberui/park")
+        local parked = ok_park and Park and Park.isParked and Park.isParked() and ReaderUI.instance == reader
+        if (ReaderUI.instance == nil or parked) and App and App.isOpen() and top_widget() == cyber_host() then
+            return self:ok({ restored_widget = "cyberui", expected_refresh = true, reader_parked = parked and true or false })
         end
-        return self:fail(string.format("close_book fail: closed=%s cyber_open=%s top=%s",
-            tostring(ReaderUI.instance == nil), tostring(App and App.isOpen()), tostring(widget_label(top_widget()))))
+        return self:fail(string.format("close_book fail: closed=%s parked=%s cyber_open=%s top=%s",
+            tostring(ReaderUI.instance == nil), tostring(parked), tostring(App and App.isOpen()), tostring(widget_label(top_widget()))))
     end, 3)
+end
+
+-- Close a book CyberUI parked under home, as its idle check does; true if one was.
+function CyberUIAdapter:finish_parked_reader()
+    local ok, Park = pcall(require, "cyberui/park")
+    if not (ok and Park and Park.finish) then return false end
+    return Park.finish() == true
 end
 
 function CyberUIAdapter:open_quick_settings()
@@ -1586,9 +1634,278 @@ function CyberUIAdapter:close_quick_settings()
     return self:unsupported("CyberUI has no quick-settings panel (KOReader's menu is restyled)")
 end
 
+-- m1n1mal with its own library window (m1lib/library.lua, CyberUI's way):
+-- the window sits over KOReader's file browser and shows the file chooser's
+-- items itself; the hidden chooser builds no rows. Page turns, folders and
+-- the visible page are read from the window; data actions (sort, folders)
+-- still go through the chooser, as the window's own taps do. Without the
+-- window (setting off) everything falls back to the stock adapter.
+local M1n1malAdapter = setmetatable({}, { __index = StockAdapter })
+M1n1malAdapter.__index = M1n1malAdapter
+
+local function m1_lib()
+    local Lib = package.loaded["m1lib/library"]
+    if Lib and Lib.enabled() and Lib.host() then return Lib end
+end
+
+function M1n1malAdapter:startup_ready()
+    local Lib = m1_lib()
+    if not Lib then return StockAdapter.startup_ready(self) end
+    for i = #(UIManager._window_stack or {}), 1, -1 do
+        local w = UIManager._window_stack[i].widget
+        if w and w ~= Lib.host() and (w.name == "infomessage" or w.is_infomessage or w.timeout or w.modal) then
+            pcall(function() UIManager:close(w) end)
+        end
+    end
+    if Lib.onTop() and #Lib.visible() > 0 then
+        return self:ok({ startup_widget = "m1n1mal_library", visible_signature = table.concat(Lib.visible(), "\31") })
+    end
+    return self:fail("m1n1mal library window is not on top with items")
+end
+
+function M1n1malAdapter:paint_target()
+    local Lib = m1_lib()
+    if not Lib then
+        local fm = require("apps/filemanager/filemanager").instance
+        return fm and fm.file_chooser
+    end
+    return Lib.host()
+end
+
+-- The window stack from the top, for a failure message.
+local function m1_top_info()
+    local stack = UIManager._window_stack or {}
+    local out = {}
+    for i = #stack, math.max(1, #stack - 4), -1 do
+        local w = stack[i].widget or stack[i]
+        local keys = {}
+        if type(w) == "table" then
+            for k, v in pairs(w) do
+                if type(v) == "string" or type(v) == "number" or type(v) == "boolean" then
+                    keys[#keys + 1] = tostring(k) .. "=" .. tostring(v)
+                end
+            end
+        end
+        table.sort(keys)
+        local n = {}
+        for j = 1, math.min(#keys, 8) do n[j] = keys[j] end
+        out[#out + 1] = "[" .. i .. ":" .. table.concat(n, ",") .. "]"
+    end
+    return table.concat(out, " ")
+end
+
+-- The library scrolls by rows; a "page" for the benchmark is one screen of rows.
+local function m1_cap(Lib) return math.max(1, Lib.state.cap or 1) end
+local function m1_pages(Lib) return math.max(1, math.ceil(#Lib.state.shown / m1_cap(Lib))) end
+local function m1_page(Lib)
+    local top = Lib.state.top or 0
+    -- scrolled to the end: the last page, whatever its length
+    if top > 0 and top >= math.max(0, #Lib.state.shown - m1_cap(Lib)) then return m1_pages(Lib) end
+    return math.ceil((top + 1) / m1_cap(Lib))
+end
+local function m1_set_page(Lib, p)
+    p = math.max(1, math.min(p, m1_pages(Lib)))
+    Lib.scrollBy((p - 1) * m1_cap(Lib) - (Lib.state.top or 0))
+end
+
+function M1n1malAdapter:paint_signature(target)
+    local Lib = m1_lib()
+    if not Lib then return visible_signature(target) end
+    local sig = table.concat(Lib.visible(), "\31")
+    -- a folder without books (the up arrow is not an item) is told apart by its path
+    if sig == "" then return "library|empty|" .. tostring(Lib.state.path) end
+    return string.format("library|%d|%s", m1_page(Lib), sig)
+end
+
+function M1n1malAdapter:get_page_info()
+    local Lib = m1_lib()
+    if not Lib then return StockAdapter.get_page_info(self) end
+    local items = Lib.visible()
+    local sig = table.concat(items, "\31")
+    return {
+        current_page = m1_page(Lib), total_pages = m1_pages(Lib),
+        visible_count = #items, visible_signature = sig ~= "" and sig or nil,
+        visible_items = items, per_page_capacity = Lib.state.cap,
+    }
+end
+
+function M1n1malAdapter:goto_page(target_page)
+    local Lib = m1_lib()
+    if not Lib then return StockAdapter.goto_page(self, target_page) end
+    m1_set_page(Lib, target_page)
+    return true
+end
+
+function M1n1malAdapter:show_book_page()
+    local Lib = m1_lib()
+    if not Lib then return StockAdapter.show_book_page(self) end
+    for i, item in ipairs(Lib.state.shown) do
+        if item.path and realpath(item.path) == self.sample_book then
+            m1_set_page(Lib, math.ceil(i / m1_cap(Lib)))
+            break
+        end
+    end
+    UIManager:forceRePaint()
+end
+
+local function m1_page_transition(self, from_page, to_page, forward)
+    local Lib = m1_lib()
+    local info_before = self:get_page_info()
+    if not info_before then return self:fail("Failed to get page info before transition") end
+    if info_before.current_page ~= from_page then
+        return self:fail(string.format("Precondition failed: current page %s != expected %s", tostring(info_before.current_page), tostring(from_page)))
+    end
+    if to_page ~= from_page + (forward and 1 or -1) then
+        return self:fail(string.format("Invalid sequential transition: to_page %s from_page %s", tostring(to_page), tostring(from_page)))
+    end
+    if forward and from_page >= info_before.total_pages then return self:unsupported("Already at the last page") end
+    if not forward and from_page <= 1 then return self:unsupported("Already at page 1") end
+    if info_before.visible_count == 0 then return self:fail("Precondition failed: no visible items") end
+    m1_set_page(Lib, to_page)
+    return self:deferred(function()
+        local info_after = self:get_page_info()
+        if not (Lib.onTop() and info_after) then
+            return self:fail("m1n1mal library is not on top after the page turn: top=" .. m1_top_info())
+        end
+        if info_after.current_page ~= to_page then
+            return self:fail(string.format("Page number mismatch: got %s, expected %s", tostring(info_after.current_page), tostring(to_page)))
+        end
+        if info_after.visible_count == 0 or info_after.visible_signature == info_before.visible_signature then
+            return self:fail("Postcondition failed: visible items did not change across the page turn")
+        end
+        local occlusion = occlusion_report(Lib.host())
+        return self:ok({
+            page_before = info_before.current_page, page_after = info_after.current_page,
+            visible_count_before = info_before.visible_count, visible_count_after = info_after.visible_count,
+            visible_signature_before = info_before.visible_signature, visible_signature_after = info_after.visible_signature,
+            visible_items_before = info_before.visible_items, visible_items_after = info_after.visible_items,
+            total_pages = info_after.total_pages,
+            top_widget = occlusion.top_widget, windows_above_measured = occlusion.windows_above,
+            windows_above_names = occlusion.windows_above_names,
+            measured_widget_on_stack = occlusion.measured_widget_on_stack,
+            fullscreen_above = occlusion.fullscreen_above, expected_refresh = true,
+            partial_paint = require("m1lib/host").paint_partial,
+        })
+    end)
+end
+
+function M1n1malAdapter:library_next_page_transition(from_page, to_page)
+    if not m1_lib() then return StockAdapter.library_next_page_transition(self, from_page, to_page) end
+    return m1_page_transition(self, from_page, to_page, true)
+end
+
+function M1n1malAdapter:library_prev_page_transition(from_page, to_page)
+    if not m1_lib() then return StockAdapter.library_prev_page_transition(self, from_page, to_page) end
+    return m1_page_transition(self, from_page, to_page, false)
+end
+
+-- Window shown at `dir` with items, on top.
+local function m1_at(self, dir, extra)
+    return self:deferred(function()
+        local Lib = m1_lib()
+        local items = Lib and Lib.visible() or {}
+        -- (a folder may be empty: its path and the window on top are the proof)
+        if Lib and Lib.onTop() and Lib.state.path and realpath(Lib.state.path) == dir
+                and (#items > 0 or dir ~= self.library_dir) then
+            local out = { visible_signature = table.concat(items, "\31"), expected_refresh = true }
+            for k, v in pairs(extra or {}) do out[k] = v end
+            return self:ok(out)
+        end
+        return self:fail(string.format("m1n1mal library not shown at %s (path=%s top=%s)", tostring(dir),
+            tostring(Lib and Lib.state.path), tostring(Lib and Lib.onTop())))
+    end)
+end
+
+function M1n1malAdapter:home_to_library()
+    if not m1_lib() then return StockAdapter.home_to_library(self) end
+    local FM = self:ensure_filemanager()
+    if FM.instance then FM.instance:reinit(self.library_dir) end
+    return m1_at(self, self.library_dir, { active_widget = "m1n1mal_library" })
+end
+
+function M1n1malAdapter:library_first_render()
+    if not m1_lib() then return StockAdapter.library_first_render(self) end
+    local FM = self:ensure_filemanager()
+    if FM.instance then FM.instance:reinit(self.library_dir) end
+    return m1_at(self, self.library_dir)
+end
+
+function M1n1malAdapter:library_folder_enter()
+    if not m1_lib() then return StockAdapter.library_folder_enter(self) end
+    if not self.sample_folder then return self:unsupported("No deterministic subfolder exists") end
+    local _, _, chooser = self:filemanager()
+    chooser:changeToPath(self.sample_folder)
+    return m1_at(self, self.sample_folder, { path = self.sample_folder })
+end
+
+function M1n1malAdapter:library_folder_back()
+    if not m1_lib() then return StockAdapter.library_folder_back(self) end
+    local _, _, chooser = self:filemanager()
+    chooser:changeToPath(self.library_dir)
+    return m1_at(self, self.library_dir, { path = self.library_dir })
+end
+
+function M1n1malAdapter:change_sort_mode()
+    local Lib = m1_lib()
+    if not Lib then return StockAdapter.change_sort_mode(self) end
+    local _, instance = self:filemanager()
+    local settings = rawget(_G, "G_reader_settings")
+    local before_mode = settings:readSetting("collate", "strcoll")
+    local before_sig = table.concat(Lib.visible(), "\31")
+    local after_mode = before_mode == "size" and "strcoll" or "size"
+    instance:onSetSortBy(after_mode)
+    instance:onSetReverseSorting(not settings:isTrue("reverse_sorting"))
+    return self:deferred(function()
+        local after_sig = table.concat(Lib.visible(), "\31")
+        if Lib.onTop() and settings:readSetting("collate", "strcoll") == after_mode and after_sig ~= before_sig then
+            return self:ok({ sort_before = before_mode, sort_after = after_mode, expected_refresh = true })
+        end
+        return self:fail("change_sort_mode: the m1n1mal library did not show the new order")
+    end)
+end
+
+function M1n1malAdapter:close_book()
+    local ReaderUI = require("apps/reader/readerui")
+    if not ReaderUI.instance or not is_shown(ReaderUI.instance) then
+        return self:fail("No active ReaderUI for close_book")
+    end
+    if not m1_lib() then return StockAdapter.close_book(self) end
+    ReaderUI.instance:onHome()
+    return self:deferred(function()
+        local Lib = m1_lib()
+        if ReaderUI.instance == nil and Lib and Lib.onTop() then
+            return self:ok({ restored_widget = "m1n1mal_library", expected_refresh = true })
+        end
+        return self:fail(string.format("close_book fail: closed=%s top=%s", tostring(ReaderUI.instance == nil),
+            tostring(widget_label(top_widget()))))
+    end, 3)
+end
+
+function M1n1malAdapter:close_quick_settings()
+    local Lib = m1_lib()
+    if not Lib then return StockAdapter.close_quick_settings(self) end
+    local FM = require("apps/filemanager/filemanager")
+    local container = FM.instance and FM.instance.menu and FM.instance.menu.menu_container
+    if not container then return self:fail("No quick-settings menu to close") end
+    FM.instance.menu:onCloseFileManagerMenu()
+    return self:deferred(function()
+        -- the scenarios before open the menu again without closing the one open (the stock check
+        -- does not notice: it only looks for the file browser): close those left over
+        local stack = UIManager._window_stack or {}
+        for i = #stack, 1, -1 do
+            local w = stack[i].widget
+            if w and w ~= Lib.host() and w ~= FM.instance and w.ignore == "height" then
+                pcall(function() UIManager:close(w) end)
+            end
+        end
+        if not is_shown(container) and Lib.onTop() then return self:ok({ expected_refresh = true }) end
+        return self:fail("Quick-settings menu did not close back to the m1n1mal library: top=" .. m1_top_info())
+    end)
+end
+
 local function backend_for(config_name)
     if config_name:find("cyberui", 1, true) then return CyberUIAdapter end
-    if config_name:find("leanui", 1, true) then return LeanUIAdapter end
+    if config_name:find("m1n1mal", 1, true) then return M1n1malAdapter end
     if config_name:find("simpleui", 1, true) then return SimpleUIAdapter end
     if config_name:find("zenos", 1, true) then return ZenOSAdapter end
     if config_name:find("project_title", 1, true) then return ProjectTitleAdapter end

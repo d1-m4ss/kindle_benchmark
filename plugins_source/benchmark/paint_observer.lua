@@ -2,10 +2,8 @@
 -- escape into result history with widget/owner references attached.
 local Observer = {}
 
-function Observer.effectiveMode(chooser, library)
-    return chooser and (chooser._leanui_view or chooser._leanui_visual_mode
-        or chooser.display_mode or chooser.display_mode_type)
-        or library and library.mode or "stock"
+function Observer.effectiveMode(chooser)
+    return chooser and (chooser.display_mode or chooser.display_mode_type) or "stock"
 end
 
 function Observer.install(UI, resolve, signature, now)
@@ -29,8 +27,26 @@ function Observer.install(UI, resolve, signature, now)
                 return unpack(result, 1, result.n)
             end
         end
+        -- The window holding the target may put the target's content on screen
+        -- without painting the target itself (a whole-window picture copied
+        -- back): a paint of that window counts as a paint of the target.
+        local parent = target and rawget(target, "show_parent")
+        local parent_own = parent and parent ~= target and rawget(parent, "paintTo")
+        local parent_paint = parent and parent ~= target and parent.paintTo
+        if parent_paint then
+            parent.paintTo = function(widget, ...)
+                local before = #painted
+                local result = pack(parent_paint(widget, ...))
+                -- only when the target itself was not painted inside
+                if widget == parent and #painted == before then
+                    painted[#painted+1] = {owner=target, page=target.page, signature=signature(target)}
+                end
+                return unpack(result, 1, result.n)
+            end
+        end
         local result = pack(pcall(original_repaint, manager, ...))
         if target then target.paintTo = own end
+        if parent_paint then parent.paintTo = parent_own end
         if not result[1] then error(result[2], 0) end
         local at = now()
         for _, frame in ipairs(painted) do

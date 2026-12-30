@@ -137,7 +137,6 @@ PHASE1_CONFIGS = OrderedDict({
     "J_simpleui_vos": ["simpleui", "vos"],
     "K_simpleui_vos_bookshelf": ["simpleui", "vos", "bookshelf"],
     "L_project_title_vos": ["project_title", "vos"],
-    "M_leanui": ["leanui"],
     "N_m1n1mal": ["m1n1mal", "pagecount"],
     "O_cyberui": ["cyberui"],
 })
@@ -154,7 +153,6 @@ PHASE2_CONFIGS = OrderedDict({
     "R9_simpleui_vos": ["simpleui", "vos"],
     "R10_simpleui_vos_bookshelf": ["simpleui", "vos", "bookshelf"],
     "R11_project_title_vos": ["project_title", "vos"],
-    "R12_leanui": ["leanui"],
     "R13_m1n1mal": ["m1n1mal", "pagecount"],
     "R14_cyberui": ["cyberui"],
 })
@@ -210,8 +208,6 @@ class Job:
     overhead: bool = False
     timeout_s: int = 600
     emulate_reader_flash_ms: int | None = None
-    leanui_source: str | None = None
-    library_mode: str = "compact_list"
     measurement_contract: bool = False
     energy_idle_s: int = 30
     energy_tail_s: int = 5
@@ -417,8 +413,6 @@ def setup_isolated_home(job: Job) -> Path:
     plugins_dir.mkdir(parents=True, exist_ok=True)
     links = {"benchmark.koplugin": PLUGINS_SRC / "benchmark"}
     links.update({PLUGIN_DIRS[name]: PLUGINS_SRC / name / PLUGIN_SUBPATHS[name] for name in job.plugins})
-    if 'leanui' in job.plugins and job.leanui_source:
-        links[PLUGIN_DIRS['leanui']] = Path(job.leanui_source)
     for link_name, source in links.items():
         link = plugins_dir / link_name
         if link.is_symlink() and link.resolve() == source.resolve():
@@ -427,7 +421,7 @@ def setup_isolated_home(job: Job) -> Path:
         link.symlink_to(source)
     settings_file = home / "settings.reader.lua"
     if not settings_file.exists():
-        plugins_disabled_str = '        ["coverbrowser"] = true,\n' if ("project_title" in job.plugins or "leanui" in job.plugins) else ''
+        plugins_disabled_str = '        ["coverbrowser"] = true,\n' if "project_title" in job.plugins else ''
         # Project:Title's first-run setup (which switches the library to its
         # cover list) must run: pre-marking it done left the stack measured in
         # the plain list, without covers. The runner already performs the
@@ -440,20 +434,6 @@ def setup_isolated_home(job: Job) -> Path:
             start_with_str = '    ["start_with"] = "cyberui",\n'
         if job.start_with:
             start_with_str = f'    ["start_with"] = "{job.start_with}",\n'
-        leanui_settings_str = (
-            '    ["leanui_settings"] = {\n'
-            '        ["enabled"] = true,\n'
-            '        ["library_mode"] = "dense",\n'
-            '        ["items_per_page_portrait"] = 14,\n'
-            '        ["cache_enabled"] = true,\n'
-            '        ["scoped_redraw"] = true,\n'
-            '        ["navbar_enabled"] = true,\n'
-            '        ["navbar_labels"] = true,\n'
-            '        ["quicksettings_enabled"] = true,\n'
-            '        ["topbar_enabled"] = true,\n'
-            '        ["badges"] = "on",\n'
-            '    },\n'
-        ) if "leanui" in job.plugins else ''
         settings_file.write_text(
             'return {\n'
             f'    ["home_dir"] = "{job.library_dir}",\n'
@@ -463,19 +443,8 @@ def setup_isolated_home(job: Job) -> Path:
             '    },\n'
             f'{pt_setup_str}'
             f'{start_with_str}'
-            f'{leanui_settings_str}'
             '}\n'
         )
-    if "leanui" in job.plugins:
-        if job.library_mode not in {'compact_list', 'cover_list', 'cover_grid'}:
-            raise ValueError(f'Unsupported LeanUI mode: {job.library_mode}')
-        settings_dir = home / 'settings'
-        settings_dir.mkdir(parents=True, exist_ok=True)
-        settings = settings_dir / 'leanui_settings.lua'
-        if not settings.exists():
-            settings.write_text('return { quick_menu_settings = { library = { mode = '
-                                + json.dumps(job.library_mode)
-                                + ', background = { mode = "off" } } } }\n')
     if "cyberui" in job.plugins:
         # CyberUI is the home screen; keep its daily update check (network) off.
         settings_dir = home / "settings"
@@ -874,7 +843,7 @@ def validate_result_artifact(job: Job, layout: RunLayout, *, require_success: bo
         errors.extend(energy_errors(job, data))
         errors.extend(energy_round_errors(job, layout, data))
     if job.measurement_contract:
-        errors.extend(measurement_errors(data, job.library_mode if 'leanui' in job.plugins else None))
+        errors.extend(measurement_errors(data, None))
 
     if job.profile == "bookends_control":
         # Reader page turns are only comparable inside one document, so a
@@ -1345,7 +1314,7 @@ def validation_jobs(campaign: str) -> list[Job]:
 def phase1_blocks(campaign: str, first_runs: int = 3, steady_runs: int = 3) -> OrderedDict[str, list[Job]]:
     blocks: OrderedDict[str, list[Job]] = OrderedDict()
     corpora = (("flat", 50), ("flat", 2000), ("hierarchical", 50), ("hierarchical", 2000))
-    primary_first = {"A_stock", "B_bookshelf", "C_simpleui", "D_zenos", "J_project_title_vos", "M_leanui", "N_m1n1mal", "O_cyberui"}
+    primary_first = {"A_stock", "B_bookshelf", "C_simpleui", "D_zenos", "J_project_title_vos", "N_m1n1mal", "O_cyberui"}
     large_library = str(ROOT / "libraries" / "hierarchical" / "books_2000")
 
     for config, plugins in PHASE1_CONFIGS.items():
@@ -2020,7 +1989,7 @@ def main() -> int:
     parser.add_argument("--energy-idle-s", type=int, default=30)
     parser.add_argument("--energy-tail-s", type=int, default=5)
     parser.add_argument("--configs",
-                        help="comma-separated config names to run (e.g. M_leanui,A_stock)")
+                        help="comma-separated config names to run (e.g. N_m1n1mal,A_stock)")
     args = parser.parse_args()
 
     if not args.campaign or "/" in args.campaign or args.campaign in {".", ".."}:

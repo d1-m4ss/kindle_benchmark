@@ -2,7 +2,8 @@
 
 Operational procedure for running a full benchmark campaign. Written to be followed
 literally, by a person or an agent. For what the scenarios mean see
-[`SCENARIOS.md`](SCENARIOS.md); for the design see [`README.md`](README.md).
+[`SCENARIOS.md`](SCENARIOS.md); for the design see
+[`CORPUS_AND_DESIGN.md`](docs/CORPUS_AND_DESIGN.md).
 
 ## Ground rules
 

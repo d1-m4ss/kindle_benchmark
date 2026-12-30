@@ -1,0 +1,369 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="1074" viewBox="0 0 950 1074" font-family="Helvetica, Arial, sans-serif" font-size="13">
+<rect width="950" height="1074" fill="#ffffff"/>
+<text x="12" y="26" font-size="15" font-weight="bold" fill="#1f2328">Every stack against Stock, real library of 2,692 EPUBs (lower is better in every column)</text>
+<text x="12" y="46" fill="#57606a">Campaign 2026-12-30-latest. Each cell: the median, and the difference from Stock. § marks close book returning Home, not the library.</text>
+<text x="289.0" y="64" text-anchor="middle" font-weight="bold" fill="#1f2328">Restart</text>
+<text x="289.0" y="79" text-anchor="middle" fill="#57606a">to first screen</text>
+<text x="407.0" y="64" text-anchor="middle" font-weight="bold" fill="#1f2328">Restart</text>
+<text x="407.0" y="79" text-anchor="middle" fill="#57606a">+ open library</text>
+<text x="525.0" y="64" text-anchor="middle" font-weight="bold" fill="#1f2328">Library</text>
+<text x="525.0" y="79" text-anchor="middle" fill="#57606a">first render</text>
+<text x="643.0" y="64" text-anchor="middle" font-weight="bold" fill="#1f2328">Open</text>
+<text x="643.0" y="79" text-anchor="middle" fill="#57606a">a book</text>
+<text x="761.0" y="64" text-anchor="middle" font-weight="bold" fill="#1f2328">Close</text>
+<text x="761.0" y="79" text-anchor="middle" fill="#57606a">a book</text>
+<text x="879.0" y="64" text-anchor="middle" font-weight="bold" fill="#1f2328">Memory</text>
+<text x="879.0" y="79" text-anchor="middle" fill="#57606a">after stress</text>
+<text x="220" y="111.0" text-anchor="end" fill="#1f2328" font-weight="bold">Stock</text>
+<g><title>Stock, restart to first screen: 202 ms (Stock vs Stock 202 ms)</title><rect x="231" y="87" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="289.0" y="103" text-anchor="middle" fill="#1f2328" font-weight="bold">202 ms</text>
+<text x="289.0" y="118" text-anchor="middle" fill="#1f2328" font-size="11">Stock</text></g>
+<g><title>Stock, restart + open library: 267 ms (Stock vs Stock 267 ms)</title><rect x="349" y="87" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="407.0" y="103" text-anchor="middle" fill="#1f2328" font-weight="bold">267 ms</text>
+<text x="407.0" y="118" text-anchor="middle" fill="#1f2328" font-size="11">Stock</text></g>
+<g><title>Stock, library first render: 28.6 ms (Stock vs Stock 28.6 ms)</title><rect x="467" y="87" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="525.0" y="103" text-anchor="middle" fill="#1f2328" font-weight="bold">28.6 ms</text>
+<text x="525.0" y="118" text-anchor="middle" fill="#1f2328" font-size="11">Stock</text></g>
+<g><title>Stock, open a book: 98 ms (Stock vs Stock 98 ms)</title><rect x="585" y="87" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="643.0" y="103" text-anchor="middle" fill="#1f2328" font-weight="bold">98 ms</text>
+<text x="643.0" y="118" text-anchor="middle" fill="#1f2328" font-size="11">Stock</text></g>
+<g><title>Stock, close a book: 28.5 ms (Stock vs Stock 28.5 ms)</title><rect x="703" y="87" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="761.0" y="103" text-anchor="middle" fill="#1f2328" font-weight="bold">28.5 ms</text>
+<text x="761.0" y="118" text-anchor="middle" fill="#1f2328" font-size="11">Stock</text></g>
+<g><title>Stock, memory after stress: 14.0 MiB (Stock vs Stock 14.0 MiB)</title><rect x="821" y="87" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="879.0" y="103" text-anchor="middle" fill="#1f2328" font-weight="bold">14.0 MiB</text>
+<text x="879.0" y="118" text-anchor="middle" fill="#1f2328" font-size="11">Stock</text></g>
+<text x="220" y="151.0" text-anchor="end" fill="#1f2328">CyberUI</text>
+<g><title>CyberUI, restart to first screen: 173 ms (−15% vs Stock 202 ms)</title><rect x="231" y="127" width="116" height="38" rx="3" fill="#d4e4f7"/>
+<text x="289.0" y="143" text-anchor="middle" fill="#1f2328" font-weight="bold">173 ms</text>
+<text x="289.0" y="158" text-anchor="middle" fill="#1f2328" font-size="11">−15%</text></g>
+<g><title>CyberUI, restart + open library: 227 ms (−15% vs Stock 267 ms)</title><rect x="349" y="127" width="116" height="38" rx="3" fill="#d4e4f7"/>
+<text x="407.0" y="143" text-anchor="middle" fill="#1f2328" font-weight="bold">227 ms</text>
+<text x="407.0" y="158" text-anchor="middle" fill="#1f2328" font-size="11">−15%</text></g>
+<g><title>CyberUI, library first render: 16.1 ms (−44% vs Stock 28.6 ms)</title><rect x="467" y="127" width="116" height="38" rx="3" fill="#2a78d6"/>
+<text x="525.0" y="143" text-anchor="middle" fill="#ffffff" font-weight="bold">16.1 ms</text>
+<text x="525.0" y="158" text-anchor="middle" fill="#ffffff" font-size="11">−44%</text></g>
+<g><title>CyberUI, open a book: 111 ms (+13% vs Stock 98 ms)</title><rect x="585" y="127" width="116" height="38" rx="3" fill="#f6d2d1"/>
+<text x="643.0" y="143" text-anchor="middle" fill="#1f2328" font-weight="bold">111 ms</text>
+<text x="643.0" y="158" text-anchor="middle" fill="#1f2328" font-size="11">+13%</text></g>
+<g><title>CyberUI, close a book: 12.9 ms (−55% vs Stock 28.5 ms)</title><rect x="703" y="127" width="116" height="38" rx="3" fill="#2a78d6"/>
+<text x="761.0" y="143" text-anchor="middle" fill="#ffffff" font-weight="bold">12.9 ms † §</text>
+<text x="761.0" y="158" text-anchor="middle" fill="#ffffff" font-size="11">−55%</text></g>
+<g><title>CyberUI, memory after stress: 15.0 MiB (+7% vs Stock 14.0 MiB)</title><rect x="821" y="127" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="879.0" y="143" text-anchor="middle" fill="#1f2328" font-weight="bold">15.0 MiB</text>
+<text x="879.0" y="158" text-anchor="middle" fill="#1f2328" font-size="11">+7%</text></g>
+<text x="220" y="191.0" text-anchor="end" fill="#1f2328">m1n1mal + pagecount</text>
+<g><title>m1n1mal + pagecount, restart to first screen: 209 ms (+4% vs Stock 202 ms)</title><rect x="231" y="167" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="289.0" y="183" text-anchor="middle" fill="#1f2328" font-weight="bold">209 ms</text>
+<text x="289.0" y="198" text-anchor="middle" fill="#1f2328" font-size="11">+4%</text></g>
+<g><title>m1n1mal + pagecount, restart + open library: 250 ms (−6% vs Stock 267 ms)</title><rect x="349" y="167" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="407.0" y="183" text-anchor="middle" fill="#1f2328" font-weight="bold">250 ms</text>
+<text x="407.0" y="198" text-anchor="middle" fill="#1f2328" font-size="11">−6%</text></g>
+<g><title>m1n1mal + pagecount, library first render: 15.8 ms (−45% vs Stock 28.6 ms)</title><rect x="467" y="167" width="116" height="38" rx="3" fill="#2a78d6"/>
+<text x="525.0" y="183" text-anchor="middle" fill="#ffffff" font-weight="bold">15.8 ms</text>
+<text x="525.0" y="198" text-anchor="middle" fill="#ffffff" font-size="11">−45%</text></g>
+<g><title>m1n1mal + pagecount, open a book: 92 ms (−6% vs Stock 98 ms)</title><rect x="585" y="167" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="643.0" y="183" text-anchor="middle" fill="#1f2328" font-weight="bold">92 ms</text>
+<text x="643.0" y="198" text-anchor="middle" fill="#1f2328" font-size="11">−6%</text></g>
+<g><title>m1n1mal + pagecount, close a book: 26.0 ms (−9% vs Stock 28.5 ms)</title><rect x="703" y="167" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="761.0" y="183" text-anchor="middle" fill="#1f2328" font-weight="bold">26.0 ms</text>
+<text x="761.0" y="198" text-anchor="middle" fill="#1f2328" font-size="11">−9%</text></g>
+<g><title>m1n1mal + pagecount, memory after stress: 17.6 MiB (+25% vs Stock 14.0 MiB)</title><rect x="821" y="167" width="116" height="38" rx="3" fill="#ee9a99"/>
+<text x="879.0" y="183" text-anchor="middle" fill="#1f2328" font-weight="bold">17.6 MiB</text>
+<text x="879.0" y="198" text-anchor="middle" fill="#1f2328" font-size="11">+25%</text></g>
+<text x="220" y="231.0" text-anchor="end" fill="#1f2328">Bookshelf ‡</text>
+<g><title>Bookshelf, restart to first screen: 210 ms (+4% vs Stock 202 ms)</title><rect x="231" y="207" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="289.0" y="223" text-anchor="middle" fill="#1f2328" font-weight="bold">210 ms</text>
+<text x="289.0" y="238" text-anchor="middle" fill="#1f2328" font-size="11">+4%</text></g>
+<g><title>Bookshelf, restart + open library: 275 ms (+3% vs Stock 267 ms)</title><rect x="349" y="207" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="407.0" y="223" text-anchor="middle" fill="#1f2328" font-weight="bold">275 ms</text>
+<text x="407.0" y="238" text-anchor="middle" fill="#1f2328" font-size="11">+3%</text></g>
+<g><title>Bookshelf, library first render: 26.9 ms (−6% vs Stock 28.6 ms)</title><rect x="467" y="207" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="525.0" y="223" text-anchor="middle" fill="#1f2328" font-weight="bold">26.9 ms</text>
+<text x="525.0" y="238" text-anchor="middle" fill="#1f2328" font-size="11">−6%</text></g>
+<g><title>Bookshelf, open a book: 107 ms (+9% vs Stock 98 ms)</title><rect x="585" y="207" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="643.0" y="223" text-anchor="middle" fill="#1f2328" font-weight="bold">107 ms</text>
+<text x="643.0" y="238" text-anchor="middle" fill="#1f2328" font-size="11">+9%</text></g>
+<g><title>Bookshelf, close a book: 31.9 ms (+12% vs Stock 28.5 ms)</title><rect x="703" y="207" width="116" height="38" rx="3" fill="#f6d2d1"/>
+<text x="761.0" y="223" text-anchor="middle" fill="#1f2328" font-weight="bold">31.9 ms</text>
+<text x="761.0" y="238" text-anchor="middle" fill="#1f2328" font-size="11">+12%</text></g>
+<g><title>Bookshelf, memory after stress: 21.5 MiB (+54% vs Stock 14.0 MiB)</title><rect x="821" y="207" width="116" height="38" rx="3" fill="#e34948"/>
+<text x="879.0" y="223" text-anchor="middle" fill="#ffffff" font-weight="bold">21.5 MiB</text>
+<text x="879.0" y="238" text-anchor="middle" fill="#ffffff" font-size="11">+54%</text></g>
+<text x="220" y="271.0" text-anchor="end" fill="#1f2328">Project:Title</text>
+<g><title>Project:Title, restart to first screen: 214 ms (+6% vs Stock 202 ms)</title><rect x="231" y="247" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="289.0" y="263" text-anchor="middle" fill="#1f2328" font-weight="bold">214 ms</text>
+<text x="289.0" y="278" text-anchor="middle" fill="#1f2328" font-size="11">+6%</text></g>
+<g><title>Project:Title, restart + open library: 284 ms (+7% vs Stock 267 ms)</title><rect x="349" y="247" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="407.0" y="263" text-anchor="middle" fill="#1f2328" font-weight="bold">284 ms</text>
+<text x="407.0" y="278" text-anchor="middle" fill="#1f2328" font-size="11">+7%</text></g>
+<g><title>Project:Title, library first render: 31.7 ms (+11% vs Stock 28.6 ms)</title><rect x="467" y="247" width="116" height="38" rx="3" fill="#f6d2d1"/>
+<text x="525.0" y="263" text-anchor="middle" fill="#1f2328" font-weight="bold">31.7 ms</text>
+<text x="525.0" y="278" text-anchor="middle" fill="#1f2328" font-size="11">+11%</text></g>
+<g><title>Project:Title, open a book: 96 ms (−2% vs Stock 98 ms)</title><rect x="585" y="247" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="643.0" y="263" text-anchor="middle" fill="#1f2328" font-weight="bold">96 ms</text>
+<text x="643.0" y="278" text-anchor="middle" fill="#1f2328" font-size="11">−2%</text></g>
+<g><title>Project:Title, close a book: 27.6 ms (−3% vs Stock 28.5 ms)</title><rect x="703" y="247" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="761.0" y="263" text-anchor="middle" fill="#1f2328" font-weight="bold">27.6 ms</text>
+<text x="761.0" y="278" text-anchor="middle" fill="#1f2328" font-size="11">−3%</text></g>
+<g><title>Project:Title, memory after stress: 13.9 MiB (−1% vs Stock 14.0 MiB)</title><rect x="821" y="247" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="879.0" y="263" text-anchor="middle" fill="#1f2328" font-weight="bold">13.9 MiB</text>
+<text x="879.0" y="278" text-anchor="middle" fill="#1f2328" font-size="11">−1%</text></g>
+<text x="220" y="311.0" text-anchor="end" fill="#1f2328">VOS</text>
+<g><title>VOS, restart to first screen: 218 ms (+8% vs Stock 202 ms)</title><rect x="231" y="287" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="289.0" y="303" text-anchor="middle" fill="#1f2328" font-weight="bold">218 ms</text>
+<text x="289.0" y="318" text-anchor="middle" fill="#1f2328" font-size="11">+8%</text></g>
+<g><title>VOS, restart + open library: 293 ms (+10% vs Stock 267 ms)</title><rect x="349" y="287" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="407.0" y="303" text-anchor="middle" fill="#1f2328" font-weight="bold">293 ms</text>
+<text x="407.0" y="318" text-anchor="middle" fill="#1f2328" font-size="11">+10%</text></g>
+<g><title>VOS, library first render: 40.3 ms (+41% vs Stock 28.6 ms)</title><rect x="467" y="287" width="116" height="38" rx="3" fill="#ee9a99"/>
+<text x="525.0" y="303" text-anchor="middle" fill="#1f2328" font-weight="bold">40.3 ms</text>
+<text x="525.0" y="318" text-anchor="middle" fill="#1f2328" font-size="11">+41%</text></g>
+<g><title>VOS, open a book: 101 ms (+3% vs Stock 98 ms)</title><rect x="585" y="287" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="643.0" y="303" text-anchor="middle" fill="#1f2328" font-weight="bold">101 ms</text>
+<text x="643.0" y="318" text-anchor="middle" fill="#1f2328" font-size="11">+3%</text></g>
+<g><title>VOS, close a book: 45.1 ms (+58% vs Stock 28.5 ms)</title><rect x="703" y="287" width="116" height="38" rx="3" fill="#e34948"/>
+<text x="761.0" y="303" text-anchor="middle" fill="#ffffff" font-weight="bold">45.1 ms</text>
+<text x="761.0" y="318" text-anchor="middle" fill="#ffffff" font-size="11">+58%</text></g>
+<g><title>VOS, memory after stress: 14.7 MiB (+5% vs Stock 14.0 MiB)</title><rect x="821" y="287" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="879.0" y="303" text-anchor="middle" fill="#1f2328" font-weight="bold">14.7 MiB</text>
+<text x="879.0" y="318" text-anchor="middle" fill="#1f2328" font-size="11">+5%</text></g>
+<text x="220" y="351.0" text-anchor="end" fill="#1f2328">VOS + Bookshelf ‡</text>
+<g><title>VOS + Bookshelf, restart to first screen: 226 ms (+12% vs Stock 202 ms)</title><rect x="231" y="327" width="116" height="38" rx="3" fill="#f6d2d1"/>
+<text x="289.0" y="343" text-anchor="middle" fill="#1f2328" font-weight="bold">226 ms</text>
+<text x="289.0" y="358" text-anchor="middle" fill="#1f2328" font-size="11">+12%</text></g>
+<g><title>VOS + Bookshelf, restart + open library: 322 ms (+21% vs Stock 267 ms)</title><rect x="349" y="327" width="116" height="38" rx="3" fill="#f6d2d1"/>
+<text x="407.0" y="343" text-anchor="middle" fill="#1f2328" font-weight="bold">322 ms</text>
+<text x="407.0" y="358" text-anchor="middle" fill="#1f2328" font-size="11">+21%</text></g>
+<g><title>VOS + Bookshelf, library first render: 47.7 ms (+67% vs Stock 28.6 ms)</title><rect x="467" y="327" width="116" height="38" rx="3" fill="#e34948"/>
+<text x="525.0" y="343" text-anchor="middle" fill="#ffffff" font-weight="bold">47.7 ms</text>
+<text x="525.0" y="358" text-anchor="middle" fill="#ffffff" font-size="11">+67%</text></g>
+<g><title>VOS + Bookshelf, open a book: 113 ms (+15% vs Stock 98 ms)</title><rect x="585" y="327" width="116" height="38" rx="3" fill="#f6d2d1"/>
+<text x="643.0" y="343" text-anchor="middle" fill="#1f2328" font-weight="bold">113 ms</text>
+<text x="643.0" y="358" text-anchor="middle" fill="#1f2328" font-size="11">+15%</text></g>
+<g><title>VOS + Bookshelf, close a book: 46.5 ms (+63% vs Stock 28.5 ms)</title><rect x="703" y="327" width="116" height="38" rx="3" fill="#e34948"/>
+<text x="761.0" y="343" text-anchor="middle" fill="#ffffff" font-weight="bold">46.5 ms</text>
+<text x="761.0" y="358" text-anchor="middle" fill="#ffffff" font-size="11">+63%</text></g>
+<g><title>VOS + Bookshelf, memory after stress: 22.3 MiB (+59% vs Stock 14.0 MiB)</title><rect x="821" y="327" width="116" height="38" rx="3" fill="#e34948"/>
+<text x="879.0" y="343" text-anchor="middle" fill="#ffffff" font-weight="bold">22.3 MiB</text>
+<text x="879.0" y="358" text-anchor="middle" fill="#ffffff" font-size="11">+59%</text></g>
+<text x="220" y="391.0" text-anchor="end" fill="#1f2328">ZenOS</text>
+<g><title>ZenOS, restart to first screen: 251 ms (+24% vs Stock 202 ms)</title><rect x="231" y="367" width="116" height="38" rx="3" fill="#f6d2d1"/>
+<text x="289.0" y="383" text-anchor="middle" fill="#1f2328" font-weight="bold">251 ms</text>
+<text x="289.0" y="398" text-anchor="middle" fill="#1f2328" font-size="11">+24%</text></g>
+<g><title>ZenOS, restart + open library: 336 ms (+26% vs Stock 267 ms)</title><rect x="349" y="367" width="116" height="38" rx="3" fill="#ee9a99"/>
+<text x="407.0" y="383" text-anchor="middle" fill="#1f2328" font-weight="bold">336 ms</text>
+<text x="407.0" y="398" text-anchor="middle" fill="#1f2328" font-size="11">+26%</text></g>
+<g><title>ZenOS, library first render: 19.2 ms (−33% vs Stock 28.6 ms)</title><rect x="467" y="367" width="116" height="38" rx="3" fill="#2a78d6"/>
+<text x="525.0" y="383" text-anchor="middle" fill="#ffffff" font-weight="bold">19.2 ms</text>
+<text x="525.0" y="398" text-anchor="middle" fill="#ffffff" font-size="11">−33%</text></g>
+<g><title>ZenOS, open a book: 103 ms (+5% vs Stock 98 ms)</title><rect x="585" y="367" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="643.0" y="383" text-anchor="middle" fill="#1f2328" font-weight="bold">103 ms</text>
+<text x="643.0" y="398" text-anchor="middle" fill="#1f2328" font-size="11">+5%</text></g>
+<g><title>ZenOS, close a book: 26.4 ms (−7% vs Stock 28.5 ms)</title><rect x="703" y="367" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="761.0" y="383" text-anchor="middle" fill="#1f2328" font-weight="bold">26.4 ms §</text>
+<text x="761.0" y="398" text-anchor="middle" fill="#1f2328" font-size="11">−7%</text></g>
+<g><title>ZenOS, memory after stress: 20.8 MiB (+49% vs Stock 14.0 MiB)</title><rect x="821" y="367" width="116" height="38" rx="3" fill="#ee9a99"/>
+<text x="879.0" y="383" text-anchor="middle" fill="#1f2328" font-weight="bold">20.8 MiB</text>
+<text x="879.0" y="398" text-anchor="middle" fill="#1f2328" font-size="11">+49%</text></g>
+<text x="220" y="431.0" text-anchor="end" fill="#1f2328">Project:Title + VOS</text>
+<g><title>Project:Title + VOS, restart to first screen: 232 ms (+15% vs Stock 202 ms)</title><rect x="231" y="407" width="116" height="38" rx="3" fill="#f6d2d1"/>
+<text x="289.0" y="423" text-anchor="middle" fill="#1f2328" font-weight="bold">232 ms</text>
+<text x="289.0" y="438" text-anchor="middle" fill="#1f2328" font-size="11">+15%</text></g>
+<g><title>Project:Title + VOS, restart + open library: 337 ms (+26% vs Stock 267 ms)</title><rect x="349" y="407" width="116" height="38" rx="3" fill="#ee9a99"/>
+<text x="407.0" y="423" text-anchor="middle" fill="#1f2328" font-weight="bold">337 ms</text>
+<text x="407.0" y="438" text-anchor="middle" fill="#1f2328" font-size="11">+26%</text></g>
+<g><title>Project:Title + VOS, library first render: 47.9 ms (+67% vs Stock 28.6 ms)</title><rect x="467" y="407" width="116" height="38" rx="3" fill="#e34948"/>
+<text x="525.0" y="423" text-anchor="middle" fill="#ffffff" font-weight="bold">47.9 ms</text>
+<text x="525.0" y="438" text-anchor="middle" fill="#ffffff" font-size="11">+67%</text></g>
+<g><title>Project:Title + VOS, open a book: 107 ms (+9% vs Stock 98 ms)</title><rect x="585" y="407" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="643.0" y="423" text-anchor="middle" fill="#1f2328" font-weight="bold">107 ms</text>
+<text x="643.0" y="438" text-anchor="middle" fill="#1f2328" font-size="11">+9%</text></g>
+<g><title>Project:Title + VOS, close a book: 53.5 ms (+88% vs Stock 28.5 ms)</title><rect x="703" y="407" width="116" height="38" rx="3" fill="#e34948"/>
+<text x="761.0" y="423" text-anchor="middle" fill="#ffffff" font-weight="bold">53.5 ms</text>
+<text x="761.0" y="438" text-anchor="middle" fill="#ffffff" font-size="11">+88%</text></g>
+<g><title>Project:Title + VOS, memory after stress: 14.5 MiB (+3% vs Stock 14.0 MiB)</title><rect x="821" y="407" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="879.0" y="423" text-anchor="middle" fill="#1f2328" font-weight="bold">14.5 MiB</text>
+<text x="879.0" y="438" text-anchor="middle" fill="#1f2328" font-size="11">+3%</text></g>
+<text x="220" y="471.0" text-anchor="end" fill="#1f2328">ZenOS + Bookshelf ‡</text>
+<g><title>ZenOS + Bookshelf, restart to first screen: 258 ms (+28% vs Stock 202 ms)</title><rect x="231" y="447" width="116" height="38" rx="3" fill="#ee9a99"/>
+<text x="289.0" y="463" text-anchor="middle" fill="#1f2328" font-weight="bold">258 ms</text>
+<text x="289.0" y="478" text-anchor="middle" fill="#1f2328" font-size="11">+28%</text></g>
+<g><title>ZenOS + Bookshelf, restart + open library: 344 ms (+29% vs Stock 267 ms)</title><rect x="349" y="447" width="116" height="38" rx="3" fill="#ee9a99"/>
+<text x="407.0" y="463" text-anchor="middle" fill="#1f2328" font-weight="bold">344 ms</text>
+<text x="407.0" y="478" text-anchor="middle" fill="#1f2328" font-size="11">+29%</text></g>
+<g><title>ZenOS + Bookshelf, library first render: 16.2 ms (−43% vs Stock 28.6 ms)</title><rect x="467" y="447" width="116" height="38" rx="3" fill="#2a78d6"/>
+<text x="525.0" y="463" text-anchor="middle" fill="#ffffff" font-weight="bold">16.2 ms</text>
+<text x="525.0" y="478" text-anchor="middle" fill="#ffffff" font-size="11">−43%</text></g>
+<g><title>ZenOS + Bookshelf, open a book: 117 ms (+19% vs Stock 98 ms)</title><rect x="585" y="447" width="116" height="38" rx="3" fill="#f6d2d1"/>
+<text x="643.0" y="463" text-anchor="middle" fill="#1f2328" font-weight="bold">117 ms</text>
+<text x="643.0" y="478" text-anchor="middle" fill="#1f2328" font-size="11">+19%</text></g>
+<g><title>ZenOS + Bookshelf, close a book: 57.9 ms (+103% vs Stock 28.5 ms)</title><rect x="703" y="447" width="116" height="38" rx="3" fill="#e34948"/>
+<text x="761.0" y="463" text-anchor="middle" fill="#ffffff" font-weight="bold">57.9 ms §</text>
+<text x="761.0" y="478" text-anchor="middle" fill="#ffffff" font-size="11">+103%</text></g>
+<g><title>ZenOS + Bookshelf, memory after stress: 29.7 MiB (+112% vs Stock 14.0 MiB)</title><rect x="821" y="447" width="116" height="38" rx="3" fill="#e34948"/>
+<text x="879.0" y="463" text-anchor="middle" fill="#ffffff" font-weight="bold">29.7 MiB</text>
+<text x="879.0" y="478" text-anchor="middle" fill="#ffffff" font-size="11">+112%</text></g>
+<text x="220" y="511.0" text-anchor="end" fill="#1f2328">SimpleUI + VOS + Bookshelf * ‡</text>
+<g><title>SimpleUI + VOS + Bookshelf, restart to first screen: 258 ms (+27% vs Stock 202 ms)</title><rect x="231" y="487" width="116" height="38" rx="3" fill="#ee9a99"/>
+<text x="289.0" y="503" text-anchor="middle" fill="#1f2328" font-weight="bold">258 ms</text>
+<text x="289.0" y="518" text-anchor="middle" fill="#1f2328" font-size="11">+27%</text></g>
+<g><title>SimpleUI + VOS + Bookshelf, restart + open library: 422 ms (+58% vs Stock 267 ms)</title><rect x="349" y="487" width="116" height="38" rx="3" fill="#e34948"/>
+<text x="407.0" y="503" text-anchor="middle" fill="#ffffff" font-weight="bold">422 ms</text>
+<text x="407.0" y="518" text-anchor="middle" fill="#ffffff" font-size="11">+58%</text></g>
+<g><title>SimpleUI + VOS + Bookshelf, library first render: 55.6 ms (+94% vs Stock 28.6 ms)</title><rect x="467" y="487" width="116" height="38" rx="3" fill="#e34948"/>
+<text x="525.0" y="503" text-anchor="middle" fill="#ffffff" font-weight="bold">55.6 ms</text>
+<text x="525.0" y="518" text-anchor="middle" fill="#ffffff" font-size="11">+94%</text></g>
+<g><title>SimpleUI + VOS + Bookshelf, open a book: 123 ms (+25% vs Stock 98 ms)</title><rect x="585" y="487" width="116" height="38" rx="3" fill="#f6d2d1"/>
+<text x="643.0" y="503" text-anchor="middle" fill="#1f2328" font-weight="bold">123 ms</text>
+<text x="643.0" y="518" text-anchor="middle" fill="#1f2328" font-size="11">+25%</text></g>
+<g><title>SimpleUI + VOS + Bookshelf, close a book: 21.7 ms (−24% vs Stock 28.5 ms)</title><rect x="703" y="487" width="116" height="38" rx="3" fill="#8fb8ea"/>
+<text x="761.0" y="503" text-anchor="middle" fill="#1f2328" font-weight="bold">21.7 ms §</text>
+<text x="761.0" y="518" text-anchor="middle" fill="#1f2328" font-size="11">−24%</text></g>
+<g><title>SimpleUI + VOS + Bookshelf, memory after stress: 26.7 MiB (+90% vs Stock 14.0 MiB)</title><rect x="821" y="487" width="116" height="38" rx="3" fill="#e34948"/>
+<text x="879.0" y="503" text-anchor="middle" fill="#ffffff" font-weight="bold">26.7 MiB</text>
+<text x="879.0" y="518" text-anchor="middle" fill="#ffffff" font-size="11">+90%</text></g>
+<text x="220" y="551.0" text-anchor="end" fill="#1f2328">SimpleUI</text>
+<g><title>SimpleUI, restart to first screen: 246 ms (+22% vs Stock 202 ms)</title><rect x="231" y="527" width="116" height="38" rx="3" fill="#f6d2d1"/>
+<text x="289.0" y="543" text-anchor="middle" fill="#1f2328" font-weight="bold">246 ms</text>
+<text x="289.0" y="558" text-anchor="middle" fill="#1f2328" font-size="11">+22%</text></g>
+<g><title>SimpleUI, restart + open library: 432 ms (+62% vs Stock 267 ms)</title><rect x="349" y="527" width="116" height="38" rx="3" fill="#e34948"/>
+<text x="407.0" y="543" text-anchor="middle" fill="#ffffff" font-weight="bold">432 ms</text>
+<text x="407.0" y="558" text-anchor="middle" fill="#ffffff" font-size="11">+62%</text></g>
+<g><title>SimpleUI, library first render: 69.5 ms (+143% vs Stock 28.6 ms)</title><rect x="467" y="527" width="116" height="38" rx="3" fill="#e34948"/>
+<text x="525.0" y="543" text-anchor="middle" fill="#ffffff" font-weight="bold">69.5 ms</text>
+<text x="525.0" y="558" text-anchor="middle" fill="#ffffff" font-size="11">+143%</text></g>
+<g><title>SimpleUI, open a book: 102 ms (+4% vs Stock 98 ms)</title><rect x="585" y="527" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="643.0" y="543" text-anchor="middle" fill="#1f2328" font-weight="bold">102 ms</text>
+<text x="643.0" y="558" text-anchor="middle" fill="#1f2328" font-size="11">+4%</text></g>
+<g><title>SimpleUI, close a book: 20.1 ms (−29% vs Stock 28.5 ms)</title><rect x="703" y="527" width="116" height="38" rx="3" fill="#8fb8ea"/>
+<text x="761.0" y="543" text-anchor="middle" fill="#1f2328" font-weight="bold">20.1 ms §</text>
+<text x="761.0" y="558" text-anchor="middle" fill="#1f2328" font-size="11">−29%</text></g>
+<g><title>SimpleUI, memory after stress: 18.0 MiB (+28% vs Stock 14.0 MiB)</title><rect x="821" y="527" width="116" height="38" rx="3" fill="#ee9a99"/>
+<text x="879.0" y="543" text-anchor="middle" fill="#1f2328" font-weight="bold">18.0 MiB</text>
+<text x="879.0" y="558" text-anchor="middle" fill="#1f2328" font-size="11">+28%</text></g>
+<text x="220" y="591.0" text-anchor="end" fill="#1f2328">SimpleUI + Bookshelf ‡</text>
+<g><title>SimpleUI + Bookshelf, restart to first screen: 255 ms (+26% vs Stock 202 ms)</title><rect x="231" y="567" width="116" height="38" rx="3" fill="#ee9a99"/>
+<text x="289.0" y="583" text-anchor="middle" fill="#1f2328" font-weight="bold">255 ms</text>
+<text x="289.0" y="598" text-anchor="middle" fill="#1f2328" font-size="11">+26%</text></g>
+<g><title>SimpleUI + Bookshelf, restart + open library: 443 ms (+66% vs Stock 267 ms)</title><rect x="349" y="567" width="116" height="38" rx="3" fill="#e34948"/>
+<text x="407.0" y="583" text-anchor="middle" fill="#ffffff" font-weight="bold">443 ms</text>
+<text x="407.0" y="598" text-anchor="middle" fill="#ffffff" font-size="11">+66%</text></g>
+<g><title>SimpleUI + Bookshelf, library first render: 68.7 ms (+140% vs Stock 28.6 ms)</title><rect x="467" y="567" width="116" height="38" rx="3" fill="#e34948"/>
+<text x="525.0" y="583" text-anchor="middle" fill="#ffffff" font-weight="bold">68.7 ms</text>
+<text x="525.0" y="598" text-anchor="middle" fill="#ffffff" font-size="11">+140%</text></g>
+<g><title>SimpleUI + Bookshelf, open a book: 108 ms (+10% vs Stock 98 ms)</title><rect x="585" y="567" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="643.0" y="583" text-anchor="middle" fill="#1f2328" font-weight="bold">108 ms</text>
+<text x="643.0" y="598" text-anchor="middle" fill="#1f2328" font-size="11">+10%</text></g>
+<g><title>SimpleUI + Bookshelf, close a book: 20.0 ms (−30% vs Stock 28.5 ms)</title><rect x="703" y="567" width="116" height="38" rx="3" fill="#8fb8ea"/>
+<text x="761.0" y="583" text-anchor="middle" fill="#1f2328" font-weight="bold">20.0 ms §</text>
+<text x="761.0" y="598" text-anchor="middle" fill="#1f2328" font-size="11">−30%</text></g>
+<g><title>SimpleUI + Bookshelf, memory after stress: 25.9 MiB (+85% vs Stock 14.0 MiB)</title><rect x="821" y="567" width="116" height="38" rx="3" fill="#e34948"/>
+<text x="879.0" y="583" text-anchor="middle" fill="#ffffff" font-weight="bold">25.9 MiB</text>
+<text x="879.0" y="598" text-anchor="middle" fill="#ffffff" font-size="11">+85%</text></g>
+<text x="220" y="631.0" text-anchor="end" fill="#1f2328">SimpleUI + VOS *</text>
+<g><title>SimpleUI + VOS, restart to first screen: 276 ms (+37% vs Stock 202 ms)</title><rect x="231" y="607" width="116" height="38" rx="3" fill="#ee9a99"/>
+<text x="289.0" y="623" text-anchor="middle" fill="#1f2328" font-weight="bold">276 ms</text>
+<text x="289.0" y="638" text-anchor="middle" fill="#1f2328" font-size="11">+37%</text></g>
+<g><title>SimpleUI + VOS, restart + open library: 456 ms (+71% vs Stock 267 ms)</title><rect x="349" y="607" width="116" height="38" rx="3" fill="#e34948"/>
+<text x="407.0" y="623" text-anchor="middle" fill="#ffffff" font-weight="bold">456 ms</text>
+<text x="407.0" y="638" text-anchor="middle" fill="#ffffff" font-size="11">+71%</text></g>
+<g><title>SimpleUI + VOS, library first render: 53.8 ms (+88% vs Stock 28.6 ms)</title><rect x="467" y="607" width="116" height="38" rx="3" fill="#e34948"/>
+<text x="525.0" y="623" text-anchor="middle" fill="#ffffff" font-weight="bold">53.8 ms</text>
+<text x="525.0" y="638" text-anchor="middle" fill="#ffffff" font-size="11">+88%</text></g>
+<g><title>SimpleUI + VOS, open a book: 113 ms (+15% vs Stock 98 ms)</title><rect x="585" y="607" width="116" height="38" rx="3" fill="#f6d2d1"/>
+<text x="643.0" y="623" text-anchor="middle" fill="#1f2328" font-weight="bold">113 ms</text>
+<text x="643.0" y="638" text-anchor="middle" fill="#1f2328" font-size="11">+15%</text></g>
+<g><title>SimpleUI + VOS, close a book: 30.8 ms (+8% vs Stock 28.5 ms)</title><rect x="703" y="607" width="116" height="38" rx="3" fill="#f0efec"/>
+<text x="761.0" y="623" text-anchor="middle" fill="#1f2328" font-weight="bold">30.8 ms §</text>
+<text x="761.0" y="638" text-anchor="middle" fill="#1f2328" font-size="11">+8%</text></g>
+<g><title>SimpleUI + VOS, memory after stress: 19.8 MiB (+42% vs Stock 14.0 MiB)</title><rect x="821" y="607" width="116" height="38" rx="3" fill="#ee9a99"/>
+<text x="879.0" y="623" text-anchor="middle" fill="#1f2328" font-weight="bold">19.8 MiB</text>
+<text x="879.0" y="638" text-anchor="middle" fill="#1f2328" font-size="11">+42%</text></g>
+<text x="12" y="677" fill="#57606a">Against Stock:</text>
+<rect x="112" y="664" width="16" height="16" rx="3" fill="#2a78d6" stroke="#d0d7de"/>
+<text x="134" y="677" fill="#57606a">≤ −33%</text>
+<rect x="212" y="664" width="16" height="16" rx="3" fill="#8fb8ea" stroke="#d0d7de"/>
+<text x="234" y="677" fill="#57606a">−33…−20%</text>
+<rect x="312" y="664" width="16" height="16" rx="3" fill="#d4e4f7" stroke="#d0d7de"/>
+<text x="334" y="677" fill="#57606a">−20…−10%</text>
+<rect x="412" y="664" width="16" height="16" rx="3" fill="#f0efec" stroke="#d0d7de"/>
+<text x="434" y="677" fill="#57606a">±10% (noise)</text>
+<rect x="512" y="664" width="16" height="16" rx="3" fill="#f6d2d1" stroke="#d0d7de"/>
+<text x="534" y="677" fill="#57606a">+10…+25%</text>
+<rect x="612" y="664" width="16" height="16" rx="3" fill="#ee9a99" stroke="#d0d7de"/>
+<text x="634" y="677" fill="#57606a">+25…+50%</text>
+<rect x="712" y="664" width="16" height="16" rx="3" fill="#e34948" stroke="#d0d7de"/>
+<text x="734" y="677" fill="#57606a">> +50%</text>
+<text x="12" y="702" fill="#57606a">Blue: faster or lighter than Stock; red: slower or heavier. * one folder-enter iteration in ten failed (see caveats).</text>
+<text x="12" y="720" fill="#57606a">‡ Bookshelf installed: it is a separate shelf, so library and book columns go through the other plugin or Stock's browser; its shelf is below.</text>
+<text x="12" y="738" fill="#57606a">† CyberUI shows home over the still-open book and closes the book later (its default); the later close is not in this cell.</text>
+<text x="12" y="756" fill="#57606a">§ Close book returns to Home on SimpleUI, ZenOS (and stacks with either) and CyberUI; other stacks return to the library.</text>
+<text x="12" y="790" font-size="15" font-weight="bold" fill="#1f2328">Bookshelf's own shelf, in each stack that has it (Stock has no shelf to compare with)</text>
+<text x="289.0" y="812" text-anchor="middle" font-weight="bold" fill="#1f2328">Open</text>
+<text x="289.0" y="827" text-anchor="middle" fill="#57606a">the shelf</text>
+<text x="407.0" y="812" text-anchor="middle" font-weight="bold" fill="#1f2328">Shelf</text>
+<text x="407.0" y="827" text-anchor="middle" fill="#57606a">first render</text>
+<text x="525.0" y="812" text-anchor="middle" font-weight="bold" fill="#1f2328">Page turn</text>
+<text x="525.0" y="827" text-anchor="middle" fill="#57606a">animation medium</text>
+<text x="643.0" y="812" text-anchor="middle" font-weight="bold" fill="#1f2328">Page turn</text>
+<text x="643.0" y="827" text-anchor="middle" fill="#57606a">animation off</text>
+<text x="761.0" y="812" text-anchor="middle" font-weight="bold" fill="#1f2328">Close</text>
+<text x="761.0" y="827" text-anchor="middle" fill="#57606a">the shelf</text>
+<text x="220" y="859.0" text-anchor="end" fill="#1f2328">Bookshelf</text>
+<g><title>Bookshelf, open the shelf: 27.1 ms</title><rect x="231" y="835" width="116" height="38" rx="3" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="289.0" y="859.0" text-anchor="middle" fill="#1f2328" font-weight="bold">27 ms</text></g>
+<g><title>Bookshelf, shelf first render: 35.7 ms</title><rect x="349" y="835" width="116" height="38" rx="3" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="407.0" y="859.0" text-anchor="middle" fill="#1f2328" font-weight="bold">36 ms</text></g>
+<g><title>Bookshelf, page turn animation medium: 148.8 ms</title><rect x="467" y="835" width="116" height="38" rx="3" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="525.0" y="859.0" text-anchor="middle" fill="#1f2328" font-weight="bold">149 ms</text></g>
+<g><title>Bookshelf, page turn animation off: 16.1 ms</title><rect x="585" y="835" width="116" height="38" rx="3" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="643.0" y="859.0" text-anchor="middle" fill="#1f2328" font-weight="bold">16 ms</text></g>
+<g><title>Bookshelf, close the shelf: 11.3 ms</title><rect x="703" y="835" width="116" height="38" rx="3" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="761.0" y="859.0" text-anchor="middle" fill="#1f2328" font-weight="bold">11 ms</text></g>
+<text x="220" y="899.0" text-anchor="end" fill="#1f2328">VOS + Bookshelf</text>
+<g><title>VOS + Bookshelf, open the shelf: 26.9 ms</title><rect x="231" y="875" width="116" height="38" rx="3" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="289.0" y="899.0" text-anchor="middle" fill="#1f2328" font-weight="bold">27 ms</text></g>
+<g><title>VOS + Bookshelf, shelf first render: 33.8 ms</title><rect x="349" y="875" width="116" height="38" rx="3" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="407.0" y="899.0" text-anchor="middle" fill="#1f2328" font-weight="bold">34 ms</text></g>
+<g><title>VOS + Bookshelf, page turn animation medium: 148.5 ms</title><rect x="467" y="875" width="116" height="38" rx="3" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="525.0" y="899.0" text-anchor="middle" fill="#1f2328" font-weight="bold">149 ms</text></g>
+<g><title>VOS + Bookshelf, page turn animation off: 16.0 ms</title><rect x="585" y="875" width="116" height="38" rx="3" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="643.0" y="899.0" text-anchor="middle" fill="#1f2328" font-weight="bold">16 ms</text></g>
+<g><title>VOS + Bookshelf, close the shelf: 9.5 ms</title><rect x="703" y="875" width="116" height="38" rx="3" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="761.0" y="899.0" text-anchor="middle" fill="#1f2328" font-weight="bold">10 ms</text></g>
+<text x="220" y="939.0" text-anchor="end" fill="#1f2328">ZenOS + Bookshelf</text>
+<g><title>ZenOS + Bookshelf, open the shelf: 17.8 ms</title><rect x="231" y="915" width="116" height="38" rx="3" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="289.0" y="939.0" text-anchor="middle" fill="#1f2328" font-weight="bold">18 ms</text></g>
+<g><title>ZenOS + Bookshelf, shelf first render: 16.6 ms</title><rect x="349" y="915" width="116" height="38" rx="3" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="407.0" y="939.0" text-anchor="middle" fill="#1f2328" font-weight="bold">17 ms</text></g>
+<g><title>ZenOS + Bookshelf, page turn animation medium: 149.2 ms</title><rect x="467" y="915" width="116" height="38" rx="3" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="525.0" y="939.0" text-anchor="middle" fill="#1f2328" font-weight="bold">149 ms</text></g>
+<g><title>ZenOS + Bookshelf, page turn animation off: 15.8 ms</title><rect x="585" y="915" width="116" height="38" rx="3" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="643.0" y="939.0" text-anchor="middle" fill="#1f2328" font-weight="bold">16 ms</text></g>
+<g><title>ZenOS + Bookshelf, close the shelf: 15.9 ms</title><rect x="703" y="915" width="116" height="38" rx="3" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="761.0" y="939.0" text-anchor="middle" fill="#1f2328" font-weight="bold">16 ms</text></g>
+<text x="220" y="979.0" text-anchor="end" fill="#1f2328">SimpleUI + Bookshelf</text>
+<g><title>SimpleUI + Bookshelf, open the shelf: 30.2 ms</title><rect x="231" y="955" width="116" height="38" rx="3" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="289.0" y="979.0" text-anchor="middle" fill="#1f2328" font-weight="bold">30 ms</text></g>
+<g><title>SimpleUI + Bookshelf, shelf first render: 27.6 ms</title><rect x="349" y="955" width="116" height="38" rx="3" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="407.0" y="979.0" text-anchor="middle" fill="#1f2328" font-weight="bold">28 ms</text></g>
+<g><title>SimpleUI + Bookshelf, page turn animation medium: 148.7 ms</title><rect x="467" y="955" width="116" height="38" rx="3" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="525.0" y="979.0" text-anchor="middle" fill="#1f2328" font-weight="bold">149 ms</text></g>
+<g><title>SimpleUI + Bookshelf, page turn animation off: 16.1 ms</title><rect x="585" y="955" width="116" height="38" rx="3" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="643.0" y="979.0" text-anchor="middle" fill="#1f2328" font-weight="bold">16 ms</text></g>
+<g><title>SimpleUI + Bookshelf, close the shelf: 24.5 ms</title><rect x="703" y="955" width="116" height="38" rx="3" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="761.0" y="979.0" text-anchor="middle" fill="#1f2328" font-weight="bold">25 ms</text></g>
+<text x="220" y="1019.0" text-anchor="end" fill="#1f2328">SimpleUI + VOS + Bookshelf</text>
+<g><title>SimpleUI + VOS + Bookshelf, open the shelf: 30.6 ms</title><rect x="231" y="995" width="116" height="38" rx="3" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="289.0" y="1019.0" text-anchor="middle" fill="#1f2328" font-weight="bold">31 ms</text></g>
+<g><title>SimpleUI + VOS + Bookshelf, shelf first render: 31.3 ms</title><rect x="349" y="995" width="116" height="38" rx="3" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="407.0" y="1019.0" text-anchor="middle" fill="#1f2328" font-weight="bold">31 ms</text></g>
+<g><title>SimpleUI + VOS + Bookshelf, page turn animation medium: 148.6 ms</title><rect x="467" y="995" width="116" height="38" rx="3" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="525.0" y="1019.0" text-anchor="middle" fill="#1f2328" font-weight="bold">149 ms</text></g>
+<g><title>SimpleUI + VOS + Bookshelf, page turn animation off: 16.1 ms</title><rect x="585" y="995" width="116" height="38" rx="3" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="643.0" y="1019.0" text-anchor="middle" fill="#1f2328" font-weight="bold">16 ms</text></g>
+<g><title>SimpleUI + VOS + Bookshelf, close the shelf: 25.1 ms</title><rect x="703" y="995" width="116" height="38" rx="3" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="761.0" y="1019.0" text-anchor="middle" fill="#1f2328" font-weight="bold">25 ms</text></g>
+<text x="12" y="1058" fill="#57606a">Animation set by the harness here; at the plugin's own default (fast) a page turn took 100 ms in the separate defaults run.</text>
+</svg>
