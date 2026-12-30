@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KOReader UI plugins benchmark, round 3: latest releases, real 2,692-book library</title>
+<title>KOReader UI plugins benchmark: December 2026, latest releases, real 2,692-book library</title>
 <style>
   :root { color-scheme: light dark; }
   body { margin: 0; background: #f6f8fa; color: #1f2328; font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
@@ -38,7 +38,7 @@
 <body>
 <main>
 <article>
-<h1>KOReader UI plugins benchmark, round 3: latest releases, real 2,692-book library</h1>
+<h1>KOReader UI plugins benchmark: December 2026, latest releases, real 2,692-book library</h1>
 
 <p><em>Follow-up to <a href="https://www.reddit.com/r/koreader/comments/1xh62xm/koreader_ui_plugins_benchmark_round_2_latest/">round 2</a>.</em> Emulator on an Apple Silicon macOS host (Kindle PW5-like: 1236 × 1648, 300 DPI), KOReader v2026.07.2, real library of 2,692 EPUBs, tested 2026-12-30. All plugins on their latest stable tags: SimpleUI 3.2.1, ZenOS v4.4.2, Bookshelf v7.0.2, Bookends v6.1.0, VOS v1.4.2, Project:Title 2026.07-v3.8.3 and CyberUI v1.6.2. ZenOS 4.5 is still a prerelease, so it is not used.</p>
 
@@ -74,8 +74,6 @@
   <li><strong>SimpleUI 3.2.1:</strong> stable on the measured scenarios: restart + library 432.0 against 422.7 ms, library render 69.5 against 69.3 ms, heap 18.0 against 18.0 MiB. The new release's added features are outside the benchmark scenarios.</li>
   <li><strong>CyberUI 1.6.2:</strong> changed Ink Away icons only; restart + library 227.2 against 233.4 ms and heap 15.0 against 15.1 MiB, with no separate effect measurable.</li>
 </ul>
-<p>The biggest change since my last public post is still SimpleUI: its heap fell from 66.0 MiB to 18.0 MiB and close-book time from 232 ms to 20.1 ms (the memory fix landed earlier, in 3.1). Startup is still its weak spot.</p>
-
 <h2>Other measurements</h2>
 
 <h3>Bookends 6.1.0 (four separate Stock vs Stock + Bookends processes)</h3>
@@ -105,9 +103,8 @@
 <h2>Corrections to earlier posts</h2>
 <ul>
   <li><strong>Bookends was disabled in my earlier control.</strong> The round-2 Bookends page-turn and heap numbers were measured while the plugin defaulted to off, so those rows are withdrawn. With it enabled, the numbers are the table above: page turns are still slower, but by about 6–7 ms (plus 8–10 MiB heap), not the old figures.</li>
-  <li><strong>The earlier Bookshelf shelf figures used settings the harness had chosen</strong> (<code>medium</code> animation, <code>covers</code> view), not the plugin's defaults. Those figures are now labelled with the settings; the independent controls above use the plugin's own <code>fast</code>/<code>spines</code> defaults.</li>
+  <li><strong>The earlier Bookshelf shelf figures used settings the harness had chosen</strong> (<code>medium</code> animation, <code>covers</code> view), not the plugin's defaults. The figures in the repository now carry those labels; the independent controls above use the plugin's own <code>fast</code>/<code>spines</code> defaults.</li>
 </ul>
-<p>Thanks to AndyHazz, whose earlier review improved how these results are reported, and to the plugin authors.</p>
 
 <h2>Caveat</h2>
 <ul>
